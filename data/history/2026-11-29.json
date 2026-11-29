@@ -1,0 +1,659 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29 10:22 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以 IEEE TPAMI 集中上线的一批论文为主，覆盖 3D 生成与重建、扩散模型适配、多视图聚类、域泛化与智能体强化学习等方向。其中值得关注的是若干「++」续作，它们把此前的方法扩展到统一框架或更高效率；此外还有将扩散图像生成器低成本迁移到通用图像分析、以及面向科学数据的高维函数配准等偏方法学的工作。科学媒体通道今日以生命科学与地球科学短讯为主，多为单点实验或观察报道，方法学信息有限，本简报仅择要收录。",
+ "items": [
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "Marigold: Affordable Adaptation of Diffusion-Based Image Generators for Image Analysis",
+   "headline_zh": "把预训练扩散模型改造成通用图像分析骨干，且适配成本很低",
+   "summary_zh": "该工作提出一种低成本方案，将已有的扩散式图像生成器适配到图像分析任务上，而不是从头训练专用网络。摘要层面可确认的核心是「affordable adaptation」这一取向：复用生成模型的预训练表征，降低迁移到判别/回归类视觉任务的门槛。候选材料未给出具体任务清单与量化结果。",
+   "why_it_matters_zh": "若适配成本确实很低，意味着大量图像分析任务可以不再依赖大规模标注从头训练，而是直接借用生成模型的视觉先验——这对标注稀缺的科研影像场景尤其有吸引力。具体收益幅度需查原文。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "扩散模型",
+    "迁移学习",
+    "图像分析"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "paper",
+     "title": "Marigold: Affordable Adaptation of Diffusion-Based Image Generators for Image Analysis",
+     "url": "https://doi.org/10.1109/tpami.2025.3591076",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3591076",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Binarized High-Efficiency RAW Video Restoration and Beyond",
+   "headline_zh": "用二值化网络做 RAW 域视频复原，瞄准的是效率",
+   "summary_zh": "工作聚焦 RAW 视频复原，采用二值化（极低比特）网络来压缩计算与存储开销，标题中的「and Beyond」暗示方法不止于单一复原任务。候选材料未提供具体复原任务类型、数据集与加速比数据。",
+   "why_it_matters_zh": "RAW 域处理的数据量与算力需求远高于 sRGB 域，若二值化能在不明显掉点的前提下成立，端侧与机内 RAW 视频处理的空间会被打开。需要原文的精度—效率曲线来判断取舍。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "RAW视频",
+    "二值网络",
+    "高效推理"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Binarized High-Efficiency RAW Video Restoration and Beyond",
+     "url": "https://doi.org/10.1109/tpami.2026.3725551",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3725551",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "ZeroDiff++: Generative Test-Time Adaptation for Zero-Shot Learning",
+   "headline_zh": "用生成式测试时适配改造零样本学习",
+   "summary_zh": "作为 ZeroDiff 的扩展版，该方法在测试阶段引入生成式适配机制来服务零样本识别。候选材料仅给出标题级信息，未说明生成模型的具体角色（特征合成、原型校正或分布对齐）与扩展部分的新增内容。",
+   "why_it_matters_zh": "测试时适配与零样本的结合点在于：不接触训练类标签的情况下，能否在推理阶段纠正分布偏移。这是零样本落地到开放环境的关键一环，但本条信息量有限，建议直接查原文确认「++」相对前作的增量。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "零样本学习",
+    "测试时适配",
+    "生成模型"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "ZeroDiff++: Generative Test-Time Adaptation for Zero-Shot Learning",
+     "url": "https://doi.org/10.1109/tpami.2026.3728839",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728839",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "Hermes++: Toward a Unified Driving World Model for 3D Scene Understanding and Generation",
+   "headline_zh": "把 3D 场景理解与生成收进同一个驾驶世界模型",
+   "summary_zh": "该工作朝「统一驾驶世界模型」推进，目标是在同一框架内同时承担 3D 场景理解与场景生成两类任务。候选材料未披露统一的具体方式（共享表征、联合训练目标或双向条件化）及评测结果。",
+   "why_it_matters_zh": "自动驾驶世界模型长期分裂为「感知理解」和「未来生成」两条线，统一框架若能共享表征，理论上可用生成能力反哺理解、用理解约束生成的一致性。这是该方向值得追踪的路线，但本条需原文佐证。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "世界模型",
+    "3D场景理解",
+    "驾驶"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "paper",
+     "title": "Hermes++: Toward a Unified Driving World Model for 3D Scene Understanding and Generation",
+     "url": "https://doi.org/10.1109/tpami.2026.3735606",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3735606",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data",
+   "headline_zh": "面向高维科学数据的贝叶斯函数配准变换",
+   "summary_zh": "提出 Domain Elastic Transform，把高维科学数据中的域/函数配准问题放进贝叶斯框架处理，即不仅给出配准结果，还给出不确定性刻画。候选材料未说明具体科学数据模态、维度和验证方式。",
+   "why_it_matters_zh": "科学数据（成像、谱学、场测量）的配准长期依赖确定性形变模型，缺乏误差传播。贝叶斯化之后，下游定量分析可以带着配准不确定性一起做——这是方法学层面的改变，而非单纯精度提升。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "贝叶斯方法",
+    "配准",
+    "科学数据"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data",
+     "url": "https://doi.org/10.1109/tpami.2026.3733393",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3733393",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    18
+   ],
+   "title_en": "Octree-GS: Towards Consistent Real-Time Rendering With LOD-Structured 3D Gaussians",
+   "headline_zh": "用 LOD 结构的 3D 高斯解决实时渲染的一致性",
+   "summary_zh": "该工作把八叉树/LOD 结构引入 3D 高斯泼溅，针对的是不同视距下渲染结果不一致的问题，目标是保持实时性的同时让远近视角表现一致。候选行显示被引 184，说明已有相当关注度；材料未给出具体指标。",
+   "why_it_matters_zh": "3DGS 的实用化瓶颈之一就是多尺度下的视觉跳变与显存膨胀，LOD 化是直接对症的结构性方案。被引量说明它已成为该子方向的参照工作之一。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "3D高斯泼溅",
+    "LOD",
+    "实时渲染"
+   ],
+   "records": [
+    {
+     "ref": 18,
+     "channel": "paper",
+     "title": "Octree-GS: Towards Consistent Real-Time Rendering With LOD-Structured 3D Gaussians",
+     "url": "https://doi.org/10.1109/tpami.2025.3568201",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3568201",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "MCGS: Multiview Consistency Enhancement for Sparse-View 3D Gaussian Radiance Fields",
+   "headline_zh": "针对稀疏视角输入，强化 3D 高斯辐射场的多视图一致性",
+   "summary_zh": "方法面向稀疏视角条件下的 3D 高斯辐射场重建，核心是多视图一致性增强，用以缓解输入视角不足导致的几何与外观退化。候选材料未说明一致性约束的具体形式与数据集表现。",
+   "why_it_matters_zh": "稀疏视角是 3DGS 从实验室走向实拍应用的主要障碍，一致性约束是当前主流解法之一。本条价值在于它专门针对该瓶颈，但需与同批其他稀疏视角工作对比后才能判断增量。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "3D高斯",
+    "稀疏视角",
+    "多视图一致性"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "paper",
+     "title": "MCGS: Multiview Consistency Enhancement for Sparse-View 3D Gaussian Radiance Fields",
+     "url": "https://doi.org/10.1109/tpami.2025.3607103",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3607103",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "Rendering Humans Behind Occlusions",
+   "headline_zh": "渲染被遮挡的人体",
+   "summary_zh": "工作处理的是人体位于遮挡物之后时的渲染问题，属于人体建模/渲染中较难的一类情形。候选材料仅给出标题与被引数，未披露技术路线（是否依赖遮挡物建模、分层表征或补全先验）。",
+   "why_it_matters_zh": "人体重建方法大多假设人体可见或近似可见，真实场景中遮挡普遍存在。若能稳定处理遮挡，人体捕捉的可用场景会明显扩大。信息有限，建议查原文。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "人体渲染",
+    "遮挡",
+    "神经渲染"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "paper",
+     "title": "Rendering Humans Behind Occlusions",
+     "url": "https://doi.org/10.1109/tpami.2025.3603154",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3603154",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "Necessity of a Dual-Engine Paradigm: Resolving the Robustness-Adaptability Trade-Off in Anomaly Detection",
+   "headline_zh": "主张异常检测需要「双引擎」来化解鲁棒性与适应性的取舍",
+   "summary_zh": "这是一篇立场/框架型论文，论证异常检测中鲁棒性与适应性之间存在内在张力，并主张采用双引擎范式来同时满足两者。候选材料未给出双引擎的具体构成与实验验证范围。",
+   "why_it_matters_zh": "把一对长期被当作工程折中的矛盾明确表述为范式问题，若论证成立，会影响异常检测系统的架构设计思路，而不只是刷一个数据集指标。属于观点型贡献，需读原文判断论证强度。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "异常检测",
+    "鲁棒性",
+    "范式"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "paper",
+     "title": "Necessity of a Dual-Engine Paradigm: Resolving the Robustness-Adaptability Trade-Off in Anomaly Detection",
+     "url": "https://doi.org/10.1109/tpami.2026.3733282",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3733282",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "Flexible Multi-Level Optimal Transport for Universal Cross-Tokenizer Knowledge Distillation on LLMs and Beyond",
+   "headline_zh": "用多级最优传输打通不同分词器之间的知识蒸馏",
+   "summary_zh": "针对教师与学生模型分词器不一致这一实际障碍，提出基于最优传输的多级对齐方案，使蒸馏不要求词表一致，并声称可推广到 LLM 之外。候选材料未给出对齐层级的具体划分与跨分词器任务的量化收益。",
+   "why_it_matters_zh": "跨分词器蒸馏此前多靠启发式对齐或强制统一词表，前者粗糙、后者限制模型选择自由。用最优传输做软对齐，理论上让「任意教师—任意学生」的蒸馏成为可能，这对模型压缩的实操影响直接。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "知识蒸馏",
+    "最优传输",
+    "分词器"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "paper",
+     "title": "Flexible Multi-Level Optimal Transport for Universal Cross-Tokenizer Knowledge Distillation on LLMs and Beyond",
+     "url": "https://doi.org/10.1109/tpami.2026.3728858",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728858",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Visual Embodied Brain-1.5: Enhanced Perception, Spatial Reasoning and Robot Control in Spaces",
+   "headline_zh": "视觉具身大脑升级版，强化空间推理与机器人控制",
+   "summary_zh": "该版本在感知、空间推理与空间中的机器人控制三方面做了增强，属于具身智能方向的系统级工作。候选材料未披露模型规模、训练数据构成与具体控制任务的表现。",
+   "why_it_matters_zh": "具身模型正从「能看懂」走向「能在空间中行动」，空间推理是连接两者的中间环节。本条是版本迭代，增量需对照前版原文确认。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "具身智能",
+    "空间推理",
+    "机器人控制"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "Visual Embodied Brain-1.5: Enhanced Perception, Spatial Reasoning and Robot Control in Spaces",
+     "url": "https://doi.org/10.1109/tpami.2026.3728098",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728098",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "FlowCritic: Bridging Value Estimation With Flow Matching in Reinforcement Learning",
+   "headline_zh": "用流匹配改造强化学习中的价值估计",
+   "summary_zh": "工作把流匹配引入 critic 的价值估计，替代或增强传统的单点回归式价值函数，使价值分布的表达更灵活。候选材料未说明所适配的 RL 算法族与基准结果。",
+   "why_it_matters_zh": "critic 的表达能力是连续控制与离线 RL 的瓶颈之一，生成式建模（流匹配）进入价值函数是近期的自然延伸。若在标准基准上稳定占优，会影响 critic 设计的默认选择。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "流匹配",
+    "价值估计",
+    "强化学习"
+   ],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "paper",
+     "title": "FlowCritic: Bridging Value Estimation With Flow Matching in Reinforcement Learning",
+     "url": "https://doi.org/10.1109/tpami.2026.3728663",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728663",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "Efficient Communication With Skill Neurons in Decentralized Multi-Agent Reinforcement Learning",
+   "headline_zh": "借技能神经元压缩去中心化多智能体之间的通信",
+   "summary_zh": "面向去中心化 MARL 的通信开销问题，提出以「技能神经元」为载体的通信机制，即只传递与技能相关的稀疏/结构化信息而非全量状态。候选材料未给出通信量削减比例与任务表现。",
+   "why_it_matters_zh": "去中心化 MARL 的落地瓶颈常在带宽而非算力，把通信内容对齐到可复用的「技能」单元，是一种有解释性的压缩思路。需原文验证其在复杂协作任务上是否仍成立。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "多智能体强化学习",
+    "通信效率",
+    "技能学习"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "Efficient Communication With Skill Neurons in Decentralized Multi-Agent Reinforcement Learning",
+     "url": "https://doi.org/10.1109/tpami.2026.3729581",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3729581",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    51,
+    55,
+    60
+   ],
+   "title_en": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "headline_zh": "热量限制的抗衰老效应或可绕开体重下降；植物仿生胶粘合毫米级血管；挤压脆性材料为何会纵向开裂",
+   "summary_zh": "[51] 耶鲁团队报告适度热量限制会降低一种与衰老和慢性炎症相关的免疫蛋白，且这一变化似乎独立于体重下降，提示阻断该蛋白或可模拟部分限食获益。[55] 一种仿植物根系结构的胶粘剂用于大鼠毫米级血管吻合，平均吻合时间由约 39 分钟降至 9 分钟以内，且血管内壁更平滑。[60] 脆性材料在两板间受压时出现纵向开裂，该现象此前缺乏物理解释，本次工作给出解释。",
+   "why_it_matters_zh": "三条分别对应三个可操作的方向：把限食获益拆成可药物化的分子靶点、把显微外科吻合从缝合改为粘合以缩短手术窗口、以及为脆性断裂的经典反常现象补上机制。均为报道级信息，具体机制与统计需查原始论文。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "热量限制",
+    "血管吻合",
+    "断裂力学"
+   ],
+   "records": [
+    {
+     "ref": 51,
+     "channel": "news",
+     "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-28T13:44:12+00:00"
+    },
+    {
+     "ref": 55,
+     "channel": "news",
+     "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+     "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-28T17:00:01+00:00"
+    },
+    {
+     "ref": 60,
+     "channel": "news",
+     "title": "Why squeezing a rock can pull it apart",
+     "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-28T12:40:01+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "TPAMI 批量「++」续作（[3][6][7][37][44][46][48] 等）：同一日多篇扩展版上线，说明这些工作已通过期刊级评审。建议优先核对各篇「++」相对会议版的实际增量，避免重复阅读。",
+  "3D 高斯泼溅的稀疏视角与 LOD 两条支线（[18][19][27][48]）：结构优化与输入条件放宽正在同时推进，短期内可能出现合并方案。",
+  "扩散/流匹配向判别与决策任务渗透（[29][43]）：生成模型作为表征或分布建模工具进入图像分析与 RL critic，是跨子领域的同一趋势。",
+  "科学媒体通道信息密度偏低：今日 [52][53][57][58][59][61] 等条目仅有现象级描述，缺少方法细节，暂不单独成条，待原文上线后再评估。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 292,
+   "dup_in_run": 0,
+   "already_seen": 116,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 91,
+   "unique": 84,
+   "candidates": 50
+  },
+  "hot": {
+   "fetched": 57,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 165,
+   "dup_in_run": 0,
+   "already_seen": 1,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 153,
+   "unique": 11,
+   "candidates": 11
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 51,
+   "kept": 51,
+   "elapsed_s": 0.66,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.22,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.43,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.43,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.21,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.69,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 38,
+   "kept": 38,
+   "elapsed_s": 0.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 143,
+   "kept": 143,
+   "elapsed_s": 0.59,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 46,
+   "kept": 46,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 3,
+   "kept": 3,
+   "elapsed_s": 0.23,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.2,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.2,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 0.81,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.39,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.13,
+   "error": ""
+  }
+ ]
+}
