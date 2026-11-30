@@ -1,0 +1,1320 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30 10:47 CST",
+ "backend": "rule-fallback",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "本次以规则模式生成，共 45 条。未调用大模型，摘要为原文截取。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "NaviNeRF++: Towards Interpretable 3D Reconstruction Via Unsupervised Disentangled Representation Learning",
+   "headline_zh": "NaviNeRF++: Towards Interpretable 3D Reconstruction Via Uns…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "NaviNeRF++: Towards Interpretable 3D Reconstruction Via Unsupervised Disentangled Representation Learning",
+     "url": "https://doi.org/10.1109/tpami.2025.3601145",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3601145",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Multiview Graph Clustering With Credible Signed Information",
+   "headline_zh": "Multiview Graph Clustering With Credible Signed Information",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Multiview Graph Clustering With Credible Signed Information",
+     "url": "https://doi.org/10.1109/tpami.2026.3730124",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3730124",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Pixel-Perfect Visual Geometry Estimation",
+   "headline_zh": "Pixel-Perfect Visual Geometry Estimation",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Pixel-Perfect Visual Geometry Estimation",
+     "url": "https://doi.org/10.1109/tpami.2026.3727248",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3727248",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "Phase Consistency Prior Driven RGB-D Salient Object Detection",
+   "headline_zh": "Phase Consistency Prior Driven RGB-D Salient Object Detecti…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "Phase Consistency Prior Driven RGB-D Salient Object Detection",
+     "url": "https://doi.org/10.1109/tpami.2026.3729831",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3729831",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Align Entities With Ontologies: LLM-Enhanced Inductive Subgraph Reasoning Over Ontology-Based Knowledge Graphs",
+   "headline_zh": "Align Entities With Ontologies: LLM-Enhanced Inductive Subg…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Align Entities With Ontologies: LLM-Enhanced Inductive Subgraph Reasoning Over Ontology-Based Knowledge Graphs",
+     "url": "https://doi.org/10.1109/tpami.2026.3733462",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3733462",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "Instant Gaussian Splatting Generation for High-Quality and Real-Time Facial Asset Rendering",
+   "headline_zh": "Instant Gaussian Splatting Generation for High-Quality and…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "Instant Gaussian Splatting Generation for High-Quality and Real-Time Facial Asset Rendering",
+     "url": "https://doi.org/10.1109/tpami.2025.3550195",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3550195",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "A Universal Nearest-Neighbor Estimator for Intrinsic Dimensionality",
+   "headline_zh": "A Universal Nearest-Neighbor Estimator for Intrinsic Dimens…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "paper",
+     "title": "A Universal Nearest-Neighbor Estimator for Intrinsic Dimensionality",
+     "url": "https://doi.org/10.1109/tpami.2026.3734737",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3734737",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "PointPDF V2: A Unified Framework for Continual Open-World 3D Semantic Segmentation",
+   "headline_zh": "PointPDF V2: A Unified Framework for Continual Open-World 3…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "PointPDF V2: A Unified Framework for Continual Open-World 3D Semantic Segmentation",
+     "url": "https://doi.org/10.1109/tpami.2026.3728472",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728472",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "When Federated Prompt Learning Fails: Understanding and Mitigating Cross-Domain Prompt Interference",
+   "headline_zh": "When Federated Prompt Learning Fails: Understanding and Mit…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "When Federated Prompt Learning Fails: Understanding and Mitigating Cross-Domain Prompt Interference",
+     "url": "https://doi.org/10.1109/tpami.2026.3729823",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3729823",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    10
+   ],
+   "title_en": "EDTalk++: Full Disentanglement for Controllable Talking Head Synthesis",
+   "headline_zh": "EDTalk++: Full Disentanglement for Controllable Talking Hea…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 10,
+     "channel": "paper",
+     "title": "EDTalk++: Full Disentanglement for Controllable Talking Head Synthesis",
+     "url": "https://doi.org/10.1109/tpami.2026.3727763",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3727763",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Enhanced Semantic Alignment in Transformer Tracking via Position Learning and Force-Directed Attention",
+   "headline_zh": "Enhanced Semantic Alignment in Transformer Tracking via Pos…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Enhanced Semantic Alignment in Transformer Tracking via Position Learning and Force-Directed Attention",
+     "url": "https://doi.org/10.1109/tpami.2026.3726080",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3726080",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "AdalReID: Auto-Selected Knowledge Adapters for Lifelong Person Re-Identification",
+   "headline_zh": "AdalReID: Auto-Selected Knowledge Adapters for Lifelong Per…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "paper",
+     "title": "AdalReID: Auto-Selected Knowledge Adapters for Lifelong Person Re-Identification",
+     "url": "https://doi.org/10.1109/tpami.2026.3731940",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3731940",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    13
+   ],
+   "title_en": "PointLLM-V2: Empowering Large Language Models to Better Understand Point Clouds",
+   "headline_zh": "PointLLM-V2: Empowering Large Language Models to Better Und…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 13,
+     "channel": "paper",
+     "title": "PointLLM-V2: Empowering Large Language Models to Better Understand Point Clouds",
+     "url": "https://doi.org/10.1109/tpami.2025.3590784",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3590784",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    14
+   ],
+   "title_en": "Cross-Modality Causal-Aware Hierarchical Representation Learning for Domain Generalized Object Detection",
+   "headline_zh": "Cross-Modality Causal-Aware Hierarchical Representation Lea…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 14,
+     "channel": "paper",
+     "title": "Cross-Modality Causal-Aware Hierarchical Representation Learning for Domain Generalized Object Detection",
+     "url": "https://doi.org/10.1109/tpami.2026.3733780",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3733780",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "MotionLLM: Understanding Human Behaviors From Human Motions and Videos",
+   "headline_zh": "MotionLLM: Understanding Human Behaviors From Human Motions…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "paper",
+     "title": "MotionLLM: Understanding Human Behaviors From Human Motions and Videos",
+     "url": "https://doi.org/10.1109/tpami.2025.3627546",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3627546",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "Pose-Star++: Semantic–Visual Understanding for Fine-Grained Fashion Image Editing",
+   "headline_zh": "Pose-Star++: Semantic–Visual Understanding for Fine-Grained…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "paper",
+     "title": "Pose-Star++: Semantic–Visual Understanding for Fine-Grained Fashion Image Editing",
+     "url": "https://doi.org/10.1109/tpami.2026.3728835",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728835",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "OccScene: Semantic Occupancy-Based Cross-Task Mutual Learning for 3D Scene Generation",
+   "headline_zh": "OccScene: Semantic Occupancy-Based Cross-Task Mutual Learni…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "paper",
+     "title": "OccScene: Semantic Occupancy-Based Cross-Task Mutual Learning for 3D Scene Generation",
+     "url": "https://doi.org/10.1109/tpami.2025.3602511",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3602511",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    18
+   ],
+   "title_en": "Lodge++: High-Quality and Long Dance Generation With Robust Choreography Patterns",
+   "headline_zh": "Lodge++: High-Quality and Long Dance Generation With Robust…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 18,
+     "channel": "paper",
+     "title": "Lodge++: High-Quality and Long Dance Generation With Robust Choreography Patterns",
+     "url": "https://doi.org/10.1109/tpami.2025.3618016",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3618016",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "GetMesh: A Controllable Model for High-Quality Mesh Generation and Manipulation",
+   "headline_zh": "GetMesh: A Controllable Model for High-Quality Mesh Generat…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "paper",
+     "title": "GetMesh: A Controllable Model for High-Quality Mesh Generation and Manipulation",
+     "url": "https://doi.org/10.1109/tpami.2025.3594478",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3594478",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "GIR: 3D Gaussian Inverse Rendering for Relightable Scene Factorization",
+   "headline_zh": "GIR: 3D Gaussian Inverse Rendering for Relightable Scene Fa…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "paper",
+     "title": "GIR: 3D Gaussian Inverse Rendering for Relightable Scene Factorization",
+     "url": "https://doi.org/10.1109/tpami.2025.3575937",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3575937",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "Gen-3Diffusion: Realistic Image-to-3D Generation via 2D &amp; 3D Diffusion Synergy",
+   "headline_zh": "Gen-3Diffusion: Realistic Image-to-3D Generation via 2D &am…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "paper",
+     "title": "Gen-3Diffusion: Realistic Image-to-3D Generation via 2D &amp; 3D Diffusion Synergy",
+     "url": "https://doi.org/10.1109/tpami.2025.3577067",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3577067",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    22
+   ],
+   "title_en": "Beyond Fixed False Discovery Rates: Post-Hoc Conformal Selection With E-Variables",
+   "headline_zh": "Beyond Fixed False Discovery Rates: Post-Hoc Conformal Sele…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 22,
+     "channel": "paper",
+     "title": "Beyond Fixed False Discovery Rates: Post-Hoc Conformal Selection With E-Variables",
+     "url": "https://doi.org/10.1109/tpami.2026.3728067",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3728067",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    23
+   ],
+   "title_en": "Improving Generalizability and Undetectability for Targeted Adversarial Attacks on Multimodal Pre-Trained Models",
+   "headline_zh": "Improving Generalizability and Undetectability for Targeted…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 23,
+     "channel": "paper",
+     "title": "Improving Generalizability and Undetectability for Targeted Adversarial Attacks on Multimodal Pre-Trained Models",
+     "url": "https://doi.org/10.1109/tpami.2026.3729971",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3729971",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Video4DGen: Enhancing Video and 4D Generation Through Mutual Optimization",
+   "headline_zh": "Video4DGen: Enhancing Video and 4D Generation Through Mutua…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "paper",
+     "title": "Video4DGen: Enhancing Video and 4D Generation Through Mutual Optimization",
+     "url": "https://doi.org/10.1109/tpami.2025.3550031",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3550031",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "Gamba: Marry Gaussian Splatting With Mamba for Single-View 3D Reconstruction",
+   "headline_zh": "Gamba: Marry Gaussian Splatting With Mamba for Single-View…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "paper",
+     "title": "Gamba: Marry Gaussian Splatting With Mamba for Single-View 3D Reconstruction",
+     "url": "https://doi.org/10.1109/tpami.2025.3569596",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2025.3569596",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "AMGC2: Rethinking Deep Graph Clustering With a High Attribute-Missing Ratio",
+   "headline_zh": "AMGC2: Rethinking Deep Graph Clustering With a High Attribu…",
+   "summary_zh": "(该源未提供摘要)",
+   "why_it_matters_zh": "",
+   "discipline": "计算机",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "paper",
+     "title": "AMGC2: Rethinking Deep Graph Clustering With a High Attribute-Missing Ratio",
+     "url": "https://doi.org/10.1109/tpami.2026.3725335",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3725335",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    27
+   ],
+   "title_en": "Unmatched",
+   "headline_zh": "Unmatched",
+   "summary_zh": "Despite growing physician shortages, each year thousands of medical graduates are left without residency positions to continue their training — a failure of medical education’s social contract.",
+   "why_it_matters_zh": "",
+   "discipline": "医学",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 27,
+     "channel": "paper",
+     "title": "Unmatched",
+     "url": "https://doi.org/10.1056/nejmp2606463",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmp2606463",
+     "published": "2026-11-28T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+   "headline_zh": "Metabolic Liver Disease and Alcohol-Related Semaglutide Cov…",
+   "summary_zh": "Semaglutide has emerged as an effective treatment for some people with metabolic dysfunction–associated steatohepatitis. But coverage exclusions based on alcohol use could limit options for patients.",
+   "why_it_matters_zh": "",
+   "discipline": "医学",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "paper",
+     "title": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions",
+     "url": "https://doi.org/10.1056/nejmp2612255",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmp2612255",
+     "published": "2026-11-28T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+   "headline_zh": "The “Food Is Medicine” Movement — Historical Roots and Curr…",
+   "summary_zh": "In recent years, the “food is medicine” movement has gained momentum. Although this paradigm is often viewed as a new concept, food has long been recognized as a core clinical tool.",
+   "why_it_matters_zh": "",
+   "discipline": "医学",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "paper",
+     "title": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+     "url": "https://doi.org/10.1056/nejmp2612982",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmp2612982",
+     "published": "2026-11-28T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    30
+   ],
+   "title_en": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+   "headline_zh": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated…",
+   "summary_zh": "A previously healthy 55-year-old woman presented with a 2-day history of pain and swelling in the right groin. On examination, a tender, erythematous, irreducible inguinal mass was noted on the right…",
+   "why_it_matters_zh": "",
+   "discipline": "医学",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 30,
+     "channel": "paper",
+     "title": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis",
+     "url": "https://doi.org/10.1056/nejmicm2611165",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmicm2611165",
+     "published": "2026-11-28T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+   "headline_zh": "Two experiments extend qubit lifetime without repeated erro…",
+   "summary_zh": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum state…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+     "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T20:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+   "headline_zh": "Proposed experiment with ultracold atoms could settle a dec…",
+   "summary_zh": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it ta…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "news",
+     "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+     "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T13:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    33
+   ],
+   "title_en": "Artificial lighting causes extensive genetic changes in bats, increasing risk of decline",
+   "headline_zh": "Artificial lighting causes extensive genetic changes in bat…",
+   "summary_zh": "A new study has revealed for the first time why light pollution is so harmful to bats, finding that it changes the way genes behave in the moment and in the longer term.",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 33,
+     "channel": "news",
+     "title": "Artificial lighting causes extensive genetic changes in bats, increasing risk of decline",
+     "url": "https://phys.org/news/2026-11-artificial-extensive-genetic-decline.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T01:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    34
+   ],
+   "title_en": "A distant galaxy may host two supermassive black holes merging into one",
+   "headline_zh": "A distant galaxy may host two supermassive black holes merg…",
+   "summary_zh": "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward th…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 34,
+     "channel": "news",
+     "title": "A distant galaxy may host two supermassive black holes merging into one",
+     "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T18:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    35
+   ],
+   "title_en": "Bumblebee workers housed alone lived three times longer than their nestmates",
+   "headline_zh": "Bumblebee workers housed alone lived three times longer tha…",
+   "summary_zh": "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumbleb…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 35,
+     "channel": "news",
+     "title": "Bumblebee workers housed alone lived three times longer than their nestmates",
+     "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T16:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    36
+   ],
+   "title_en": "Tiny black holes could have heated the early universe more quietly than expected",
+   "headline_zh": "Tiny black holes could have heated the early universe more…",
+   "summary_zh": "A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some model…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 36,
+     "channel": "news",
+     "title": "Tiny black holes could have heated the early universe more quietly than expected",
+     "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T15:30:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    37
+   ],
+   "title_en": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
+   "headline_zh": "Rare 2,500-year-old iron bars from Germany help trace Celti…",
+   "summary_zh": "In the Early Iron Age, deep within a forest, someone dug a pit into the sandy soil. Then they took 20 iron bars, called ingots, each half a meter (1.6 feet) long and weighing around 5 kg (11 pounds),…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 37,
+     "channel": "news",
+     "title": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
+     "url": "https://phys.org/news/2026-11-rare-year-iron-bars-germany.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T15:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    38
+   ],
+   "title_en": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+   "headline_zh": "A magnitude 5 earthquake hits California, USGS says; no imm…",
+   "summary_zh": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 38,
+     "channel": "news",
+     "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+     "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T10:50:59+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    39
+   ],
+   "title_en": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+   "headline_zh": "South African citizen scientists uncover hidden urban world…",
+   "summary_zh": "Just before checkout on a warm spring morning in South Africa, a solitary bee peeks outside one of the world's smallest hotels and then retreats to her room: a small hole drilled into untreated pine.",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 39,
+     "channel": "news",
+     "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+     "url": "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T10:50:37+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+   "headline_zh": "Early humans collected strange stones 500,000 years ago. Sc…",
+   "summary_zh": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior help…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "news",
+     "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T13:37:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    41
+   ],
+   "title_en": "Ice at Mars’ north pole is far cleaner than scientists thought",
+   "headline_zh": "Ice at Mars’ north pole is far cleaner than scientists thou…",
+   "summary_zh": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 41,
+     "channel": "news",
+     "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T12:55:28+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    42
+   ],
+   "title_en": "Black hole collisions may obey a surprisingly simple law of nature",
+   "headline_zh": "Black hole collisions may obey a surprisingly simple law of…",
+   "summary_zh": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, research…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 42,
+     "channel": "news",
+     "title": "Black hole collisions may obey a surprisingly simple law of nature",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T11:03:12+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "LSD and psilocybin leave surprisingly different marks on the brain",
+   "headline_zh": "LSD and psilocybin leave surprisingly different marks on th…",
+   "summary_zh": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using bra…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "news",
+     "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T09:13:43+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    44
+   ],
+   "title_en": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "headline_zh": "Earth’s tectonic engine may have switched on 2.5 billion ye…",
+   "summary_zh": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 44,
+     "channel": "news",
+     "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T04:15:58+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    45
+   ],
+   "title_en": "Blackbirds may recognize venomous snakes without ever encountering them",
+   "headline_zh": "Blackbirds may recognize venomous snakes without ever encou…",
+   "summary_zh": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State U…",
+   "why_it_matters_zh": "",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [],
+   "records": [
+    {
+     "ref": 45,
+     "channel": "news",
+     "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-29T03:18:11+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 257,
+   "dup_in_run": 0,
+   "already_seen": 164,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 63,
+   "unique": 30,
+   "candidates": 30
+  },
+  "hot": {
+   "fetched": 57,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 165,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 150,
+   "unique": 15,
+   "candidates": 15
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 21,
+   "kept": 21,
+   "elapsed_s": 0.75,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.36,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.32,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.09,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 143,
+   "kept": 143,
+   "elapsed_s": 0.44,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 46,
+   "kept": 46,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 3,
+   "kept": 3,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.31,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.31,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 0.6,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.07,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.26,
+   "error": ""
+  }
+ ]
+}
