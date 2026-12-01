@@ -1,0 +1,697 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01 18:01 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以科学媒体转述为主，顶刊通道仅有两篇 IJCV 论文。较值得关注的是：连续学习场景下的分布外检测首次被系统梳理出设计原则与基准（[1]）；视频后门攻击提出运动感知触发调制与稀疏关键帧注入的新攻击面（[2]）。此外，几项方法学进展值得留意——拉曼引导的无标记细胞分选用于挖掘污水中的聚磷菌（[24]）、电可切换可见光超原子实现动态全息（[23]）、以及用活神经元与微电子融合的生物计算器件（[35]）。染色体倒位与蛙类物种形成的关联（[3]）和 Sargassum 沉降碳通量（[26]）属于有明确期刊出处的研究报道。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Out-of-Distribution Detection for Continual Learning: Design Principles and Benchmarking",
+   "headline_zh": "连续学习中的分布外检测：设计原则与基准",
+   "summary_zh": "该文（IJCV）聚焦连续学习场景下的分布外检测问题，梳理设计原则并建立评测基准。候选材料仅给出标题与期刊，未提供方法细节与实验结论，具体技术路线与结果需查阅原文。",
+   "why_it_matters_zh": "连续学习模型在任务序列中不断更新，分布外检测的评测协议与静态场景不同；若该文确实统一了设计原则与基准，可为该交叉方向提供可比对的评测口径。具体影响需待原文确认。",
+   "discipline": "计算机",
+   "importance": 3,
+   "tags": [
+    "连续学习",
+    "分布外检测",
+    "基准评测"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "Out-of-Distribution Detection for Continual Learning: Design Principles and Benchmarking",
+     "url": "https://doi.org/10.1007/s11263-026-03115-4",
+     "journal": "International Journal of Computer Vision",
+     "tier": "T1",
+     "doi": "10.1007/s11263-026-03115-4",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Trigger Modulation via Motion Awareness and Sparse Keyframe Injection for Video Backdoor Attacks",
+   "headline_zh": "运动感知触发调制与稀疏关键帧注入的视频后门攻击",
+   "summary_zh": "该文（IJCV）提出一种视频后门攻击方法，通过运动感知进行触发调制，并以稀疏关键帧注入的方式植入后门。候选材料仅提供标题，攻击成功率、隐蔽性等具体结果未知。",
+   "why_it_matters_zh": "视频模型的后门研究多沿用图像域的静态触发模式；将触发与运动信息绑定、并只在稀疏关键帧注入，意味着检测方不能仅靠逐帧静态分析发现异常。实际有效性需以原文实验为准。",
+   "discipline": "计算机",
+   "importance": 3,
+   "tags": [
+    "后门攻击",
+    "视频模型",
+    "对抗安全"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Trigger Modulation via Motion Awareness and Sparse Keyframe Injection for Video Backdoor Attacks",
+     "url": "https://doi.org/10.1007/s11263-026-03102-9",
+     "journal": "International Journal of Computer Vision",
+     "tier": "T1",
+     "doi": "10.1007/s11263-026-03102-9",
+     "published": "2026-11-30T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Chromosome flip may have helped split Asian treefrogs into two species",
+   "headline_zh": "染色体倒位可能促成了亚洲树蛙的物种分化",
+   "summary_zh": "康斯坦茨大学团队追踪两种近缘蛙类的遗传差异，发现其物种形成与基因组中的一次染色体倒位在时间上重合，随后出现一连串遗传不相容。论文发表于 Science China Life Sciences。",
+   "why_it_matters_zh": "把染色体结构变异（倒位）与随后的遗传不相容级联联系起来，为“结构变异如何启动生殖隔离”提供了一个具体的实证案例。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "物种形成",
+    "染色体倒位",
+    "遗传不相容"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "news",
+     "title": "Chromosome flip may have helped split Asian treefrogs into two species",
+     "url": "https://phys.org/news/2026-11-chromosome-flip-asian-treefrogs-species.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-01T01:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    23
+   ],
+   "title_en": "Flashing hologram demonstrates a new type of optical meta-atom",
+   "headline_zh": "闪烁全息图展示新型光学超原子",
+   "summary_zh": "林雪平大学团队展示了一种可用于可见光、可电学开关的光学超原子，并以闪烁星形全息图作为演示。成果发表于 Nature Communications。",
+   "why_it_matters_zh": "可见光波段超原子的电可切换能力，是把超表面从静态光学元件推向动态全息与可重构光学系统的关键一步。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "超原子",
+    "动态全息",
+    "可见光"
+   ],
+   "records": [
+    {
+     "ref": 23,
+     "channel": "news",
+     "title": "Flashing hologram demonstrates a new type of optical meta-atom",
+     "url": "https://phys.org/news/2026-11-hologram-optical-meta-atom.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T23:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Raman-guided cell sorting uncovers hidden phosphorus hoarders in wastewater",
+   "headline_zh": "拉曼引导细胞分选揭示污水中隐藏的聚磷菌",
+   "summary_zh": "研究者开发了一种无标记方法，从污水污泥中分离并测序稀有但高活性的聚磷细菌。候选材料未给出具体分选通量与测序结果。",
+   "why_it_matters_zh": "聚磷菌是污水生物除磷的核心，但稀有高活性菌株难以用常规培养或标记方法捕获；无标记拉曼分选若可行，可把“谁在真正储磷”从推断变为可测。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "拉曼分选",
+    "聚磷菌",
+    "污水",
+    "无标记"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "news",
+     "title": "Raman-guided cell sorting uncovers hidden phosphorus hoarders in wastewater",
+     "url": "https://phys.org/news/2026-11-raman-cell-uncovers-hidden-phosphorus.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T23:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Sinking Sargassum brings unexpected amounts of carbon to the deep seafloor",
+   "headline_zh": "沉降马尾藻向深海海底输送了超出预期的碳",
+   "summary_zh": "NIOZ 领衔的国际团队在大西洋马尾藻带最密集区域，追踪马尾藻从海表到海底的过程，发现其沉降到海底的碳量高于此前已知水平。结果发表于 PNAS。",
+   "why_it_matters_zh": "把马尾藻从“海表漂浮物”重新定位为大西洋碳循环中一条被低估的深海碳输送通道，同时提示其对深海海底生物群落的影响仍缺乏了解。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "马尾藻",
+    "碳循环",
+    "深海",
+    "PNAS"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "Sinking Sargassum brings unexpected amounts of carbon to the deep seafloor",
+     "url": "https://phys.org/news/2026-11-sargassum-unexpected-amounts-carbon-deep.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T23:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    35
+   ],
+   "title_en": "Princeton scientists build a computer with living brain cells that could transform AI",
+   "headline_zh": "普林斯顿团队用活体脑细胞构建计算器件",
+   "summary_zh": "研究者将数万个活体脑细胞与微型电子器件融合，构建出三维生物计算系统，并成功学会区分不同的电信号模式。候选材料未说明细胞类型、训练协议与性能指标。",
+   "why_it_matters_zh": "演示了活体神经元网络作为可训练计算基质的可行性，指向利用大脑能效优势发展低功耗 AI 硬件的路线；但规模、稳定性与可重复性尚待评估。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "生物计算",
+    "神经元",
+    "类器官计算"
+   ],
+   "records": [
+    {
+     "ref": 35,
+     "channel": "news",
+     "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-01T00:06:49+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    36
+   ],
+   "title_en": "This bullet-stopping metal foam could make cars dramatically safer",
+   "headline_zh": "可挡子弹的金属泡沫或大幅提升汽车安全性",
+   "summary_zh": "一种轻质金属泡沫被用于汽车碰撞吸能设计，模拟显示碰撞严重程度相比传统设计最多降低 94%，且不增加重量；还可能用于保护电动车电池免受损伤与起火。",
+   "why_it_matters_zh": "若模拟结论在实车与实验中成立，意味着在不增重的前提下提升吸能效率，对电动车电池包防护尤其有直接价值。注意目前结论来自模拟。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "金属泡沫",
+    "碰撞吸能",
+    "电池防护",
+    "模拟"
+   ],
+   "records": [
+    {
+     "ref": 36,
+     "channel": "news",
+     "title": "This bullet-stopping metal foam could make cars dramatically safer",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T12:45:40+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "Atmospheric aging unlocks unexpected pathways to particle formation",
+   "headline_zh": "大气老化开启意想不到的颗粒物生成路径",
+   "summary_zh": "坦佩雷大学、赫尔辛基大学与 CEREA 的合作研究发现，大气老化过程会打开此前未被识别的化学路径，使芳香族排放物更易形成气溶胶颗粒。候选材料未给出具体路径与定量结果。",
+   "why_it_matters_zh": "直接挑战当前对芳香族大气化学的假设，若成立将影响城市颗粒物生成的模型参数化方式。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "气溶胶",
+    "芳香族",
+    "大气老化"
+   ],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "news",
+     "title": "Atmospheric aging unlocks unexpected pathways to particle formation",
+     "url": "https://phys.org/news/2026-11-atmospheric-aging-unexpected-pathways-particle.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T22:10:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    27
+   ],
+   "title_en": "AI tutor kept students working on difficult math—but real teachers made it feel easier",
+   "headline_zh": "AI 导师让学生更坚持做难题，但真人教师让过程更轻松",
+   "summary_zh": "剑桥大学团队以 149 名高中最后两年的学生为对象，让他们在人类教师、AI 聊天机器人或搜索引擎支持下解决未学过的数学题。AI 导师促使学生投入更多努力，但未能复现真人教学带来的更广泛收益。发表于 British Journal of Educational Technology。",
+   "why_it_matters_zh": "用对照设计区分了“投入度”与“学习体验”两个维度，提示 AI 教学工具的效果评估不能只看任务完成量。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "AI 导师",
+    "数学教育",
+    "对照实验"
+   ],
+   "records": [
+    {
+     "ref": 27,
+     "channel": "news",
+     "title": "AI tutor kept students working on difficult math—but real teachers made it feel easier",
+     "url": "https://phys.org/news/2026-11-ai-students-difficult-math-real.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T22:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "A new portable technology for faster detection of respiratory viruses",
+   "headline_zh": "便携式呼吸道病毒快速检测新技术",
+   "summary_zh": "针对传统 PCR 需要笨重设备、较高能耗与冗长温度循环的问题，报道了一种便携式呼吸道病毒检测技术。候选材料未给出检测限、特异性或临床验证数据。",
+   "why_it_matters_zh": "把 PCR 级可靠性搬到便携场景，是疫情早期响应与现场筛查的关键瓶颈；具体性能需以原文数据判断。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "PCR",
+    "便携检测",
+    "呼吸道病毒"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "news",
+     "title": "A new portable technology for faster detection of respiratory viruses",
+     "url": "https://phys.org/news/2026-11-portable-technology-faster-respiratory-viruses.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-01T01:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "New landslide model tracks debris beyond slope collapse to better predict hazards",
+   "headline_zh": "新滑坡模型追踪坡体失稳后的碎屑运动",
+   "summary_zh": "新模型将模拟范围从边坡失稳扩展到失稳后碎屑的运移过程，以改进灾害预测。候选材料未给出模型形式与验证案例。",
+   "why_it_matters_zh": "现有风险评估多止步于坡体破坏瞬间，而实际伤亡与基础设施损失常由碎屑运移范围决定；把这一阶段纳入模型可改变危险区划的边界。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "滑坡",
+    "碎屑运移",
+    "灾害预测"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "news",
+     "title": "New landslide model tracks debris beyond slope collapse to better predict hazards",
+     "url": "https://phys.org/news/2026-11-landslide-tracks-debris-slope-collapse.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-01T00:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "Modeling raindrops of all sizes—a quantum computing approach",
+   "headline_zh": "用量子计算建模各尺度雨滴形成",
+   "summary_zh": "东京大学的 Kazumasa Ueno 与 Hiroaki Miura 提出一种量子计算方法来模拟雨滴形成，在达到与传统经典方法同等精度的同时降低计算成本。该概念验证研究发表于 Physical Review Applied。",
+   "why_it_matters_zh": "若该路线可扩展，同类含随机性的复杂过程（化学反应、金融市场）的建模成本也可能随之下降；目前仅为概念验证。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "量子计算",
+    "雨滴成核",
+    "概念验证"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "news",
+     "title": "Modeling raindrops of all sizes—a quantum computing approach",
+     "url": "https://phys.org/news/2026-11-raindrops-sizes-quantum-approach.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T23:20:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Seaweed-based beads developed to release micronutrients when plants need them",
+   "headline_zh": "海藻基微珠在植物需要时释放微量营养元素",
+   "summary_zh": "IIT Gandhinagar 的研究者用海藻基凝胶制成微珠，当根际土壤变酸时释放锌、铁等微量营养元素——酸性正是植物缺素时发出的信号。",
+   "why_it_matters_zh": "把释放触发条件交给植物自身的根际信号，而非固定缓释曲线，为土壤化学锁定微量元素的问题提供了响应式施肥思路。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "控释肥料",
+    "海藻凝胶",
+    "根际信号"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "news",
+     "title": "Seaweed-based beads developed to release micronutrients when plants need them",
+     "url": "https://phys.org/news/2026-11-seaweed-based-beads-micronutrients.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-01T03:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Ancient geological structures may have shaped hidden valleys on the Antarctic seafloor",
+   "headline_zh": "古老地质构造可能塑造了南极海底的隐藏峡谷",
+   "summary_zh": "基于东南极 Lützow-Holm 湾的新海底观测，发现深水峡谷与浅脊，可能影响较暖海水抵达冰川前缘的路径；结合航空磁测数据，研究者认为古老地质构造可能引导了冰川侵蚀。",
+   "why_it_matters_zh": "把海底地形、基底构造与暖水入侵路径联系起来，为评估冰架-海洋相互作用提供地形学约束。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "南极",
+    "海底地形",
+    "冰川侵蚀",
+    "磁测"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "Ancient geological structures may have shaped hidden valleys on the Antarctic seafloor",
+     "url": "https://phys.org/news/2026-11-ancient-geological-hidden-valleys-antarctic.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T22:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
+   "headline_zh": "最简单曲率-物质耦合下，各向同性光滑流体无法撑开经典虫洞",
+   "summary_zh": "作者在曲率与物质相乘的最简单理论框架中检验经典虫洞，证明只要流体是光滑的且远处衰减，无论耦合强度如何，答案都是否定的。发表于 The European Physical Journal Plus。",
+   "why_it_matters_zh": "这是一个否定性结论，缩小了修改引力理论中虫洞解的存在空间，对相关模型的参数选择构成约束。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "虫洞",
+    "修改引力",
+    "否定性结果"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
+     "url": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-11-30T22:20:01+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[20] Does Behavior Emerge From Beyond the Physical World?（Quanta）：属观点性内容，候选材料仅给出摘要，暂不作研究进展报告，建议关注后续同行评议文献。",
+  "[5] Ancient skulls challenge decades of thinking about human evolution：涉及人类演化的重大再解读，但候选材料未给出期刊出处与具体样本信息，待原文可查后再评估。",
+  "[6] Scientists urge end to impasse over UN climate reports：属科学政策动态而非研究进展，仅作提示。",
+  "[1][2] 两篇 IJCV 论文仅有标题，方法细节与实验结论均未知，建议直接检索原文后再判断其分量。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 245,
+   "dup_in_run": 0,
+   "already_seen": 189,
+   "dropped_by_penalty": 3,
+   "dropped_by_window": 51,
+   "unique": 2,
+   "candidates": 2
+  },
+  "hot": {
+   "fetched": 57,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 163,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 128,
+   "unique": 35,
+   "candidates": 35
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 4,
+   "kept": 4,
+   "elapsed_s": 0.65,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.07,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.21,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 0.7,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.49,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.11,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 143,
+   "kept": 143,
+   "elapsed_s": 4.43,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 46,
+   "kept": 46,
+   "elapsed_s": 2.5,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2,
+   "elapsed_s": 3.14,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 4.18,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 3.71,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.44,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 0.57,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.4,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.14,
+   "error": ""
+  }
+ ]
+}
