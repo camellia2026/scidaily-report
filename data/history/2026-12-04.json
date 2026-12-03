@@ -1,0 +1,761 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04 05:03 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今天最值得关注的是三项方法学突破：蛋白逻辑电路以 mRNA 递送、用催化方式杀死 RAS 突变癌细胞，绕开靶向药的化学计量抑制与耐药问题；半导体水凝胶平台把水凝胶从被动材料变成可集成的有源电路；光学频率下的“时间反射”首次被观测到。神经科学方面，两项工作分别改写了头足类大脑发育的神经元来源和疼痛情绪—感觉双维度的调控逻辑。此外，Toba 火山下方约 180 km³ 处于可喷发状态的岩浆体、Hotaru 核酸酶解释母系 mtDNA 遗传，以及 chetomin 的克级全合成，都值得跟进。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Engineered protein circuits for cancer therapy",
+   "headline_zh": "模块化蛋白酶电路经 mRNA 递送，选择性清除 RAS 突变肿瘤",
+   "summary_zh": "作者构建了基于蛋白酶的模块化蛋白电路，可感知突变 RAS 并条件性激活细胞死亡；电路以 mRNA 形式封装在脂质纳米颗粒中瞬时递送，在培养细胞和体内均选择性清除了 RAS 突变癌细胞。与 RAS 抑制剂相比，该电路不依赖癌基因成瘾，通过催化而非化学计量抑制起作用，因此在低 RAS 占据率下即可产生强细胞毒性（而非仅细胞静止），并在长期选择下仅获得极低耐药性，对常见耐药机制仍有效。",
+   "why_it_matters_zh": "它把靶向治疗从占位抑制转向催化式信号整合，理论上可绕开 RAS 抑制剂的两大痛点——低占据率无效与耐药快速出现；mRNA 瞬时递送也意味着电路活性可被时间限定。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "蛋白电路",
+    "RAS",
+    "mRNA-LNP",
+    "催化杀伤"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "Engineered protein circuits for cancer therapy",
+     "url": "https://doi.org/10.1126/science.ady7257",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.ady7257",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+   "headline_zh": "鱿鱼、章鱼出生后大脑千倍增长，神经元来自眼旁的“神经源器官”",
+   "summary_zh": "作者在头足类脑外特化组织（最显著者位于眼旁）中鉴定到神经祖细胞，空间转录组显示这些组织含异质性的神经干细胞与祖细胞群体；并追踪到神经母细胞迁移进入脑内邻近神经毡的脑叶、形成“最老在外”的胞体分层。功能操作证明这些组织对出生后神经发生既必要又充分。",
+   "why_it_matters_zh": "挑战了神经发生主要发生在中枢神经系统内的既有框架，为理解新生神经元如何整合进复杂大脑提供了一个非正统模型；对再生神经生物学也有概念上的启发。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "头足类",
+    "神经发生",
+    "空间转录组",
+    "细胞迁移"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+     "url": "https://doi.org/10.1126/science.aee8374",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aee8374",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "A corticostriatal circuit updates subjective beliefs about latent task states",
+   "headline_zh": "OFC→CPi 神经元分时承担信念表征与信念更新",
+   "summary_zh": "在大鼠执行含隐藏奖励状态的任务时，作者记录并扰动投射到中间或吻侧尾壳核的眶额皮层神经元。刺激与记录显示 OFC→CPi 神经元在不同时间点支持不同的概率计算： deliberation 阶段表征大鼠对奖励状态的信念，奖励时刻则表征用于信念更新的证据；在信念更新时刻做投射特异性扰动，会破坏行为及后续试次中 OFC 对隐藏状态的表征。",
+   "why_it_matters_zh": "把信念更新这一计算概念落到具体投射通路和时间窗口上，为理解决策中隐藏状态推断的环路实现提供了因果证据。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "眶额皮层",
+    "纹状体",
+    "信念更新",
+    "光遗传"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "A corticostriatal circuit updates subjective beliefs about latent task states",
+     "url": "https://doi.org/10.1126/science.aeh1762",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeh1762",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "Compute-in-physics with a memristor dynamic system for combinatorial optimization",
+   "headline_zh": "96 自旋全连接忆阻器芯片在模拟硬件内闭环求解 Max-Cut",
+   "summary_zh": "作者提出与后道工艺兼容的忆阻器动态系统，把组合优化嵌入电路的连续物理动力学中，使优化环路完全在模拟硬件内闭合，免去迭代更新与数据转换。在 96 自旋、全连接的集成芯片上演示了自主 Max-Cut 求解，并用类量子退火协议提升解质量；分层多级框架进一步突破物理交叉阵列容量限制。",
+   "why_it_matters_zh": "相比需要低温、离散动力学或数模混合的 Ising 机，这是一条可在边缘端实现超快、低能耗优化的现实路线。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "忆阻器",
+    "Ising 机",
+    "Max-Cut",
+    "模拟计算"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "Compute-in-physics with a memristor dynamic system for combinatorial optimization",
+     "url": "https://doi.org/10.1126/science.aec3435",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aec3435",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+   "headline_zh": "同一分子、两条通路：OXT 放大情绪痛却抑制躯体痛",
+   "summary_zh": "在小鼠岛叶皮层中，催产素对疼痛的两个维度作用相反：通过易化内侧前额叶→岛叶的突触传递放大情绪痛，同时通过抑制臂旁核→岛叶输入减弱躯体痛。研究据此勾勒出分别处理情绪与躯体维度的不同神经通路，而 OXT 使二者输出朝相反方向偏置。",
+   "why_it_matters_zh": "为情绪痛与躯体痛可分离调控提供了环路级机制，也提示以 OXT 系统为靶点的镇痛策略必须区分维度，否则可能顾此失彼。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "催产素",
+    "岛叶",
+    "情绪痛",
+    "臂旁核"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+     "url": "https://doi.org/10.1126/science.aee5904",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aee5904",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance",
+   "headline_zh": "识别十字形结构的 GIY-YIG 核酸酶解释母系 mtDNA 遗传",
+   "summary_zh": "作者鉴定出此前未表征的 GIY-YIG 核酸酶 Hotaru，它在延长期的精细胞中表达并定位于线粒体基质；hotaru 突变体中精子保留 mtDNA 并将父源 mtDNA 传给胚胎。Hotaru 选择性切割 mtDNA 控制区的十字形结构，说明 mtDNA 的一种意外结构特征充当了其被销毁的分子决定因素。",
+   "why_it_matters_zh": "以识别结构而非序列的方式实现对高突变率 mtDNA 的稳健清除，回答了母系遗传这一近乎普遍现象的核心机制问题。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "mtDNA",
+    "母系遗传",
+    "核酸酶",
+    "精子发生"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance",
+     "url": "https://doi.org/10.1126/science.aei0263",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei0263",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Structural basis for broad recognition specificity of an Arabidopsis immune receptor",
+   "headline_zh": "WRR4A 靠识别效应子的保守骨架而非侧链实现广谱抗性",
+   "summary_zh": "拟南芥 NLR WRR4A 能识别来自 Albugo candida 的多个序列差异很大的效应子。这些效应子序列相似性极低，但共享 N 端类铁氧还蛋白折叠。作者解析了 WRR4A 与两种不同效应子组装成的 resistosome 的冷冻电镜结构，结合 AlphaFold 建模与功能分析，揭示出一种以骨架为基础的识别机制：WRR4A 主要以不依赖侧链的方式结合效应子结构上保守的骨架特征。据此成功改造出识别特异性改变的 WRR4A；对单体静息态的分析还支持含 C-JID 的 TIR-NLR 具有独特的结构域排布。",
+   "why_it_matters_zh": "打破了 NLR 一基因一效应子的范式，并给出可操作的结构导向改造路径，对作物广谱抗病育种有直接意义。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "NLR",
+    "冷冻电镜",
+    "效应子",
+    "抗病工程"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Structural basis for broad recognition specificity of an Arabidopsis immune receptor",
+     "url": "https://doi.org/10.1016/j.cell.2026.11.005",
+     "journal": "Cell",
+     "tier": "T0",
+     "doi": "10.1016/j.cell.2026.11.005",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "A BRINP3-derived peptide suppresses food ingestion without taste aversion",
+   "headline_zh": "26 肽 BRP3 抑食减重，通路独立于 semaglutide",
+   "summary_zh": "作者鉴定出由 BMI 相关基因 BRINP3 切割产生的 26 肽 BRP3。给药后小鼠出现快速、剂量依赖的摄食抑制、胃排空延迟，并在饮食诱导肥胖与瘦素缺陷小鼠中减重，且不引起味觉厌恶或明显运动抑制。脑活动图谱显示下丘脑室旁核激活，脑片记录中 BRP3 提高下丘脑神经元放电；用 FosTRAP 引导的化学遗传学抑制 BRP3 响应神经元可取消 BRP3 的抑食效应，却不影响 semaglutide 的抑食效应。BRP3 在小鼠与人组织及循环中可检出，全身 Brinp3 缺失增加贪食与肥胖易感性。",
+   "why_it_matters_zh": "提供了一条与 GLP-1 信号平行的抑食通路，且不伴厌恶反应——这正是现有减重药物依从性的主要瓶颈之一。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "进食调控",
+    "下丘脑",
+    "肽类药物",
+    "肥胖"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "paper",
+     "title": "A BRINP3-derived peptide suppresses food ingestion without taste aversion",
+     "url": "https://doi.org/10.1016/j.cell.2026.11.004",
+     "journal": "Cell",
+     "tier": "T0",
+     "doi": "10.1016/j.cell.2026.11.004",
+     "published": "2026-12-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "A universal platform for semiconducting hydrogels and circuits",
+   "headline_zh": "亚微米图案化水凝胶晶体管，密度达 16.7 万/cm²",
+   "summary_zh": "作者建立了一个兼容多种半导体聚合物与水凝胶形成聚合物的平台，可调控半导性及力学、生物学性质；实现低至 800 nm 的亚微米图案化和最高 167,000 晶体管/cm² 的密度，做出全水凝胶弹性电路，并演示 >400 倍生物信号放大的水凝胶放大器与低至 900 pM 的代谢物检测。",
+   "why_it_matters_zh": "把水凝胶从被动或单一元件推进为可规模化集成的有源电子系统，是柔性生物界面电子学走向真正组织般器件的关键一步。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "水凝胶",
+    "晶体管",
+    "生物界面",
+    "放大电路"
+   ],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "paper",
+     "title": "A universal platform for semiconducting hydrogels and circuits",
+     "url": "https://doi.org/10.1126/science.aec6049",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aec6049",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    48
+   ],
+   "title_en": "About time: Observation of time reflection at optical frequencies",
+   "headline_zh": "亚周期内折射率突变，实现光频时间反射",
+   "summary_zh": "当介质性质发生大幅突变时，传播中的波会分裂为时间折射波与时间反射波：前者沿原方向继续，后者在空间上反向传播且相位反转，两者都伴随频率移动。作者在亚周期时间内诱导出量级为 1 的折射率变化，观测到光学频率的时间反射并研究其基本性质。",
+   "why_it_matters_zh": "为光子时间晶体及时间变化介质中的光—物质相互作用提供了实验入口，此前这类现象主要停留在微波或理论层面。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "时间反射",
+    "时间晶体",
+    "时变介质"
+   ],
+   "records": [
+    {
+     "ref": 48,
+     "channel": "paper",
+     "title": "About time: Observation of time reflection at optical frequencies",
+     "url": "https://doi.org/10.1126/science.aek6411",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aek6411",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    44
+   ],
+   "title_en": "Petroseismic evidence for eruptible magma underneath Toba",
+   "headline_zh": "概率反演联合岩石学与地震数据，识别约 180 km³ 可喷发岩浆",
+   "summary_zh": "作者用新的概率反演把岩石学约束与地震数据结合，反演各向异性面波速度变化、熔体分数与化学组成。结果揭示一个深 13–16 km、延伸至破火山口北缘之下的岩床系统，储存约 180 km³ 岩浆，与 Martimbang 下方约 50 km³ 的储库被最老 Toba 凝灰岩喷发留下的深成岩残余隔开。北 Toba 岩床目前处于可喷发状态，未来可能被活化。",
+   "why_it_matters_zh": "把地球物理成像与岩石学从定性解释推进为定量概率反演，并给出具体可喷发岩浆体积的估计，直接关系火山灾害评估。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "Toba",
+    "岩浆储库",
+    "联合反演",
+    "火山灾害"
+   ],
+   "records": [
+    {
+     "ref": 44,
+     "channel": "paper",
+     "title": "Petroseismic evidence for eruptible magma underneath Toba",
+     "url": "https://doi.org/10.1126/science.aeg9760",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeg9760",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    45
+   ],
+   "title_en": "Snowball refrigeration of Earth’s crust mimics glacial erosion",
+   "headline_zh": "热年代学信号可能记录的是冷却而非剥蚀",
+   "summary_zh": "在成冰纪雪球地球条件下，地表温度长期处于 0°C 或更低，足以冷却整个地壳柱。热模型预测，上四分之一到二分之一地壳中的热年代计会被显著改造；这种几乎无同期剥蚀的冷藏可产生相当于 3–5 km 冰川侵蚀的冷却信号。",
+   "why_it_matters_zh": "直接挑战把大不整合面相关冷却归因于大规模冰川剥蚀的经典解释，并提示其他气候事件的热年代学数据也需重新审视。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "雪球地球",
+    "热年代学",
+    "大不整合面"
+   ],
+   "records": [
+    {
+     "ref": 45,
+     "channel": "paper",
+     "title": "Snowball refrigeration of Earth’s crust mimics glacial erosion",
+     "url": "https://doi.org/10.1126/science.aed3341",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aed3341",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    22
+   ],
+   "title_en": "Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling",
+   "headline_zh": "双镍协同调控活化速率，统一各类烷基亲电试剂的 XEC",
+   "summary_zh": "针对镍催化交叉亲电偶联的两大限制——亲电试剂活化速率不匹配、烷基配体被优先还原——作者用两种廉价镍催化剂的协同作用，在镍中心调节 C(sp²) 与 C(sp³) 亲电试剂的活化速率，选择性还原活性镍物种而非易还原的亲电试剂，并实现芳基向镍中间体的交换以偶联大位阻烷基自由基。该方法适用于（杂）芳基卤化物与 1°、2°、3° 烷基卤化物、氧化还原活性酯及吡啶盐。",
+   "why_it_matters_zh": "把此前需按底物类别分别优化的 XEC 收敛到同一催化体系，显著扩展了可及化学空间，操作上也更简单。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "镍催化",
+    "交叉偶联",
+    "双催化"
+   ],
+   "records": [
+    {
+     "ref": 22,
+     "channel": "paper",
+     "title": "Cooperative nickel catalysis as a unifying strategy for C(sp\n                    <sup>2</sup>\n                    )-C(sp\n                    <sup>3</sup>\n                    ) cross-electrophile coupling",
+     "url": "https://doi.org/10.1126/science.aei5400",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei5400",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+   "headline_zh": "单一手性钯催化剂实现七种不对称 C–H 活化去对称化",
+   "summary_zh": "以带两个甲基及醚或游离羟基的简单酰胺为底物，用单一优势手性钯催化剂开发了七种对映选择性去对称化反应：β-C–H 芳基化、环化、烯基化、氟化、羰基化、硝基氧基化以及 C–H 环氧化。实验与计算表明配体骨架上的氧原子与 Pd(II) 中心的相互作用对反应性与对映选择性均关键。对两个甲基依次进行立体选择性 C–H 活化，可让三个碳取代基各自独立官能化。",
+   "why_it_matters_zh": "手性叔醇的立体选择性构建长期缺乏通用方法；这里用一个骨架、多种转化、可顺序组合的方式系统性地解决了它。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "C–H 活化",
+    "钯催化",
+    "手性叔醇"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "paper",
+     "title": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+     "url": "https://doi.org/10.1126/science.aeh7574",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeh7574",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Practical synthesis of chetomin-type alkaloids",
+   "headline_zh": "11 步、19% 总收率克级合成 (+)-chetomin，并拓展至 chaetocochins A–C",
+   "summary_zh": "(+)-chetomin 是双表二硫代二酮哌嗪（ETP）生物碱，为 chetomin 家族的代表成员，该家族长期无法化学合成。作者以三酮哌嗪的 C–H 二硫化反应为关键步骤，克服 chetomin 骨架的固有立体化学偏置，一步安装全部所需硫原子，实现 11 步、19% 总收率的克级合成，并据此获得活性增强的骨架改造类似物及结构复杂的 chaetocochins A–C。",
+   "why_it_matters_zh": "解除了该家族构效关系研究的长期瓶颈，使类似物与偶联物的系统探索成为常规操作。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "全合成",
+    "ETP 生物碱",
+    "抗癌先导"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "paper",
+     "title": "Practical synthesis of chetomin-type alkaloids",
+     "url": "https://doi.org/10.1126/science.aei2385",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei2385",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    10
+   ],
+   "title_en": "A trove of antiviral TRIM family E3 ligases in reptiles",
+   "headline_zh": "绿鬣蜥 cDNA 文库筛出使登革病毒复制下降约 10⁴ 倍的 TRIM",
+   "summary_zh": "作者筛选绿鬣蜥 cDNA 文库，发现一种爬行动物 TRIM 家族 E3 泛素连接酶，在人细胞中使登革病毒复制降低约 10,000 倍。实验演化鉴定出正黄病毒衣壳蛋白是 harbingerTRIM 限制作用的关键决定因素，显示 TRIM 在病毒感染中趋同靶向病毒衣壳。harbingerTRIM 位于多种鳞状爬行动物基因组中一个内源化 Harbinger 转座子附近，拷贝数各异；对爬行动物 harbingerTRIM 变体的抽样分析显示抗病毒特性存在差异。",
+   "why_it_matters_zh": "提示非哺乳动物基因组是被严重低估的抗病毒防御资源库，也为衣壳靶向策略提供了新的分子工具。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "TRIM",
+    "登革病毒",
+    "爬行动物",
+    "衣壳"
+   ],
+   "records": [
+    {
+     "ref": 10,
+     "channel": "paper",
+     "title": "A trove of antiviral TRIM family E3 ligases in reptiles",
+     "url": "https://doi.org/10.1126/science.adz8341",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.adz8341",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    27
+   ],
+   "title_en": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago",
+   "headline_zh": "Fordata 岛岩厦出土 Sahul 特有袋鼠，指示跨 100 km 开阔海的刻意运输",
+   "summary_zh": "在 Tanimbar 群岛 Fordata 岛的 Elivavan 岩厦，作者发现大量两种小袋鼠（Notamacropus agilis 与 Thylogale sp.）遗存，年代可靠定在约 4.2 万年前，与该岛最早人类占据同时。这两个类群为 Sahul 特有且极不擅跨水扩散，自然定殖可能性极低。",
+   "why_it_matters_zh": "为早期现代人具备预先规划与主动改造生态的能力提供了直接动物考古证据，把此类行为的记录大幅提前。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "Wallacea",
+    "动物转运",
+    "现代人扩散"
+   ],
+   "records": [
+    {
+     "ref": 27,
+     "channel": "paper",
+     "title": "Deliberate translocation of two wallaby species to Wallacea 42,000 years ago",
+     "url": "https://doi.org/10.1126/science.aeh5214",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeh5214",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    39
+   ],
+   "title_en": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+   "headline_zh": "工程化局域无序解锁快离子传导，4.6 V 下循环 5900 次",
+   "summary_zh": "作者在超越常规超浓电解液范畴之外，构建了晶态锂键介导的金属—有机框架电解质。原始层状晶体离子传输有限，依从头算计算指导引入局域无序后获得快传导。所得无序电解质电化学窗口 0–5.1 V，支持稳定锂沉积/剥离超过 3000 小时，并继承熔融浸润能力以实现与电极的紧密接触；Li||LiCoO₂ 全固态电池在 4.6 V 截止电压、0.8 MPa 下循环 5900 次后保持约 80% 容量。",
+   "why_it_matters_zh": "同时兼顾离子电导、电化学稳定、力学可塑与成本，是固态电解质长期难以兼得的四项指标，且低压堆叠条件更接近实用。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "固态电解质",
+    "锂金属电池",
+    "MOF",
+    "局域无序"
+   ],
+   "records": [
+    {
+     "ref": 39,
+     "channel": "paper",
+     "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+     "url": "https://doi.org/10.1126/science.aei8355",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei8355",
+     "published": "2026-12-03T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[6][18][60] 超导量子比特的里程碑与 Anthropic 的量子破码算法、后量子密码迁移——三条线索指向同一件事：量子威胁的时间表正在被重新讨论，但报道多为新闻性内容，需等原始论文或技术报告再评估。",
+  "[88] NIH 拟要求受资助者在投稿时即公开手稿的预印本强制政策，若落地将改变生物医学出版与同行评审的节奏，值得跟踪正式文本。",
+  "[84] 实验室培养的人类胚胎模型与真实胚胎存在分子层面差异——对依赖此类模型的早期发育研究是方法学警示，待原文核实具体差异维度。",
+  "[20] Nature 对 Pin1–p53 经典工作发出 Editorial Expression of Concern，涉及该通路的研究者应留意后续结论。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 371,
+   "dup_in_run": 0,
+   "already_seen": 241,
+   "dropped_by_penalty": 4,
+   "dropped_by_window": 25,
+   "unique": 101,
+   "candidates": 50
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 156,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 115,
+   "unique": 41,
+   "candidates": 40
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 113,
+   "kept": 111,
+   "elapsed_s": 0.88,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.36,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 13,
+   "kept": 0,
+   "elapsed_s": 0.57,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.31,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 42,
+   "kept": 42,
+   "elapsed_s": 1.41,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 143,
+   "kept": 143,
+   "elapsed_s": 1.83,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 46,
+   "kept": 46,
+   "elapsed_s": 1.54,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2,
+   "elapsed_s": 1.27,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 1.85,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.76,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.91,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 1.89,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.43,
+   "error": ""
+  }
+ ]
+}
