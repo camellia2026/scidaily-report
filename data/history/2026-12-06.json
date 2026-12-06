@@ -1,0 +1,649 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06 10:29 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今天值得关注的条目集中在三个方向。第一，计算数学与科学计算有两篇方法学论文，分别用张量分解加速湍流降阶模型、用轨迹基 RBF 配置法求解曲面对流扩散方程，都给出了可复现的代码与量化加速比。第二，生命科学方面，血液干细胞体外扩增 500 倍、基底放射状胶质细胞在古脑区的演化分布、以及近万例膝骨关节炎非药物疗法的系统分析，提供了从机制到临床证据的多个层次。第三，天文与行星科学有 Gaia 半个任务周期的数据释放和火星陨石坑内冰川的识别。此外，Nature 与 JAMA 的若干新闻条目涉及科研政策、公共卫生与 AI 议题，但多为报道性内容，材料有限，仅择要列入观察清单。",
+ "items": [
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "Accelerating Galerkin Reduced-Order Models for Incompressible Turbulent Flows with Tensor Decomposition",
+   "headline_zh": "用 CP 张量分解压缩对流张量，湍流降阶模型提速十倍以上",
+   "summary_zh": "Galerkin 降阶模型（G-ROM）在层流中高效，但湍流需要数百至数千个模态，三阶对流张量的存储与每步收缩运算使标准 G-ROM 实际不可用。作者用 CANDECOMP/PARAFAC（CP）分解将对流张量近似为若干秩一张量之和，并利用该张量的部分反对称性，推导出 CP 分解保持这一性质的两个条件；同时用 SVD 考察对流张量的低秩结构，对比 CPD-ROM 与 SVD-ROM 的表现。在二维周期流到三维湍流的算例上，CPD-ROM 相对标准 G-ROM 至少提速 10 倍，非线性项计算成本降低 16.7 倍；保持反对称性的版本在重现与预测两种工况下稳定性更好，并允许使用更小的秩。",
+   "why_it_matters_zh": "湍流降阶模型此前受限于对流张量的高阶计算复杂度，难以用于需要实时反复求解的场景（如流动控制）。把张量分解引入并显式保持反对称结构，使大模态数 G-ROM 在精度不牺牲的前提下变得可算，这是从“能建模”到“能用于控制回路”的一步。",
+   "discipline": "数学与计算数学",
+   "importance": 9,
+   "tags": [
+    "降阶模型",
+    "张量分解",
+    "湍流",
+    "科学计算"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "paper",
+     "title": "Accelerating Galerkin Reduced-Order Models for Incompressible Turbulent Flows with Tensor Decomposition",
+     "url": "https://doi.org/10.1137/25m1764293",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m1764293",
+     "published": "2026-12-04T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    18
+   ],
+   "title_en": "Trajectory-Based RBF Collocation Method via Closest-Point Embedding for Surface Advection-Diffusion Equations",
+   "headline_zh": "轨迹基 RBF 配置法求解曲面对流扩散方程，证明无算子分裂误差",
+   "summary_zh": "作者提出轨迹基径向基函数（TBRBF）配置法，求解光滑紧流形上的曲面对流扩散方程。方法用特征线处理对流、用 Kansa 型 RBF 配置处理扩散，得到算子分裂的特征系统（OSC）。关键工作是通过最近点映射及沿法向常值延拓，把曲面 PDE 嵌入窄带区域，严格证明 OSC 系统与原曲面 PDE 等价；再用内蕴方法在图册每个坐标卡上构造带前推算子的时间连续嵌入 PDE，并证明其与窄带内 OSC 系统等价，从而说明方法不引入算子分裂误差。曲面 OSC 系统随后可作外蕴或内蕴离散。数值实验验证了稳定性和精度，论文获 SIAM 可复现性徽章，代码与数据已公开。",
+   "why_it_matters_zh": "曲面 PDE 的算子分裂方法通常难以避免分裂误差，且误差分析依赖曲面近似。该文把等价性证明做在嵌入窄带上，使“无分裂误差”成为可证命题而非数值观察，为曲面输运问题提供了有理论保证的离散框架。",
+   "discipline": "数学与计算数学",
+   "importance": 8,
+   "tags": [
+    "RBF 配置法",
+    "曲面 PDE",
+    "最近点方法",
+    "可复现研究"
+   ],
+   "records": [
+    {
+     "ref": 18,
+     "channel": "paper",
+     "title": "Trajectory-Based RBF Collocation Method via Closest-Point Embedding for Surface Advection-Diffusion Equations",
+     "url": "https://doi.org/10.1137/25m1784065",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m1784065",
+     "published": "2026-12-04T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    23
+   ],
+   "title_en": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+   "headline_zh": "靶向一个代谢酶，小鼠造血干细胞体外 30 天扩增约 500 倍",
+   "summary_zh": "熊本大学团队发现一种机制，使造血干细胞在增殖的同时保留分化为全部血细胞类型的能力。通过靶向一个关键代谢酶，研究者在实验室培养中 30 天内将功能性小鼠造血干细胞扩增约 500 倍。成果发表于 Nature Communications。",
+   "why_it_matters_zh": "造血干细胞移植的瓶颈之一是供体细胞数量不足，而体外培养往往导致干细胞失去干性。若该代谢靶点在人类细胞中可迁移，扩增倍数直接对应可移植细胞来源的扩大；目前证据仅限小鼠，人体适用性尚待验证。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "造血干细胞",
+    "代谢调控",
+    "再生医学",
+    "体外扩增"
+   ],
+   "records": [
+    {
+     "ref": 23,
+     "channel": "news",
+     "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+     "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T21:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+   "headline_zh": "基底放射状胶质细胞并非新皮层专属，古脑区可能是其演化来源",
+   "summary_zh": "哺乳动物大脑并非均匀演化：新皮层在某些谱系中扩张，而海马体等较古老区域相对保守。基底放射状胶质细胞（bRG）支持新皮层生长，在灵长类中丰富、在小鼠新皮层中罕见。该研究追问 bRG 是否也存在于其他脑区，以及其丰度与多样性如何演化，材料中未给出具体结果与物种结论。",
+   "why_it_matters_zh": "把 bRG 的分布从新皮层扩展到更古老的脑区，会改变“新皮层扩张驱动 bRG 演化”的单一叙事，为比较神经发生提供新的解剖学切入点。具体结论需查原文。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "神经干细胞",
+    "演化发育生物学",
+    "海马体"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "news",
+     "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+     "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T22:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+   "headline_zh": "139 项试验、近万人的分析：支具、水疗与运动优于多种高技术疗法",
+   "summary_zh": "一项对 139 项临床试验、近 10,000 名受试者的分析显示，膝关节支具、水疗和运动是膝骨关节炎最有前景的非药物疗法。这些简单干预的表现超过若干高技术替代方案，可在不承担常用抗炎药风险的前提下缓解疼痛、恢复活动能力。",
+   "why_it_matters_zh": "膝骨关节炎的非药物选项长期缺乏跨疗法的横向比较。该分析把低成本干预置于与高技术方案同一标尺上，对临床处方与支付决策有直接参考价值；但结论受纳入试验异质性限制。",
+   "discipline": "医学",
+   "importance": 8,
+   "tags": [
+    "骨关节炎",
+    "非药物干预",
+    "系统评价",
+    "循证医学"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "news",
+     "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T17:50:11+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+   "headline_zh": "Gaia 释放 11 年任务中一半观测数据，含数千候选系外行星与迄今最多“休眠”黑洞",
+   "summary_zh": "欧空局 Gaia 任务发布其 11 年寿命中收集的一半观测数据，构成对银河系及其周边最广泛的巡天。数据中揭示数千颗新的候选系外行星，以及迄今数量最多的、潜伏在其他恒星周围的“休眠”黑洞。",
+   "why_it_matters_zh": "休眠黑洞不吸积、不发光，只能通过引力效应识别，是黑洞质量分布统计中此前严重缺失的一类。半程数据的公开使这类天体的样本量出现跃升，也把系外行星搜索扩展到银河系尺度。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "Gaia",
+    "天体测量",
+    "休眠黑洞",
+    "系外行星",
+    "数据释放"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+     "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T16:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+   "headline_zh": "火星陨石坑内的隐蔽冰川，以高耸的冰岩壁收尾",
+   "summary_zh": "科学家在部分火星撞击坑内部识别出一组不寻常的冰川，其末端形成高耸的冰与岩石壁。这类冰沉积可能揭示火星的气候历史，并有助于评估未来载人任务可用的水资源。材料未给出具体探测手段与分布数量。",
+   "why_it_matters_zh": "火星冰川的形态与末端结构关系到冰的纯度、厚度与可开采性，是原位资源利用评估的直接输入；同时其沉积形态可作为古气候模型的约束。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "火星",
+    "冰川",
+    "水资源",
+    "古气候"
+   ],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "news",
+     "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
+     "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T11:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "Microbial community successfully engineered to convert biomass into platform chemicals",
+   "headline_zh": "工程化微生物群落把生物质转化为平台化学品",
+   "summary_zh": "降解坚韧植物细胞壁通常需要苛刻化学处理或昂贵的外源酶。厌氧真菌（如某些食草动物肠道中的种类）在无氧条件下擅长分解坚韧草类与植物纤维。该研究构建了工程化微生物群落，成功将生物质转化为平台化学品。材料未披露具体菌群组成、产物种类与产量。",
+   "why_it_matters_zh": "把厌氧真菌的降解能力与工程化群落结合，有望绕开预处理环节的化学与酶成本，是生物炼制降本的一条路径；产物与滴度未知，工业化可行性尚不能判断。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "微生物群落",
+    "生物质转化",
+    "厌氧真菌",
+    "平台化学品"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
+     "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T13:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+   "headline_zh": "一种陶瓷催化剂在 CO2 转化与水分解制氢之间切换",
+   "summary_zh": "KAIST 团队开发出一种催化剂，既能将工厂排放的 CO2 转化为化工原料，也能在需要时分解水制氢。该催化剂可根据原料供应或生产需求在两种反应之间切换，并在切换过程中保持稳定运行。",
+   "why_it_matters_zh": "单一装置按需在碳利用与制氢之间切换，意味着同一套硬件可以匹配波动的原料与市场需求，减少闲置。这是碳利用与氢能两条路线在器件层面的耦合尝试；材料未给出活性、选择性或寿命数据。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "催化剂",
+    "CO2 转化",
+    "制氢",
+    "陶瓷材料"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "news",
+     "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+     "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T19:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    37
+   ],
+   "title_en": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+   "headline_zh": "德国洞穴出土 4 万年前猛犸象牙鸟雕，仅两厘米长",
+   "summary_zh": "在德国一处洞穴中发现两件猛犸象牙雕刻的鸟类雕像，距今约 4 万年，长度仅两厘米，却捕捉到极为逼真的特征与行为，被评为“年度发现”。其细节展示了早期现代人类成熟的艺术能力。",
+   "why_it_matters_zh": "如此小尺度上的写实与行为刻画，把早期现代人类的造型能力与观察精度推到更早的时间点，为象征行为起源的讨论提供新实物；具体年代学与归属文化需查原文。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "旧石器时代",
+    "象牙雕刻",
+    "象征行为",
+    "德国"
+   ],
+   "records": [
+    {
+     "ref": 37,
+     "channel": "news",
+     "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T05:21:30+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+   "headline_zh": "CT 扫描破解 400 余年沉船组合锁的四字母密码",
+   "summary_zh": "科学家用先进 CT 扫描技术破解了一把从 400 多年前沉船中打捞出的组合锁的四字母密码。这一发现解开数百年之谜，同时引出关于该锁所保护财物及其密码含义的新问题。",
+   "why_it_matters_zh": "对不可拆解的金属文物，CT 提供了不破坏器物的内部结构读取手段，使“使用中的”机械状态成为可研究对象。方法学意义大于个案本身。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "CT 扫描",
+    "沉船文物",
+    "无损检测"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "news",
+     "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T16:49:51+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+   "headline_zh": "模拟显示玻璃转变附近控制粒子逃逸的局部结构随“强-脆”性改变",
+   "summary_zh": "分子科学研究所的模拟工作表明，在模型过冷液体中，通过密度把行为从“强”调到“脆”时，控制粒子逃出邻居“笼子”的局部结构随之改变。强性区域中，跳跃速率的涨落由一小群近邻之间的距离变化控制；脆性区域中则依赖延伸到周围更远处的重排；对所研究的最低温度下较小粒子，还依赖局部堆积空间。",
+   "why_it_matters_zh": "玻璃转变的微观判据长期在“局部”与“协同”之间摇摆。该结果给出一个可检验的调和：控制变量本身随液体脆性变化，提示用单一结构指标预测动力学在不同体系间不可移植。",
+   "discipline": "综合",
+   "importance": 6,
+   "tags": [
+    "玻璃转变",
+    "过冷液体",
+    "分子模拟",
+    "动力学异质性"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "news",
+     "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+     "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-06T01:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    36
+   ],
+   "title_en": "Cyborg insects selected for earthquake rescue field trials",
+   "headline_zh": "昆士兰大学遥控“半机械昆虫”进入地震搜救实地演练",
+   "summary_zh": "昆士兰大学研发的远程遥控半机械昆虫，将根据与新南威尔士州消防救援局的新研究协议，在模拟搜救场景中接受测试。",
+   "why_it_matters_zh": "昆虫尺度机器人在废墟缝隙中的通过能力是轮式与履带平台难以替代的；从实验室演示走向与消防部门的联合演练，是这类平台接受实际操作流程检验的关键一步。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "半机械昆虫",
+    "搜救机器人",
+    "实地测试"
+   ],
+   "records": [
+    {
+     "ref": 36,
+     "channel": "news",
+     "title": "Cyborg insects selected for earthquake rescue field trials",
+     "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T03:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+   "headline_zh": "中国西南“缺失的千年”或源于证据缺失，而非人类缺席",
+   "summary_zh": "在全新世中期，黄河与长江流域文明繁荣，而中国西南地区似乎近乎无人居住，这一时期被称为“缺失的千年”，其原因不明。该文提出，考古证据的稀少可能反映的是证据缺失而非人类活动缺失。材料未给出具体论证与数据。",
+   "why_it_matters_zh": "若成立，这将把区域考古空白从“人口史事实”重新归类为“采样与保存偏差问题”，直接影响该区域后续调查策略的设计。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "全新世",
+    "中国西南",
+    "考古空白",
+    "调查偏差"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+     "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-05T15:20:01+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[4] The super El Niño is peaking — forecasts for 2027 are ominous（Nature）：涉及厄尔尼诺峰值与 2027 年预测，对气候与农业研究者有直接关联，但材料仅有标题，待获取正文后评估。",
+  "[11] The US Lost Measles Elimination Status—What Now?（JAMA）：美国失去麻疹消除状态，属公共卫生政策节点性事件，摘要仅一句，需补充具体数据后再报。",
+  "[15] What the world’s biggest AI research conference reveals about the future of the field（Nature）：对 AI 领域方向判断有参考价值，但为会议观察性报道，非研究产出。",
+  "[3] Why AI alone can’t end language inequality in science（Nature）：涉及科研语言不平等的政策讨论，与科研人员切身相关，材料不足以支撑具体结论。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 135,
+   "dup_in_run": 0,
+   "already_seen": 1,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 115,
+   "unique": 18,
+   "candidates": 18
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 157,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 138,
+   "unique": 19,
+   "candidates": 19
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 81,
+   "kept": 80,
+   "elapsed_s": 0.82,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.26,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.74,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.65,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 42,
+   "kept": 42,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.19,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 4,
+   "kept": 4,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.82,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 0.53,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.26,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.23,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.26,
+   "error": ""
+  }
+ ]
+}
