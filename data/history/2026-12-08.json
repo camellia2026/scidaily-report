@@ -1,0 +1,752 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08 15:11 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今天值得关注的条目集中在方法学与机理层面：计算数学方向出现了一类用低秩粗解器重构 Parareal 并行时间积分的新算法，并附带可复现代码；化学方向有光化学解构烯烃、把烯烃转化为烷基化试剂的路线；生命科学方向则包括 MALT1 蛋白酶以“触手”式结构捕获底物的机制、天然抗生素 gladiolin 通过耗竭葡萄糖来“解除”白色念珠菌致病形态的策略，以及水合质子核心结构的新证据。天文与行星科学方面，PDS 70 原行星系统与太阳系早期相似性的观测、天王星与海王星深部氧丰度差异对形成来源的约束，都提供了新的比较行星学线索。需要提醒的是，本批多为媒体转述，具体方法与数据须回到原文核对。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Photochemical deconstruction of alkenes into alkylating reagents",
+   "headline_zh": "光化学“拆解”烯烃，直接转化为烷基化试剂",
+   "summary_zh": "Nature 在线发表的这篇论文报告了一条光化学路线，将烯烃解构并转化为烷基化试剂。候选材料仅提供标题与上线信息，摘要正文未给出，具体光化学条件、底物范围与产物类型无法从现有信息确认。",
+   "why_it_matters_zh": "若成立，这意味着大宗烯烃可直接作为烷基化试剂的来源，绕开传统上依赖卤代烃或有机金属试剂的制备路径；但本条信息量有限，建议直接查阅原文评估适用范围。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "光化学",
+    "烯烃转化",
+    "烷基化"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "Photochemical deconstruction of alkenes into alkylating reagents",
+     "url": "https://www.nature.com/articles/s41586-026-11502-7",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11502-7",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Modular, portable, high-end microscopy inside and outside the lab",
+   "headline_zh": "模块化便携式高端显微系统，实验室内外皆可用",
+   "summary_zh": "Nature 在线发表，主题为模块化、可携带的高端显微成像系统，强调在实验室之外场景的使用能力。候选材料未提供摘要正文，具体光学架构、分辨率指标与应用演示无法确认。",
+   "why_it_matters_zh": "高端显微能力从固定平台走向可搬运、可模块化配置，可能改变野外、临床或现场成像的可行性边界；具体性能需查原文。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "显微成像",
+    "仪器小型化"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Modular, portable, high-end microscopy inside and outside the lab",
+     "url": "https://www.nature.com/articles/s41586-026-11504-5",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11504-5",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "A Parareal Algorithm with Low-Rank Coarse Solvers",
+   "headline_zh": "用低秩粗解器改造 Parareal 并行时间积分",
+   "summary_zh": "该文提出一类新的 Parareal 算法，借助局部化降阶基方法的思想，用截断 SVD 构造粗解器——这些 SVD 逼近的是把某一时间区间初值映射到区间末端解的传递算子。利用随机化 SVD，这些低秩近似可通过对随机初值求局部细解而以完全并行的方式获得。作者给出了基于传递算子奇异值的先验与后验误差界；数值实验显示其可显著优于单步粗解器的 Parareal，同时通过用更多独立局部求解换取更少全局迭代，进一步提高并行度。论文获 SIAM 可复现性徽章，代码与数据公开。",
+   "why_it_matters_zh": "把粗解器的构造从“简化物理模型”转为“数据驱动的低秩近似”，并给出可计算的误差界，使并行时间积分的精度与并行度可以同时调节；对需要长时间积分的大规模并行求解有直接的方法学价值。",
+   "discipline": "数学与计算数学",
+   "importance": 4,
+   "tags": [
+    "并行时间积分",
+    "Parareal",
+    "降阶模型",
+    "随机SVD",
+    "可复现"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "A Parareal Algorithm with Low-Rank Coarse Solvers",
+     "url": "https://doi.org/10.1137/25m1787562",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m1787562",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "ThinkUnify: A Unified Multimodal Framework for Multi-Round Visual Understanding and Generation Enhancement",
+   "headline_zh": "ThinkUnify：统一多模态框架兼顾多轮视觉理解与生成",
+   "summary_zh": "IJCV 刊发，提出面向多轮交互的统一多模态框架，同时增强视觉理解与视觉生成。候选材料仅给出标题，具体架构、训练策略与评测结果无法从现有信息确认。",
+   "why_it_matters_zh": "理解与生成长期分属两套建模范式，统一框架若能在多轮设定下同时提升两者，会影响多模态系统的设计取向；需查原文核实增益幅度。",
+   "discipline": "计算机",
+   "importance": 3,
+   "tags": [
+    "多模态",
+    "视觉理解",
+    "视觉生成"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "ThinkUnify: A Unified Multimodal Framework for Multi-Round Visual Understanding and Generation Enhancement",
+     "url": "https://doi.org/10.1007/s11263-026-03142-1",
+     "journal": "International Journal of Computer Vision",
+     "tier": "T1",
+     "doi": "10.1007/s11263-026-03142-1",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Implicit Semantic Recovery and Matching: A Unified Probabilistic Perspective for Zero-Shot Video Moment Localization",
+   "headline_zh": "从统一概率视角做零样本视频片段定位",
+   "summary_zh": "IJCV 刊发，针对零样本视频时刻定位提出“隐式语义恢复与匹配”的统一概率框架。候选材料仅提供标题，具体概率建模方式与实验结论无法确认。",
+   "why_it_matters_zh": "零样本定位的关键在于查询与视频片段之间的语义鸿沟，概率化表述若能统一恢复与匹配两个环节，对跨域检索类任务有参考价值。",
+   "discipline": "计算机",
+   "importance": 3,
+   "tags": [
+    "视频时刻定位",
+    "零样本",
+    "概率模型"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Implicit Semantic Recovery and Matching: A Unified Probabilistic Perspective for Zero-Shot Video Moment Localization",
+     "url": "https://doi.org/10.1007/s11263-026-03155-w",
+     "journal": "International Journal of Computer Vision",
+     "tier": "T1",
+     "doi": "10.1007/s11263-026-03155-w",
+     "published": "2026-12-06T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "How computers can check an AI-generated math proof",
+   "headline_zh": "计算机如何校验 AI 生成的数学证明",
+   "summary_zh": "Phys.org 报道围绕“AI 智能体攻破长期未解数学问题”引发的争论，讨论计算机辅助证明校验的作用。文中引述数学家 Philip Gressman 称此前很多人忽视 AI，而这一事件使 AI 无法再被忽视。报道未给出具体校验技术细节。",
+   "why_it_matters_zh": "争点不在 AI 能否给出答案，而在答案能否被机器形式化验证；这决定了 AI 产出能否进入数学知识体系。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "自动定理证明",
+    "形式化验证",
+    "AI for Math"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "news",
+     "title": "How computers can check an AI-generated math proof",
+     "url": "https://phys.org/news/2026-12-ai-generated-math-proof.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T03:40:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "Mathematicians prove a spectral property survives certain combinations used in quantum mechanics",
+   "headline_zh": "谱性质 (ωπ) 在量子力学所用的一类组合下得以保持",
+   "summary_zh": "Phys.org 报道数学家证明性质 (ωπ) 在特定组合运算下仍然成立。该性质刻画的是：算子的标准谱与其上半 Fredholm 谱之差，恰为其有限重数的孤立特征值。研究关注在变换或组合对象时哪些性质被保留、哪些改变或消失。",
+   "why_it_matters_zh": "谱的稳定性结论是算子理论用于量子力学建模时的前提之一；明确哪类组合不破坏该性质，为后续把结论迁移到复合系统提供依据。",
+   "discipline": "数学与计算数学",
+   "importance": 3,
+   "tags": [
+    "算子谱理论",
+    "Fredholm谱",
+    "量子力学数学基础"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "news",
+     "title": "Mathematicians prove a spectral property survives certain combinations used in quantum mechanics",
+     "url": "https://phys.org/news/2026-12-mathematicians-spectral-property-survives-combinations.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T00:40:08+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "An octopus-like enzyme uses 'tentacles' to capture hard-to-reach proteins",
+   "headline_zh": "蛋白酶 MALT1 以“触手”状结构捕获难接近的底物",
+   "summary_zh": "洛桑大学免疫生物学系的研究组发现一种此前未知的蛋白捕获机制：蛋白酶 MALT1 伸出类似触手的结构去抓取靶标，方式类似章鱼。报道未给出结构解析手段与具体底物清单。",
+   "why_it_matters_zh": "底物识别长期被理解为活性位点与底物序列的匹配问题；若存在主动伸出的捕获结构，则靶向 MALT1 的药物设计需要考虑活性位点之外的识别界面。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "MALT1",
+    "蛋白酶",
+    "底物识别"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "news",
+     "title": "An octopus-like enzyme uses 'tentacles' to capture hard-to-reach proteins",
+     "url": "https://phys.org/news/2026-12-octopus-enzyme-tentacles-capture-hard.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-07T22:50:08+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Black hole signal is real but not from the 'point of no return,' study suggests",
+   "headline_zh": "黑洞信号确实存在，但并非来自事件视界",
+   "summary_zh": "剑桥大学天文学家确认了来自黑洞并合的微弱信号，但指出它不能像近期某项研究主张的那样用于探测事件视界。报道未说明信号的具体来源与分析方法。",
+   "why_it_matters_zh": "这直接修正了一项“用信号探测视界”的推论，提醒相关观测量的解释需要排除非视界起源；对黑洞并合信号的解读边界是一次收紧。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "黑洞",
+    "事件视界",
+    "引力波信号"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "news",
+     "title": "Black hole signal is real but not from the 'point of no return,' study suggests",
+     "url": "https://phys.org/news/2026-12-black-hole-real.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T05:10:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "AI platform fills missing slices and sharpens 3D electron microscope images",
+   "headline_zh": "深度学习平台 IsoVEM 补全并锐化三维电镜图像",
+   "summary_zh": "据 Structure（11 月 25 日）刊发的研究，深度学习平台 IsoVEM 可提升体电子显微镜（vEM）的轴向分辨率，并重建缺失的切片。报道未给出网络结构、训练数据规模与定量提升幅度。",
+   "why_it_matters_zh": "vEM 的轴向分辨率与切片缺失是连接组学与细胞器重建的常见瓶颈；若能在不增加采集负担的前提下补全与锐化，可降低高分辨率三维重建的采集成本。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "体电子显微镜",
+    "深度学习",
+    "图像重建"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "news",
+     "title": "AI platform fills missing slices and sharpens 3D electron microscope images",
+     "url": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T04:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "Three water molecules may form the core of a hydrated proton",
+   "headline_zh": "水合质子的核心可能由三个水分子构成",
+   "summary_zh": "Phys.org 报道，围绕过量质子在液态水中的传输与排布方式，物理化学界争论近一个世纪；新工作提出三水分子核心的图像。报道未说明所用量子化学或谱学方法及适用温区。",
+   "why_it_matters_zh": "质子在水中的传输机制直接关系到燃料电池与酶催化的效率建模；核心溶剂化结构的确定会改变对 Grotthuss 型传输路径的模拟假设。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "水合质子",
+    "质子传输",
+    "溶剂化结构"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "news",
+     "title": "Three water molecules may form the core of a hydrated proton",
+     "url": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T02:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Gobi Desert fossils reveal multiple velociraptor species",
+   "headline_zh": "戈壁化石显示存在多个伶盗龙物种",
+   "summary_zh": "美国自然历史博物馆与石溪大学领衔的研究基于一种判定“一个化石物种在哪里结束、另一个在哪里开始”的新方法，认为伶盗龙不止一个物种。成果发表于 PNAS。报道未给出新方法的具体判据。",
+   "why_it_matters_zh": "恐龙物种划分长期受个体变异与种间差异混淆之苦；可操作的分种方法若成立，会影响对白垩纪兽脚类多样性的估计。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "伶盗龙",
+    "物种划分",
+    "戈壁"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "news",
+     "title": "Gobi Desert fossils reveal multiple velociraptor species",
+     "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T00:20:08+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Unraveling the iridescence of peacock feathers: How genetics influence nanostructures",
+   "headline_zh": "孔雀羽毛虹彩：基因如何影响纳米结构",
+   "summary_zh": "埃尔朗根-纽伦堡大学团队与葡萄牙生物多样性研究中心合作，研究遗传变化如何影响羽毛内纳米结构的形成，进而产生色彩。成果发表于 PNAS。报道未说明所涉基因与结构表征手段。",
+   "why_it_matters_zh": "把“结构色”从描述性光学问题推进到基因型—纳米结构—表型的因果链，为理解鸟类色彩多样性的演化机制提供可检验的入口。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "结构色",
+    "纳米结构",
+    "羽毛"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "Unraveling the iridescence of peacock feathers: How genetics influence nanostructures",
+     "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T00:00:09+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "A distant planetary system may resemble our own in its early stages",
+   "headline_zh": "PDS 70 或类似太阳系早期形态",
+   "summary_zh": "西南研究院领衔的研究发现，距地球 370 光年的年轻原行星系统 PDS 70 与太阳系早期存在相似之处。PDS 70 位于半人马座，是首个被直接成像到正在形成行星（原行星）阶段的系统。报道未给出对比所依据的具体观测量。",
+   "why_it_matters_zh": "直接成像到原行星阶段的系统极少，把它作为太阳系早期的“活样本”比较，可约束行星形成与盘演化的时间序列。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "原行星系统",
+    "PDS 70",
+    "直接成像"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "A distant planetary system may resemble our own in its early stages",
+     "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-07T23:20:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    33
+   ],
+   "title_en": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
+   "headline_zh": "超快工艺将未处理木材与农业废弃物转为纤维素纳米晶",
+   "summary_zh": "Phys.org 报道一种超快工艺，可直接以未处理木材、竹材和作物秸秆等生物质为原料制备纤维素纳米晶。现有方法普遍步骤多、耗时长且可能带来环境负担。报道未说明反应条件、产率与所得纳米晶的形貌指标。",
+   "why_it_matters_zh": "跳过预处理环节是降低纤维素纳米晶成本的关键；若产率与品质可维持，这类材料替代塑料的经济性门槛会明显下移。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "纤维素纳米晶",
+    "生物质",
+    "绿色制备"
+   ],
+   "records": [
+    {
+     "ref": 33,
+     "channel": "news",
+     "title": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
+     "url": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-07T23:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    38
+   ],
+   "title_en": "Stretching diamonds unlocks a hidden quantum power",
+   "headline_zh": "拉伸金刚石可调控缺陷发光，用作量子传感",
+   "summary_zh": "ScienceDaily 报道，研究人员发现对金刚石施加拉伸或压缩，可可预测地改变其内部缺陷发出的光，从而把这些缺陷变成微观测量工具。报道未说明缺陷类型、应变范围与灵敏度指标。",
+   "why_it_matters_zh": "若应变—发光关系可预测且可逆，则应力本身成为一种无需改变材料成分的量子态调控旋钮，对超灵敏量子传感器的设计有直接意义。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "金刚石色心",
+    "应变调控",
+    "量子传感"
+   ],
+   "records": [
+    {
+     "ref": 38,
+     "channel": "news",
+     "title": "Stretching diamonds unlocks a hidden quantum power",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-07T09:43:30+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    39
+   ],
+   "title_en": "A natural antibiotic disarms a deadly fungus without killing it",
+   "headline_zh": "天然抗生素 gladiolin 通过“耗糖”解除白念珠菌致病性",
+   "summary_zh": "ScienceDaily 报道，天然细菌抗生素 gladiolin 能关闭潜在致死真菌 Candida albicans 的侵袭行为：它诱使真菌快速耗尽葡萄糖供应，迫使其回到危害较低的形态。gladiolin 还能增强现有抗真菌药物的效力，可能减少对高毒性剂量的依赖。报道未给出分子靶点与体内数据。",
+   "why_it_matters_zh": "不杀菌而“解除武装”的策略理论上对耐药选择压力更小；若与现有药物联用可降低剂量，对侵袭性念珠菌感染的治疗窗口是实质性扩展。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "抗真菌",
+    "白念珠菌",
+    "抗毒力策略",
+    "药物联用"
+   ],
+   "records": [
+    {
+     "ref": 39,
+     "channel": "news",
+     "title": "A natural antibiotic disarms a deadly fungus without killing it",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-07T09:35:53+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+   "headline_zh": "天王星与海王星深部氧丰度不同，形成来源或不同",
+   "summary_zh": "国际团队结合大气观测与计算机模型发现，海王星深部大气的氧丰度显著高于天王星。这一化学差异提示两颗冰巨星可能并非来自同一宇宙物质储库，与以往认识不同。报道未给出反演所依赖的观测波段与模型假设。",
+   "why_it_matters_zh": "冰巨星形成模型通常默认二者共享同一形成区域；若深部氧丰度确实分异，则太阳系外缘的物质混合与迁移历史需要重写。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "冰巨星",
+    "天王星",
+    "海王星",
+    "形成历史"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "news",
+     "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-07T09:28:44+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[6] AI 生成数学证明的机器校验：争论已从“AI 能否解题”转向“证明能否被形式化验证”，后续值得跟踪相关校验工具与形式化数学库的进展。",
+  "[11] IsoVEM 类方法在体电镜中的落地：补切片与提轴向分辨率若成为常规流程，会改变连接组学项目的采集与算力预算分配。",
+  "[39] 抗毒力（anti-virulence）而非杀菌的抗真菌路线：gladiolin 的“耗糖”机制是否能推广到其他病原真菌，以及联用剂量能否在体内成立，是关键待验证点。",
+  "[40] 冰巨星深部化学分异：氧丰度差异对形成模型的约束需要更多观测检验，可作为比较行星学下一阶段的核心问题跟踪。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 45,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 39,
+   "unique": 5,
+   "candidates": 5
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 177,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 142,
+   "unique": 35,
+   "candidates": 35
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 7,
+   "kept": 7,
+   "elapsed_s": 0.68,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.37,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.12,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 3.76,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 3.9,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 3,
+   "kept": 3,
+   "elapsed_s": 2.9,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1,
+   "elapsed_s": 5.2,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.43,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.51,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 0.59,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.11,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.37,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.25,
+   "error": ""
+  }
+ ]
+}
