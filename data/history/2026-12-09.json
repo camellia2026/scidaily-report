@@ -1,0 +1,762 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09 13:58 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以 Nature 的人物特写与机构新闻为主，真正可解读的研究性内容集中在计算数学与科学计算方向——SIAM Journal on Scientific Computing 一次性上线多篇方法论文，覆盖对称拟定线性系统、叠层衍射相位恢复、时间依赖 PDE 的并行预条件、高维 HJB 方程的张量网络解法以及界面最优设计的水平集格式。医学侧 JAMA 的 ADHD 综述提供了较完整的流行病学与治疗路径信息，另有关于美国州级性别肯定激素治疗禁令效果的研究。科学媒体侧值得关注的是热力学第二定律统一推导流体与薛定谔方程的理论工作、CERN 稀有 K 介子衰变的改进测量，以及若干天体物理与地球系统观测结果。需提醒：Nature 多条为人物/政策报道，缺乏方法细节，本简报不作研究性解读。",
+ "items": [
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "TriCG with Deflated Restarting for Symmetric Quasi-Definite Linear Systems",
+   "headline_zh": "用收缩重启加速 TriCG：针对对称拟定系统的收敛性补丁",
+   "summary_zh": "TriCG 是 Montoison 与 Orban 提出的短递推迭代法，利用对称拟定（SQD）系统的块结构，性能优于 SYMMLQ，但当非对角块含有大量大椭圆奇异值时收敛明显变慢。作者为此设计收缩（deflation）策略，构造了带收缩重启的广义 Saunders–Simon–Yip 过程来生成收缩子空间，并据此提出 TriCG-DR；同一子空间还可复用于多右端项 SQD 系统。数值实验显示性能优于原方法，代码与数据已公开并获 SIAM 可复现性徽章。",
+   "why_it_matters_zh": "SQD 系统是约束优化与鞍点问题的标准形式，收敛慢一直是 TriCG 相对 MINRES 类方法的短板；把收缩子空间同时用于多右端项，意味着在参数扫描、多载荷工况等场景下可摊薄子空间构造开销。",
+   "discipline": "数学与计算数学",
+   "importance": 3,
+   "tags": [
+    "数值线性代数",
+    "迭代法",
+    "收缩",
+    "可复现性"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "TriCG with Deflated Restarting for Symmetric Quasi-Definite Linear Systems",
+     "url": "https://doi.org/10.1137/26m1841240",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/26m1841240",
+     "published": "2026-12-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "MAGPIE: Multilevel–Adaptive–Guided Solver for Ptychographic Phase Retrieval",
+   "headline_zh": "把 PIE 写成二次代理模型的最小化，再用多重网格求解",
+   "summary_zh": "叠层衍射相位恢复是非凸且病态的反问题。作者将原非线性反问题重构为对二次代理模型的迭代最小化，该代理模型是原目标的上界（majorizer），既保证收敛性质，又把 PIE 系列算法纳入同一框架；随后用多重网格法求解代理模型，得到 MAGPIE。报告称在收敛速度与重建质量上相对传统方法有实质提升，代码与数据公开并获 SIAM 可复现性徽章。",
+   "why_it_matters_zh": "把 PIE 家族解释为某一代理目标的求解实例，为算法改进提供了优化论语言；多重网格的引入针对的正是相位恢复中最耗时的低频误差传播，这对同步辐射与电镜成像的高通量重建有直接价值。",
+   "discipline": "数学与计算数学",
+   "importance": 3,
+   "tags": [
+    "相位恢复",
+    "多重网格",
+    "非凸优化",
+    "代理模型"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "paper",
+     "title": "MAGPIE: Multilevel–Adaptive–Guided Solver for Ptychographic Phase Retrieval",
+     "url": "https://doi.org/10.1137/25m183537x",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m183537x",
+     "published": "2026-12-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Parallel Implementation of Block \\({\\epsilon}\\)-Circulant Preconditioners for Linear Time-Dependent PDEs",
+   "headline_zh": "块 ε-循环预条件的分布式实现：时间维 FFT 与空间块求解怎么摆数据",
+   "summary_zh": "块 ε-循环（BEC）预条件对时间依赖 PDE 的 all-at-once 系统有严格收敛理论，但并行实现与实测性能此前少有探索。作者围绕两个计算环节组织分布式实现：一维向量上的时间维 FFT，以及复值空间块求解。前者比较了直接并行 FFT、部分重分布与完全重分布三种数据布局，后者比较了实值等价形式与直接复值形式。扩散与对流-扩散问题的实验表明，完全重分布顺序 FFT 加直接复值 AMG 的组合在测试的 BEC-GMRES 变体中最快，并优于顺序时间步进与 MGRIT。",
+   "why_it_matters_zh": "all-at-once 方法长期停留在理论优美、实现困难的阶段；这篇给出了数据布局层面的可操作结论（哪种重分布值得做、复值求解器是否该绕开实值化），对想把时间并行真正跑起来的团队是直接的工程参考。",
+   "discipline": "数学与计算数学",
+   "importance": 3,
+   "tags": [
+    "时间并行",
+    "预条件",
+    "分布式计算",
+    "AMG"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Parallel Implementation of Block \\({\\epsilon}\\)-Circulant Preconditioners for Linear Time-Dependent PDEs",
+     "url": "https://doi.org/10.1137/25m1756739",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m1756739",
+     "published": "2026-12-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Solving High-Dimensional Hamilton–Jacobi–Bellman Equations with Functional Hierarchical Tensor",
+   "headline_zh": "带扩散的随机控制 HJB 方程：函数型层次张量加基于 sketch 的子程序",
+   "summary_zh": "针对随机控制设定（布朗运动下的受控粒子）下的高维 HJB 方程，作者采用函数型层次张量作为解的表达形式。扩散项的存在使确定性最优控制的常规张量网络方法失效，因此改用一般性的回归形式：损失为 Bellman 一致性误差加 Sobolev 型惩罚项。作者提出两个基于 sketching 的子程序，分别用于获得动作值函数与值函数的张量网络近似，以加速后续回归阶段的收敛。方法在含 Ginzburg–Landau 势、变量数为 64 的一维与二维控制问题上均成功求解。",
+   "why_it_matters_zh": "64 维是格点方法无法触及的规模，而扩散项正是此前张量网络方法回避的部分；把 Sobolev 惩罚与 sketching 结合，给出了随机控制下可扩展的一条具体路线。",
+   "discipline": "数学与计算数学",
+   "importance": 3,
+   "tags": [
+    "HJB 方程",
+    "张量网络",
+    "随机控制",
+    "sketching"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "Solving High-Dimensional Hamilton–Jacobi–Bellman Equations with Functional Hierarchical Tensor",
+     "url": "https://doi.org/10.1137/24m1684761",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/24m1684761",
+     "published": "2026-12-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "A Weighted Quantile Filter–Based Framework for Interface Optimal Design Problems",
+   "headline_zh": "加权分位滤波：把二值 ICTM 连续化以消除钉扎效应",
+   "summary_zh": "作者提出基于中值滤波的界面最优设计数值框架，覆盖图像分割到拓扑优化。核心创新是把二值格式通过加权分位解释扩展为水平集格式：与传统二值迭代卷积阈值法（ICTM）不同，连续加权分位滤波克服了空间离散导致的钉扎效应，即使时间步很小界面也能演化。文中给出理论分析，证明迭代格式的无条件能量稳定性，并证明对一大类数据保真项，凸松弛本身即强制二值解，无需显式惩罚。在 Chan–Vese 模型、局部强度拟合模型与 Stokes 流拓扑优化上的实验验证了上述性质。",
+   "why_it_matters_zh": "钉扎效应是小时间步下界面法实际失效的主因，通常靠加大步长或加惩罚项绕过；这里同时给出消除机制与「无需惩罚即得二值解」的证明，对分割与拓扑优化的算法设计是结构性简化。",
+   "discipline": "数学与计算数学",
+   "importance": 3,
+   "tags": [
+    "界面优化",
+    "水平集",
+    "能量稳定性",
+    "拓扑优化"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "paper",
+     "title": "A Weighted Quantile Filter–Based Framework for Interface Optimal Design Problems",
+     "url": "https://doi.org/10.1137/26m1855051",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/26m1855051",
+     "published": "2026-12-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Attention-Deficit/Hyperactivity Disorder: A Review",
+   "headline_zh": "JAMA 综述：ADHD 的患病率梯度、诊断要件与分年龄治疗路径",
+   "summary_zh": "综述给出全球患病率：3–12 岁儿童 7.6%、12–18 岁青少年 5.6%、25–29 岁成人 5.1%、60 岁降至 0.8%。诊断要求 12 岁前起病、跨两个以上场景造成损害，需访谈照护者或患者评估 18 项核心症状；女性常迟至成年早期才被诊断。6 岁以下以父母行为管理训练为一线；6 岁及以上指南推荐哌甲酯或安非他明为一线，托莫西汀、胍法辛、可乐定为备选，viloxazine 与 centanafadine 为指南后获 FDA 批准者。",
+   "why_it_matters_zh": "把患病率的年龄梯度与「女性迟诊」并列，提示临床筛查阈值应按年龄与性别调整；治疗段落明确区分了指南推荐与指南后新获批药物，对处方决策有直接参考价值。候选摘要不完整，伞状综述结论无法转述。",
+   "discipline": "医学",
+   "importance": 3,
+   "tags": [
+    "ADHD",
+    "临床指南",
+    "流行病学",
+    "综述"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Attention-Deficit/Hyperactivity Disorder: A Review",
+     "url": "https://doi.org/10.1001/jama.2026.21381",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.21381",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws",
+   "headline_zh": "州级禁令与庇护法落地后，青少年性别肯定激素处方率如何变化",
+   "summary_zh": "该研究评估美国各州实施性别肯定激素治疗禁令与庇护（shield）政策后，此类激素的处方率发生了怎样的变化。候选材料仅提供研究问题陈述，未给出数据来源、对照设计或具体结果数值。",
+   "why_it_matters_zh": "这是政策效果评估而非临床疗效研究，其价值在于用处方率这一硬指标刻画法律环境变化对实际医疗可及性的影响；具体结论需查阅原文，本简报不作推断。",
+   "discipline": "医学",
+   "importance": 2,
+   "tags": [
+    "卫生政策",
+    "处方数据",
+    "青少年健康"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "paper",
+     "title": "Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws",
+     "url": "https://doi.org/10.1001/jama.2026.23827",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.23827",
+     "published": "2026-12-07T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    41
+   ],
+   "title_en": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
+   "headline_zh": "从热力学第二定律同一框架导出普通流体、自引力气体与薛定谔方程",
+   "summary_zh": "据 Phys.org 报道，Mátyás Szücs（BME、HUN-REN Wigner RCP）与 Péter Ván（HUN-REN Wigner RCP、BME）在 Physics of Fluids 发表的工作表明，普通流体方程、自引力气体云方程以及量子力学基本方程薛定谔方程，可在单一框架内由热力学第二定律导出。此前被视为彼此独立的理论，由此成为同一结构的特例。",
+   "why_it_matters_zh": "若成立，这意味着量子力学与流体/引力系统之间不是类比关系而是同一生成原理下的不同分支，对量子基础与连续介质热力学的形式化衔接提出了可检验的新表述。属理论推导工作，实验后果尚不明确。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "热力学第二定律",
+    "量子基础",
+    "流体力学",
+    "理论推导"
+   ],
+   "records": [
+    {
+     "ref": 41,
+     "channel": "news",
+     "title": "Second law of thermodynamics links fluid flow, Newtonian gravity and the Schrödinger equation",
+     "url": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-09T00:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    74
+   ],
+   "title_en": "Improved measurement of rare kaon decay at CERN",
+   "headline_zh": "CERN 改进稀有 K 介子衰变测量，收紧对超出标准模型的约束",
+   "summary_zh": "K 介子由夸克-反夸克构成，属介子家族，在高能碰撞中产生。其行为可由标准模型精确预言，因此稀有 K 介子衰变是检验粒子物理基础的有力探针——任何偏离预言的迹象都指向标准模型之外的新物理。本次报道为 CERN 对该衰变的改进测量，候选材料未给出具体衰变道、测量精度或数值结果。",
+   "why_it_matters_zh": "稀有衰变的分支比测量精度每提高一档，就直接压缩新物理参数空间的一角；这是与高能直接搜寻互补的间接约束路径。具体数值需查原文。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "K 介子",
+    "稀有衰变",
+    "标准模型检验",
+    "CERN"
+   ],
+   "records": [
+    {
+     "ref": 74,
+     "channel": "news",
+     "title": "Improved measurement of rare kaon decay at CERN",
+     "url": "https://phys.org/news/2026-12-rare-kaon-decay-cern.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T22:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    42
+   ],
+   "title_en": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+   "headline_zh": "中微子激光提案撞上两道理所障碍：反冲过强与量子「反记忆」",
+   "summary_zh": "据 ScienceDaily 报道，MIT 研究人员考察了用中微子建造激光的提案，发现两道基本障碍：放射性原子反冲过于剧烈，无法维持放大中微子所需的量子效应；中微子还具有一种量子「反记忆」性质，不利于形成集中束流。报道称这些发现暴露了量子物理能力范围的意外边界。",
+   "why_it_matters_zh": "这是对一类提案的否定性结论，价值在于把「中微子激光不可行」从工程困难提升为原理限制，并给出反冲与相干性两个具体失效机制；对中微子量子光学与相干态工程的方向选择有筛选作用。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "中微子",
+    "量子相干",
+    "可行性边界"
+   ],
+   "records": [
+    {
+     "ref": 42,
+     "channel": "news",
+     "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-09T02:50:20+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "Hidden quantum state identified in 2D materials could offer another way to store information",
+   "headline_zh": "二维材料激子体系中首次观察到 2p 轨道态",
+   "summary_zh": "据 Phys.org 报道，加州大学河滨分校领衔的团队在二维材料的激子体系中获得了 2p 轨道态的首个明确证据。报道称这展示了此类系统的一种新量子性质，可能推进未来量子计算。",
+   "why_it_matters_zh": "激子的内部轨道态若可分辨且可寻址，就多了一个可编码的自由度，而不必依赖电荷或自旋；不过候选材料未说明该态的寿命、相干性或可操控性，距离「存储信息」仍有距离。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "二维材料",
+    "激子",
+    "轨道态",
+    "量子信息"
+   ],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "news",
+     "title": "Hidden quantum state identified in 2D materials could offer another way to store information",
+     "url": "https://phys.org/news/2026-12-hidden-quantum-state-2d-materials.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T23:00:05+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    77
+   ],
+   "title_en": "Saturn’s icy moon may be making alien life easier to find",
+   "headline_zh": "土卫二喷出的冰粒会分选富集化合物，生命信号可能集中在少数颗粒里",
+   "summary_zh": "据 ScienceDaily 报道，研究人员发现土卫二隐藏海洋喷出的液滴经历冻结与碎裂过程，该过程会把化合物分离并富集到单个冰粒中。若冰壳之下存在生命，其分子特征可能集中在一小部分这类颗粒上。",
+   "why_it_matters_zh": "这直接改变采样策略——不必分析全部喷出物，只需锁定特定类型的冰粒即可提高信噪比；对卡西尼数据再分析与未来穿越羽流的任务设计都有操作意义。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "土卫二",
+    "冰粒",
+    "生命探测",
+    "采样策略"
+   ],
+   "records": [
+    {
+     "ref": 77,
+     "channel": "news",
+     "title": "Saturn’s icy moon may be making alien life easier to find",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T13:42:23+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    78
+   ],
+   "title_en": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+   "headline_zh": "沙丘是天然风速计：粒径可反演成风风速",
+   "summary_zh": "据 ScienceDaily 报道，斯坦福研究人员发现沙丘可作为天然风速计——粒径记录了形成沙丘时的风速。该发现有望揭示地球、火星乃至太阳系其他天体数十亿年尺度的气候历史。",
+   "why_it_matters_zh": "火星车能测粒径但测不到古风场；把粒径转为风速，等于给沉积记录加了一个可定量的古气候代用指标，对解读火星沙丘记录的宜居期气候窗口尤其关键。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "沙丘",
+    "古气候",
+    "火星",
+    "代用指标"
+   ],
+   "records": [
+    {
+     "ref": 78,
+     "channel": "news",
+     "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T12:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    79
+   ],
+   "title_en": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+   "headline_zh": "太阳银丰度上调 55%，一个数十年宇宙学谜题随之解开",
+   "summary_zh": "据 ScienceDaily 报道，太阳的银含量比此前估计高出 55%。这一发现解决了一个持续数十年的宇宙学谜题，并可能有助于揭示贵金属如何在银河系中生成与分布。",
+   "why_it_matters_zh": "太阳丰度是宇宙化学演化的基准尺，基准偏移 55% 会连带修正银的核合成产额与星系化学演化模型；候选材料未说明谜题的具体内容与测量方法，需查原文。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "太阳丰度",
+    "核合成",
+    "星系化学演化"
+   ],
+   "records": [
+    {
+     "ref": 79,
+     "channel": "news",
+     "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T12:19:50+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    56
+   ],
+   "title_en": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+   "headline_zh": "声波与磁波「两级火箭」式加热日冕并驱动太阳风",
+   "summary_zh": "据 ScienceDaily 报道，科学家发现隐藏的声波可能解释为何太阳外层大气离表面越远反而越热。这些声波似乎与磁波协同工作，像两级火箭一样加热日冕并把太阳风以极高速度抛入太空。",
+   "why_it_matters_zh": "日冕加热问题悬置五十年，此处提出的不是单一机制而是声波-磁波的分段接力，若成立则同时解释加热与太阳风加速两个长期被分开处理的现象。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "日冕加热",
+    "太阳风",
+    "声波",
+    "磁流体"
+   ],
+   "records": [
+    {
+     "ref": 56,
+     "channel": "news",
+     "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-09T03:53:33+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    80
+   ],
+   "title_en": "Scientists discover the body’s hidden “off switch” for inflammation",
+   "headline_zh": "环氧-氧化脂质充当免疫系统的天然刹车",
+   "summary_zh": "据 ScienceDaily 报道，伦敦大学学院的研究人员发现了一种帮助机体关闭炎症的天然机制：名为 epoxy-oxylipins 的脂源性小分子作为免疫系统的天然刹车，阻止免疫细胞过度聚集——后者正是驱动慢性炎症与组织损伤的原因。报道称这可能为关节炎、心脏病等慢性疾病带来更安全的疗法。",
+   "why_it_matters_zh": "现有抗炎药多作用于抑制上游促炎通路，这里指向的是主动终止机制；若该分子通路可外源调控，理论上能在不全面免疫抑制的前提下限制组织损伤。候选材料未提供动物模型或人体数据。",
+   "discipline": "医学",
+   "importance": 3,
+   "tags": [
+    "炎症消退",
+    "脂质介质",
+    "免疫调节"
+   ],
+   "records": [
+    {
+     "ref": 80,
+     "channel": "news",
+     "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T11:16:57+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    73
+   ],
+   "title_en": "Pairing two nickel catalysts lets chemists join more kinds of carbon building blocks",
+   "headline_zh": "双镍催化体系扩大可偶联的碳砌块范围",
+   "summary_zh": "据 Phys.org 报道，科学家开发出一种从简单砌块构建有价值化学品的更高效策略，12 月 3 日发表于 Science。该框架有望克服拖慢多个行业产品开发的障碍。候选材料未说明底物范围、产率或具体反应类型。",
+   "why_it_matters_zh": "双催化剂协同通常用于突破单催化循环在氧化还原步骤上的限制，从而接入此前不兼容的碳砌块；具体适用范围需查原文，本简报不作外推。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "镍催化",
+    "偶联反应",
+    "合成方法学"
+   ],
+   "records": [
+    {
+     "ref": 73,
+     "channel": "news",
+     "title": "Pairing two nickel catalysts lets chemists join more kinds of carbon building blocks",
+     "url": "https://phys.org/news/2026-12-pairing-nickel-catalysts-chemists-kinds.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-08T22:40:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+   "headline_zh": "从游离胺出发，经 C(sp³)–H 胺化一步构建氮杂环丁烷",
+   "summary_zh": "Nature 在线发表，标题表明该方法以游离胺为底物，通过 C(sp³)–H 胺化一步合成氮杂环丁烷。候选材料仅提供标题与 DOI，无摘要内容，方法细节、底物范围与产率均无法转述。",
+   "why_it_matters_zh": "氮杂环丁烷是药物化学中备受青睐的四元含氮骨架，但成环步骤常需预官能化；若「游离胺直接 C–H 胺化」成立，则缩短了从简单胺到四元环的路线。因缺乏摘要，此处仅提示关注，不作效果判断。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "氮杂环丁烷",
+    "C–H 活化",
+    "合成方法学",
+    "仅标题"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
+     "url": "https://www.nature.com/articles/s41586-026-11516-1",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11516-1",
+     "published": "2026-12-08T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[5] A universal log for medical AI（Nature）— 仅标题，但「面向医疗 AI 的通用日志」指向模型使用审计与可追溯性这一监管刚需，值得跟进摘要与具体机制。",
+  "[22] Versatile antibody defangs two types of snake-venom toxins（Nature）— 单一抗体覆盖两类蛇毒毒素，若成立对抗蛇毒血清的广谱化有直接意义；需确认毒素类型与动物模型结果。",
+  "[62] 蝴蝶的表观遗传时钟（Phys.org）— 以天数分辨率估计野生蝴蝶日龄，对迁飞昆虫的种群年龄结构研究是此前缺失的工具；需看时钟精度与跨物种可迁移性。",
+  "[60] 无塑料内衬的纸基水瓶（Phys.org，UCL）— 报道称可储水 28 天，若涂层机制不依赖塑料薄膜，则触及可持续包装的核心矛盾；需核实阻隔层材料与回收路径。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 74,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 28,
+   "unique": 40,
+   "candidates": 40
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 180,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 140,
+   "unique": 40,
+   "candidates": 40
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 3,
+   "dup_in_run": 0,
+   "already_seen": 3,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 37,
+   "kept": 37,
+   "elapsed_s": 0.92,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.16,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 27,
+   "kept": 27,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.38,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.65,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.19,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.16,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 4,
+   "kept": 4,
+   "elapsed_s": 0.73,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 6,
+   "kept": 6,
+   "elapsed_s": 1.74,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.5,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.52,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 3,
+   "elapsed_s": 0.9,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.06,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.36,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.22,
+   "error": ""
+  }
+ ]
+}
