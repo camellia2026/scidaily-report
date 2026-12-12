@@ -1,0 +1,777 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12 19:17 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今天最值得关注的是两项几乎同期发表、设计相近的急性缺血性卒中辅助低温治疗随机试验（FOCUS 与另一项 JAMA 试验），它们共同检验取栓后局部低温神经保护这一假设，读者应直接对照两者的人群、降温剂量与终点定义。基础科学方面，Science 连发多项机制性工作：BCRII 的电子分叉模块层级组装、BAP1 突变肿瘤经脑干蓝斑核驱动交感输出与髓系造血的神经免疫环路、植物 CO2/HCO3− 感知的激酶二聚体结构，以及 T6P 与硝酸盐两条独立的生长调控通路。计算机领域今日以 IEEE TPAMI 批量上线为主，其中闭环 VLM 自动驾驶基准 Bench2Drive-VL 与医学基础模型低秩知识分解较具方法学参考价值。NEJM 多条为社论或评论，摘要信息不足，未逐条展开。",
+ "items": [
+  {
+   "refs": [
+    2,
+    11
+   ],
+   "title_en": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial",
+   "headline_zh": "FOCUS 试验：取栓术中经动脉选择性低温灌注对 90 天功能结局的检验",
+   "summary_zh": "多中心、随机、评估者盲法试验，中国 12 家卒中中心纳入 258 例前循环大血管闭塞患者（18–80 岁，NIHSS 6–25，发病 24 小时内启动取栓），随机接受取栓术中分三阶段经动脉灌注 4 °C 生理盐水（共 490 mL，n=130）或单纯取栓（n=128），两组均接受常规内科管理。主要终点为 90 天 mRS 分布，安全性终点包括症状性颅内出血、任何颅内出血等。摘要文本在安全性结果处截断，具体效应量与方向未知。",
+   "why_it_matters_zh": "取栓后仍有近半数患者功能依赖，辅助神经保护长期缺乏阳性证据。该试验与同日另一项 JAMA 试验（ref 11，26 中心、262 例、4 °C 盐水 350 mL、以 mRS 0–2 二分类为主要终点）在降温剂量、灌注时序和终点定义上均不同，两者需并读才能判断局部低温是否值得继续投入三期验证。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "急性缺血性卒中",
+    "血管内取栓",
+    "低温治疗",
+    "RCT"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial",
+     "url": "https://doi.org/10.1001/jama.2026.23967",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.23967",
+     "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial",
+     "url": "https://doi.org/10.1001/jama.2026.23982",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.23982",
+     "published": "2026-12-11T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial",
+   "headline_zh": "另一项 JAMA 随机试验：取栓前后经动脉冷盐水对比室温盐水",
+   "summary_zh": "26 家中国卒中中心、开放标签但结局盲法评估，筛查 310 例、随机 262 例（18–85 岁，ICA 或 M1 闭塞，发病 24 小时内，NIHSS≥6）。干预为取栓前 50 mL、取栓后 300 mL 的 4 °C 盐水，对照为 22–25 °C 盐水同法给药。主要终点为意向治疗人群 90 天功能独立（mRS 0–2）；安全性终点含 72 小时症状性颅内出血、肺炎、脑疝与 90 天全因死亡。结果段落在摘要中被截断。",
+   "why_it_matters_zh": "与 FOCUS 形成同一问题的两次独立检验，但采用二分类功能独立而非 mRS 分布作为主要终点，统计效能与解释框架不同。两试验结论是否一致，将直接决定这一低成本、可即时嵌入取栓流程的干预是否还有下一步。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "急性缺血性卒中",
+    "经动脉低温",
+    "随机对照试验",
+    "结果待核"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial",
+     "url": "https://doi.org/10.1001/jama.2026.23982",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.23982",
+     "published": "2026-12-11T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+   "headline_zh": "一兆道尔顿 BCRII 复合体如何用两个黄素基电子分叉模块驱动芳环还原",
+   "summary_zh": "结合高分辨率冷冻电镜、原位冷冻电子断层扫描与酶学分析，解析 Geobacter metallireducens 的 II 类苯甲酰辅酶 A 还原酶（BCRII）约 1 MDa 复合体结构，发现其将两个不同的黄素基电子分叉（FBEB）模块偶联，经顺序的 confurcation 与 bifurcation 把还原型铁氧还蛋白和 NADH 的电子逐级传递至催化性钨辅因子；原生细胞冷冻电子断层扫描还鉴定出电子传递黄素蛋白作为第二电子受体，将高电位电子导入呼吸链。",
+   "why_it_matters_zh": "芳环是出了名的难降解结构，其微生物分解是全球碳循环与生物修复的关键瓶颈。该工作给出模块化 FBEB 单元可层级组装以扩展代谢还原能力的结构证据，为理解厌氧芳环降解的能量学提供可检验框架，也提示这类模块化氧化还原机器可能是工程化降解菌的设计蓝本。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "电子分叉",
+    "苯甲酰辅酶A还原酶",
+    "冷冻电镜",
+    "芳环降解",
+    "钨辅因子"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "paper",
+     "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+     "url": "https://doi.org/10.1126/science.aei0873",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei0873",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    13
+   ],
+   "title_en": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+   "headline_zh": "BAP1 突变肿瘤经多突触环路激活蓝斑核，驱动交感输出与髓系偏移",
+   "summary_zh": "整合多突触示踪与全脑/全身透明化，描绘出从 BAP1 突变肿瘤到蓝斑核（LC）的前向环路：肿瘤细胞异常产生去甲肾上腺素，促进瘤内神经支配，为环路建立提供结构与信号基础；肿瘤经外周传入通路多突触激活 LC，LC 为中心的交感输出激活肾上腺髓质、放大外周去甲肾上腺素、引起心血管功能障碍，并通过骨髓造血祖细胞的 ADRB2 信号使造血向髓系偏移。阻断该神经免疫环路可抑制肿瘤生长。",
+   "why_it_matters_zh": "把肿瘤的全身性效应从内分泌与免疫的既有框架扩展到一条可解剖定位的神经环路，并给出基因型（BAP1）—神经支配—造血—肿瘤生长的闭环。若在人类中可复现，β2 受体通路与交感张力可能成为 BAP1 缺陷肿瘤的可干预节点。",
+   "discipline": "综合",
+   "importance": 9,
+   "tags": [
+    "BAP1",
+    "蓝斑核",
+    "交感神经",
+    "髓系造血",
+    "神经免疫环路"
+   ],
+   "records": [
+    {
+     "ref": 13,
+     "channel": "paper",
+     "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in\n                    <i>BAP1</i>\n                    -deficient cancers",
+     "url": "https://doi.org/10.1126/science.aed1271",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aed1271",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "Structural basis of CO2/HCO3− perception by plant protein kinase heterodimer",
+   "headline_zh": "MPK4–HT1 激酶异二聚体结构揭示植物 CO2/HCO3− 共感知机制",
+   "summary_zh": "解析高 CO2/HCO3− 条件下拟南芥 MPK4–HT1 复合体的冷冻电镜结构，呈现独特的面对面激酶二聚体构型、HT1 催化域朝外；界面密度可由一个 HT1 酪氨酸与 MPK4 激活环残基包围，与碳酸氢根一致。计算分析支持碳酸氢根优先结合并稳定静电网络；在推测结合界面引入突变可削弱 CO2 诱导的激酶二聚化与气孔关闭。",
+   "why_it_matters_zh": "气孔运动是光合与水分损失之间的核心权衡，CO2 感知的分子身份长期不清。该结构把 CO2 升高→激酶二聚化→HT1 抑制→气孔关闭落到具体残基与构象变化上，为通过改造气孔 CO2 响应提高水分利用效率提供了明确的靶点界面。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "气孔",
+    "CO2感知",
+    "HT1",
+    "MPK4",
+    "冷冻电镜"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "paper",
+     "title": "Structural basis of CO\n                    <sub>2</sub>\n                    /HCO\n                    <sub>3</sub>\n                    <sup>−</sup>\n                    perception by plant protein kinase heterodimer",
+     "url": "https://doi.org/10.1126/science.aei5238",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei5238",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth",
+   "headline_zh": "无催化活性的 II 类 T6P 合成酶被鉴定为蔗糖可用性的传感器",
+   "summary_zh": "在拟南芥中鉴定出催化失活的 II 类海藻糖-6-磷酸合成酶 TPS5/6/7 作为 T6P 传感器：T6P 结合 TPS-II 后促进其与 SnRK1 互作并抑制激酶活性。三突变体生长严重受损（尤其根系），代谢特征显示 T6P 不敏感与蔗糖利用缺陷；敲低 SnRK1 可大幅挽救生长。交联质谱与结构建模给出抑制所需的构象变化。",
+   "why_it_matters_zh": "把蔗糖状态→T6P→SnRK1 抑制→合成代谢与生长这条经典信号链中长期缺失的受体环节补上了，且受体本身是失去催化活性的同源酶——一种酶家族被征用为代谢物传感器的清晰案例。对以 T6P 通路为靶点提高作物产量与抗逆性的尝试具有直接指导意义。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "海藻糖-6-磷酸",
+    "SnRK1",
+    "蔗糖信号",
+    "TPS-II"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "paper",
+     "title": "Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth",
+     "url": "https://doi.org/10.1126/science.aei9115",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei9115",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+   "headline_zh": "胞质硝酸盐传感器 NLP7 经 Ca2+–CPK–TOR 通路重塑地上部生长",
+   "summary_zh": "用基于 NLP7 的生物传感器做实时单细胞成像，观察到快速的根到地上部硝酸盐动员；胞质 NLP7 触发 Ca2+ 信号，驱动 III 组钙感受器蛋白激酶 CPK 介导的地上部扩张。CPK10 磷酸化 RAPTOR1，启动地上部特异的 TOR 依赖转录组与翻译组重编程，与核内初级硝酸盐响应不同；该通路增强翻译、核糖体与叶绿体生物发生及细胞增殖扩张，同时抑制免疫与细胞死亡程序。作者在 424 个转录本的 5′ 前导区鉴定出经硝酸盐–TOR 信号增强翻译的 N-motif。",
+   "why_it_matters_zh": "硝酸盐促进地上部生长的分子链条此前是断的，且与核内硝酸盐响应混为一谈。该工作把胞质感知、钙信号、TOR 翻译重编程串成一条独立于核内初级响应的通路，并给出可操作的顺式元件集合，对氮肥利用效率与作物株型调控有直接意义。",
+   "discipline": "综合",
+   "importance": 8,
+   "tags": [
+    "硝酸盐",
+    "NLP7",
+    "CPK",
+    "TOR",
+    "翻译重编程"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "paper",
+     "title": "Cytoplasmic NLP7 nitrate sensor activates Ca\n                    <sup>2+</sup>\n                    -CPK-TOR circuitry to remodel shoot growth",
+     "url": "https://doi.org/10.1126/science.aed2894",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aed2894",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+   "headline_zh": "恒河猴背外侧前额叶单神经元活动反映组合推理中的上界计算",
+   "summary_zh": "采用组合优化范式，发现恒河猴使用算法式推理策略，估计在已考察选项条件下可达到的最优结果即上界；背外侧前额叶单神经元记录反映上界这一算法量，且在首次遇到问题时即已出现。",
+   "why_it_matters_zh": "组合推理是经济决策的核心成分，此前缺乏可对应的神经计算量。该结果把上界估计这一具体算法量与单细胞活动绑定，为复杂决策的神经机制提供可证伪的计算假设，也为比较人类与灵长类算法差异搭了桥。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "组合推理",
+    "背外侧前额叶",
+    "单细胞记录",
+    "经济决策"
+   ],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "paper",
+     "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+     "url": "https://doi.org/10.1126/science.aeh5125",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeh5125",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes",
+   "headline_zh": "转座子来源的结构变异与表型–基因型时序错配维持了慈鲷的跨种颜色多态",
+   "summary_zh": "整合基因组学、生态学与择偶实验，研究 Midas 慈鲷灰褐/金色多态：泛基因组在金色个体（而非黑色型）中发现转座子来源的结构变异，以单拷贝或重复/倒位等位形式存在，在灰褐向金色的发育转换中以剂量依赖方式起作用，可能在成体中造成表型与基因型错配。部分基因型为金色但保留幼体黑色型的成熟个体，按表型而非基因型择偶。",
+   "why_it_matters_zh": "颜色选型交配理论上可推动同域成种，但许多颜色变体长期共存而不成种。该研究给出一个具体机制：发育时序造成的表型–基因型错配使基因流跨越色型，从而阻止成种。这为多态维持与物种形成之争提供了一个可检验的发育遗传学解释。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "颜色多态",
+    "选型交配",
+    "转座子",
+    "结构变异",
+    "慈鲷"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "paper",
+     "title": "Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes",
+     "url": "https://doi.org/10.1126/science.aei5158",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aei5158",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
+   "headline_zh": "灯塔水母逆发育的基因组重编程基础",
+   "summary_zh": "以刺胞动物 T. dohrnii 为对象，揭示其逆发育（生活史逆转）背后的协调性基因组重编程，并鉴定出与抗衰老生物过程相关的保守通路。摘要信息有限，具体重编程层次（表观或转录）与验证手段未在给定材料中说明。",
+   "why_it_matters_zh": "全个体 rejuvenation 在动物中极为罕见，该工作把它从现象描述推进到分子程序层面，并指出与保守抗衰老通路的交集，为衰老可塑性的比较研究提供了新的模式体系。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "逆发育",
+    "基因组重编程",
+    "衰老",
+    "刺胞动物"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "paper",
+     "title": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
+     "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3?rss=yes",
+     "journal": "Cell",
+     "tier": "T0",
+     "doi": "10.1016/j.cell.2026.10.048",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "Geometric-phase resonators",
+   "headline_zh": "仅由几何相位决定共振频率的谐振器",
+   "summary_zh": "提出几何相位谐振器：共振完全由几何相位设定，而非传统传播相位。在光子拓扑超表面中实现，使模式沿一条绝热演化路径累积 2π 几何相位，从而在没有动力学传播相位的情况下产生共振。不同几何形状与长度的谐振器实验显示共振频率稳定钉扎在几何相位所决定的频率上。",
+   "why_it_matters_zh": "若共振频率不再依赖器件尺寸，则同一设计可在不同几何下保持光谱一致，这对需要跨批次、跨尺寸保持波长稳定的光子器件（滤波、传感、集成光源）是一个不同寻常的设计自由度。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "几何相位",
+    "拓扑超表面",
+    "谐振器",
+    "光子集成"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "paper",
+     "title": "Geometric-phase resonators",
+     "url": "https://doi.org/10.1126/science.aej9101",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aej9101",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    14
+   ],
+   "title_en": "Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models",
+   "headline_zh": "把闭环评测引入 VLM 自动驾驶：Bench2Drive-VL 基准",
+   "summary_zh": "针对现有 VLM4AD 基准仅在开环静态问答数据上评估、无法覆盖分布外状态的问题，提出 Bench2Drive-VL：DriveCommenter 在 CARLA 中为所有驾驶情形（含此前无法在仿真中评估的严重偏航与驶出道路）自动生成行为锚定的问答对；统一协议与接口使现代 VLM 可直接接入 Bench2Drive 闭环环境与传统智能体对比；并提供支持多格式视觉输入与可配置图式思维链执行的推理控制框架及完整开发生态。",
+   "why_it_matters_zh": "闭环评测能暴露累积误差与分布外失效，而 VLM 驾驶研究此前普遍缺少这一环。该基准的价值在于把 VLM 在闭环压力下的表现变成可比较的量，但需注意其结论受限于 CARLA 仿真保真度。",
+   "discipline": "综合",
+   "importance": 7,
+   "tags": [
+    "视觉语言模型",
+    "闭环评测",
+    "自动驾驶",
+    "基准"
+   ],
+   "records": [
+    {
+     "ref": 14,
+     "channel": "paper",
+     "title": "Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models",
+     "url": "https://doi.org/10.1109/tpami.2026.3761762",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3761762",
+     "published": "2026-12-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "LoRKD: Low-Rank Knowledge Decomposition for Medical Foundation Models",
+   "headline_zh": "用低秩知识分解改造医学基础模型",
+   "summary_zh": "提出 LoRKD，对医学基础模型进行低秩知识分解。给定材料仅含标题，未提供方法细节、数据集与结果，具体分解对象（权重、特征或任务知识）与评测结论无法确认。",
+   "why_it_matters_zh": "医学基础模型的下游适配通常受限于数据稀缺与多任务干扰；低秩分解是当前参数高效适配的主流思路之一，若该方法确能在多任务间解耦知识，对临床多任务部署有实际价值，但需查阅原文核实。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "医学基础模型",
+    "低秩分解",
+    "参数高效适配"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "LoRKD: Low-Rank Knowledge Decomposition for Medical Foundation Models",
+     "url": "https://doi.org/10.1109/tpami.2026.3736382",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3736382",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "Toward a Multi-View Brain Network Foundation Model: Cross-View Consistency Learning Across Arbitrary Atlases",
+   "headline_zh": "跨任意脑图谱的多视图脑网络基础模型",
+   "summary_zh": "面向多视图脑网络构建基础模型，核心是跨任意脑图谱的视图一致性学习。给定材料仅含标题，未提供架构、预训练数据与下游任务结果。",
+   "why_it_matters_zh": "脑网络分析长期受制于图谱选择带来的视图不可比问题；若一致性学习能在任意图谱间迁移，将直接影响多中心脑影像数据的可用性。结论待原文核实。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "脑网络",
+    "基础模型",
+    "跨图谱一致性"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "Toward a Multi-View Brain Network Foundation Model: Cross-View Consistency Learning Across Arbitrary Atlases",
+     "url": "https://doi.org/10.1109/tpami.2026.3736359",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3736359",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Burst Spiking Neural Networks",
+   "headline_zh": "爆发式脉冲神经网络",
+   "summary_zh": "提出 Burst Spiking Neural Networks。给定材料仅含标题，未提供爆发（burst）编码的神经元模型、训练方法与基准结果。",
+   "why_it_matters_zh": "脉冲神经网络在能效上有吸引力但精度与训练稳定性常受质疑；爆发式放电是生物神经元的常见模式，若能被有效训练，可能同时改善表达力与稀疏性。需原文验证。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "脉冲神经网络",
+    "爆发放电",
+    "类脑计算"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Burst Spiking Neural Networks",
+     "url": "https://doi.org/10.1109/tpami.2026.3748342",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3748342",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "Hypergraph Neural Networks: Theoretical Foundations and Applications",
+   "headline_zh": "超图神经网络的理论基础与应用综述",
+   "summary_zh": "系统梳理超图神经网络的理论基础与应用。给定材料仅含标题，未提供具体理论结果或应用覆盖范围。",
+   "why_it_matters_zh": "超图能表达多对多高阶关系，是图神经网络之外的一条建模路线；一篇成体系的理论梳理有助于判断该方向的成熟度与适用边界。内容需以原文为准。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "超图神经网络",
+    "高阶关系",
+    "综述"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "Hypergraph Neural Networks: Theoretical Foundations and Applications",
+     "url": "https://doi.org/10.1109/tpami.2026.3744177",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3744177",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    51
+   ],
+   "title_en": "US lawmakers block controversial White House science overhaul",
+   "headline_zh": "美国立法者阻止白宫科学体系改组，拨款法案将暂停期延至明年 3 月",
+   "summary_zh": "据 Nature 报道，支出法案避免了政府停摆，并将对白宫大规模科学改组计划的暂停期延长至 3 月，研究者对此表示宽慰。",
+   "why_it_matters_zh": "对依赖联邦经费的研究者而言，这意味着短期内的资助结构不会发生突变；但只是暂停而非否决，3 月之后仍存在不确定性，值得纳入项目规划的时间线。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "美国科技政策",
+    "科研经费",
+    "拨款法案"
+   ],
+   "records": [
+    {
+     "ref": 51,
+     "channel": "news",
+     "title": "US lawmakers block controversial White House science overhaul",
+     "url": "https://www.nature.com/articles/d41586-026-04068-x",
+     "journal": "Nature",
+     "tier": "",
+     "doi": "10.1038/d41586-026-04068-x",
+     "published": "2026-12-12T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    62
+   ],
+   "title_en": "The AI Avalanche Continues to Sweep Over Math",
+   "headline_zh": "Quanta：12 月以来 AI 模型接连解决分析、拓扑、代数几何与数论中的公开问题",
+   "summary_zh": "Quanta Magazine 报道称，自 12 月初以来，AI 模型在分析、拓扑、代数几何与数论中解决了多个重要公开问题。给定材料未列出具体问题、模型与验证方式。",
+   "why_it_matters_zh": "若报道属实，问题不在于单点突破而在于节奏——数学可能是当前最容易被 AI 实质性推进的基础学科之一。建议读者直接核查具体问题清单与证明的可验证性，而非依赖二手报道。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "AI for Mathematics",
+    "自动定理证明",
+    "科研范式"
+   ],
+   "records": [
+    {
+     "ref": 62,
+     "channel": "news",
+     "title": "The AI Avalanche Continues to Sweep Over Math",
+     "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+     "journal": "Quanta Magazine",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-11T16:15:03+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "两项卒中低温试验的最终数据一致性（refs 2、11）：FOCUS 以 mRS 分布为主要终点、490 mL 三阶段灌注；另一试验以 mRS 0–2 二分类为主要终点、350 mL 前后两段灌注。两者摘要均在结果处截断，需取全文核对效应方向与安全性事件，再判断该干预是否值得进一步验证。",
+  "BAP1–蓝斑核–ADRB2 轴的可转化性（ref 13）：动物模型中的神经免疫环路是否在人类 BAP1 缺陷肿瘤（如间皮瘤、黑色素瘤）中可检测，以及 β 受体阻断是否影响造血偏移，是下一步关键问题。",
+  "植物碳氮感知的三条通路是否会汇合（refs 17、19、20）：CO2/HCO3−–HT1/MPK4、T6P–TPS-II–SnRK1、NLP7–CPK–TOR 分别对应碳、蔗糖与氮信号，三者是否在翻译与生长调控层面交叉，目前材料未涉及。",
+  "VLM 闭环驾驶基准的仿真依赖（ref 14）：Bench2Drive-VL 的结论受 CARLA 保真度约束，需关注是否有工作将其与实车或更高保真仿真对齐。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 306,
+   "dup_in_run": 0,
+   "already_seen": 39,
+   "dropped_by_penalty": 8,
+   "dropped_by_window": 90,
+   "unique": 169,
+   "candidates": 50
+  },
+  "hot": {
+   "fetched": 56,
+   "dup_in_run": 0,
+   "already_seen": 56,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 157,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 120,
+   "unique": 37,
+   "candidates": 37
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 4,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 178,
+   "kept": 177,
+   "elapsed_s": 1.13,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.38,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.59,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 10,
+   "kept": 0,
+   "elapsed_s": 0.5,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 6,
+   "kept": 0,
+   "elapsed_s": 0.67,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.7,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 46,
+   "kept": 46,
+   "elapsed_s": 0.37,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 77,
+   "kept": 77,
+   "elapsed_s": 0.4,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 33,
+   "kept": 33,
+   "elapsed_s": 0.23,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1,
+   "elapsed_s": 0.46,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.31,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.77,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 4,
+   "elapsed_s": 0.5,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.06,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.19,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.18,
+   "error": ""
+  }
+ ]
+}
