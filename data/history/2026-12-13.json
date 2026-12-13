@@ -1,0 +1,751 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13 17:11 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以 IEEE TPAMI 集中上线为主，覆盖视频伪装目标检测、点云配准、3D 驾驶场景生成、扩散模型与联邦学习等方向，方法学新意集中在“用更少数据/更低成本撬动大模型能力”与“生成式建模进入结构化 3D/4D 场景”两条主线。医学与综合类顶刊条目多为研究摘要或新闻，信息量有限，仅择要提示。科学媒体通道以生命科学、古生物学与天文观测为主，其中 Higgs 稀有衰变证据、Roman 空间望远镜首批图像、以及紫杉醇生物合成路径的植物工程化值得关注。整体判断：今日真正具备“方法可迁移”价值的条目集中在 TPAMI 的生成式 3D 与高效适配方向，其余多为增量改进或科普性报道。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "SAM2 on a Diet: Unlocking Massive Potential With Minimal Data for Semi-Supervised Video Camouflaged Object Detection",
+   "headline_zh": "用极少数据把 SAM2 改造成半监督视频伪装目标检测器",
+   "summary_zh": "该工作针对半监督视频伪装目标检测（VCOD）场景，探索在标注数据极少条件下对 SAM2 进行适配，以释放其预训练潜力。摘要层面可确认的是“最小数据”路线，具体微调策略、数据规模与评测增益在给定材料中未展开，需查原文。",
+   "why_it_matters_zh": "若成立，意味着伪装目标检测这类标注昂贵、目标与背景高度相似的任务，可以更多依赖通用分割基础模型而非领域内大规模标注，降低该方向的数据门槛。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "SAM2",
+    "半监督",
+    "视频伪装目标检测",
+    "数据高效"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "SAM2 on a Diet: Unlocking Massive Potential With Minimal Data for Semi-Supervised Video Camouflaged Object Detection",
+     "url": "https://doi.org/10.1109/tpami.2026.3734688",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3734688",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Generative Point Cloud Registration With Match-ControlNet",
+   "headline_zh": "用生成式范式做点云配准，并以 Match-ControlNet 施加匹配约束",
+   "summary_zh": "将点云配准从传统的对应点搜索/优化框架转向生成式建模，并引入 Match-ControlNet 作为匹配条件的控制模块。材料未给出具体网络结构、训练目标与基准结果，需查原文确认其相对回归式与对应式方法的实际优势。",
+   "why_it_matters_zh": "把配准重构为条件生成问题，若在部分重叠、低重叠场景下稳健，可能改变该领域以对应点为核心的评价与设计习惯。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "点云配准",
+    "生成模型",
+    "ControlNet"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Generative Point Cloud Registration With Match-ControlNet",
+     "url": "https://doi.org/10.1109/tpami.2026.3753622",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3753622",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Urban Architect: Steerable 3D Driving Scene Generation With Layout Prior",
+   "headline_zh": "以布局先验驱动的可控 3D 驾驶场景生成",
+   "summary_zh": "面向自动驾驶仿真数据生产，提出以布局为先验、可 steer 的 3D 驾驶场景生成系统。材料仅给出标题级信息，生成表示形式（NeRF/高斯/其他）、可控维度与评测协议均未提供。",
+   "why_it_matters_zh": "驾驶场景生成的关键瓶颈是“可控且符合布局约束”，若能做到布局级可控，对长尾场景合成与闭环仿真数据扩增有直接价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "3D场景生成",
+    "布局先验",
+    "驾驶仿真"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Urban Architect: Steerable 3D Driving Scene Generation With Layout Prior",
+     "url": "https://doi.org/10.1109/tpami.2026.3751349",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3751349",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "SparScene: Efficient Traffic Scene Representation via Sparse Graph Learning for Large-Scale Trajectory Generation",
+   "headline_zh": "用稀疏图学习做高效交通场景表示以支撑大规模轨迹生成",
+   "summary_zh": "针对大规模交通轨迹生成中的场景表示效率问题，采用稀疏图学习构建场景表征。材料未给出稀疏化准则、图构建方式与生成模型细节。",
+   "why_it_matters_zh": "交通轨迹生成的可扩展性通常受限于场景表示的稠密计算，稀疏图路线若能在保持交互建模能力的同时降本，对大规模仿真有意义。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "稀疏图",
+    "轨迹生成",
+    "交通场景"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "SparScene: Efficient Traffic Scene Representation via Sparse Graph Learning for Large-Scale Trajectory Generation",
+     "url": "https://doi.org/10.1109/tpami.2026.3750173",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3750173",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Think Before You Move: Latent Motion Reasoning for Text-to-Motion Generation",
+   "headline_zh": "先推理再生成：文本到动作生成中的隐式运动推理",
+   "summary_zh": "在文本到动作生成中引入“先推理后生成”的隐空间运动推理环节，试图在解码动作前先形成对运动结构的中间表征。材料未说明推理模块形式与相对基线提升幅度。",
+   "why_it_matters_zh": "文本到动作的常见失败是语义正确但运动学不合理；把推理显式前置，提供了一条与纯端到端扩散/自回归不同的改进路径。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "文本到动作",
+    "隐空间推理",
+    "运动生成"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Think Before You Move: Latent Motion Reasoning for Text-to-Motion Generation",
+     "url": "https://doi.org/10.1109/tpami.2026.3737484",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3737484",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "InCLET: In-Context Learning Embeddings From LLM-Imagined Trajectories for Embodied Robot Instruction Following",
+   "headline_zh": "用 LLM 想象轨迹的上下文学习嵌入来驱动机器人指令跟随",
+   "summary_zh": "提出 InCLET，将 LLM “想象”出的轨迹转化为上下文学习嵌入，用于具身机器人的指令跟随。材料未给出真实机器人实验规模与成功率数据。",
+   "why_it_matters_zh": "把 LLM 的空间想象作为可复用嵌入而非一次性规划输出，若能泛化到新指令，可减少对任务级示教的依赖。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "具身智能",
+    "上下文学习",
+    "LLM",
+    "指令跟随"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "InCLET: In-Context Learning Embeddings From LLM-Imagined Trajectories for Embodied Robot Instruction Following",
+     "url": "https://doi.org/10.1109/tpami.2026.3743025",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3743025",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "A Structure-Revealing Tensor Network Paradigm and Its Applications",
+   "headline_zh": "一种“显结构”的张量网络范式及其应用",
+   "summary_zh": "提出以揭示数据内在结构为目标的张量网络建模范式，并给出多类应用。材料未列出具体张量分解形式、复杂度分析与应用领域清单。",
+   "why_it_matters_zh": "张量方法长期在“表达能力 vs 可解释结构”间取舍，若该范式能显式暴露结构，对高维数据分析的可解释建模有方法学参考价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "张量网络",
+    "结构发现",
+    "高维建模"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "paper",
+     "title": "A Structure-Revealing Tensor Network Paradigm and Its Applications",
+     "url": "https://doi.org/10.1109/tpami.2026.3735826",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3735826",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Interactive Personalized Clustering: Navigating Beyond Rigid Criteria and Sample Ambiguity",
+   "headline_zh": "交互式个性化聚类：绕开刚性准则与样本歧义",
+   "summary_zh": "针对聚类中准则过于刚性、边界样本归属模糊的问题，提出交互式个性化聚类框架，让用户参与消解歧义。材料未给出交互协议与用户实验设计。",
+   "why_it_matters_zh": "把“人”放回聚类回路，对无唯一正确答案的探索性数据分析场景（如单细胞分群、用户分群）具有实用意义。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "聚类",
+    "人机交互",
+    "个性化"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Interactive Personalized Clustering: Navigating Beyond Rigid Criteria and Sample Ambiguity",
+     "url": "https://doi.org/10.1109/tpami.2026.3737483",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3737483",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "GazeManifold: Learning Canonical Gaze Embeddings for Interpretable and Mapping-Efficient Gaze Estimation",
+   "headline_zh": "学习规范视线嵌入，兼顾可解释性与免标定映射",
+   "summary_zh": "提出 GazeManifold，学习规范化的视线嵌入表示，目标是同时获得可解释性与降低逐人标定（mapping）成本。材料未给出跨数据集泛化结果。",
+   "why_it_matters_zh": "视线估计落地的主要障碍是每人一次标定；若规范嵌入能减少标定需求，对消费级眼动交互有直接价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "视线估计",
+    "表征学习",
+    "免标定"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "GazeManifold: Learning Canonical Gaze Embeddings for Interpretable and Mapping-Efficient Gaze Estimation",
+     "url": "https://doi.org/10.1109/tpami.2026.3738559",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3738559",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    10
+   ],
+   "title_en": "Unified Human Motion Pretraining via Generative Chrono-Structural Decomposition and Alignment",
+   "headline_zh": "以“时序—结构”生成式分解与对齐统一人体动作预训练",
+   "summary_zh": "提出将人体动作分解为时序与结构两个维度并进行生成式对齐的统一预训练框架。材料未给出预训练数据规模、下游任务清单与迁移增益。",
+   "why_it_matters_zh": "动作领域缺乏像图像/文本那样成熟的统一预训练范式；分解式预训练若可迁移到多个下游动作任务，将补上这一基础设施缺口。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "动作预训练",
+    "时序分解",
+    "迁移学习"
+   ],
+   "records": [
+    {
+     "ref": 10,
+     "channel": "paper",
+     "title": "Unified Human Motion Pretraining via Generative Chrono-Structural Decomposition and Alignment",
+     "url": "https://doi.org/10.1109/tpami.2026.3751312",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3751312",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Dynamic in Static: Hybrid Visual Correspondence for Self-Supervised Video Object Segmentation",
+   "headline_zh": "静态中的动态：混合视觉对应做自监督视频目标分割",
+   "summary_zh": "在自监督 VOS 中构建混合视觉对应信号，利用静态图像中的信息辅助动态视频目标分割。材料未说明对应信号的构造方式与自监督预训练任务设计。",
+   "why_it_matters_zh": "自监督 VOS 的核心难题是缺乏像素级动态监督；从静态数据中挖掘对应关系是一条低成本监督来源。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "视频目标分割",
+    "自监督",
+    "视觉对应"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Dynamic in Static: Hybrid Visual Correspondence for Self-Supervised Video Object Segmentation",
+     "url": "https://doi.org/10.1109/tpami.2026.3735235",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3735235",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Motion Controlled Text-to-4D Generation With Multi-View Video Diffusion Model",
+   "headline_zh": "用多视角视频扩散模型实现运动可控的文本到 4D 生成",
+   "summary_zh": "面向文本到 4D（动态 3D）生成，采用多视角视频扩散模型并施加运动控制。材料未给出 4D 表示形式、控制信号类型与评测指标。",
+   "why_it_matters_zh": "4D 生成的可控性是走向内容生产的关键一步；多视角视频扩散作为中间表示，是当前该方向的主流技术路线之一。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "4D生成",
+    "视频扩散",
+    "运动控制"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "paper",
+     "title": "Motion Controlled Text-to-4D Generation With Multi-View Video Diffusion Model",
+     "url": "https://doi.org/10.1109/tpami.2026.3739585",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3739585",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "TeZO: Empowering the Low-Rankness on the Temporal Dimension in the Zeroth-Order Optimization for Fine-Tuning LLMs",
+   "headline_zh": "在零阶优化中利用时间维低秩性微调大语言模型",
+   "summary_zh": "针对大语言模型微调的零阶（zeroth-order）优化，提出在优化轨迹的时间维度上利用低秩结构以降低开销。材料未给出显存/吞吐对比与精度损失数据。",
+   "why_it_matters_zh": "零阶优化因免反向传播而适合显存受限场景，但方差大、收敛慢；时间维低秩是对其效率痛点的针对性修补，若有效可扩大 ZO 微调的适用范围。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "零阶优化",
+    "LLM微调",
+    "低秩"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "paper",
+     "title": "TeZO: Empowering the Low-Rankness on the Temporal Dimension in the Zeroth-Order Optimization for Fine-Tuning LLMs",
+     "url": "https://doi.org/10.1109/tpami.2026.3734392",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3734392",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "4K4D++: Real-Time 4D View Synthesis at 4K Resolution Using Image-Based Gaussians",
+   "headline_zh": "基于图像高斯实现 4K 实时 4D 视角合成",
+   "summary_zh": "以图像高斯表示实现 4K 分辨率下的实时 4D 视角合成。材料未给出渲染帧率、硬件条件与数据集结果。",
+   "why_it_matters_zh": "4D 合成的实用门槛是“高分辨率 + 实时”，两者同时达成才有望进入直播、体育回放等真实场景。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "4D重建",
+    "高斯泼溅",
+    "实时渲染"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "paper",
+     "title": "4K4D++: Real-Time 4D View Synthesis at 4K Resolution Using Image-Based Gaussians",
+     "url": "https://doi.org/10.1109/tpami.2026.3736075",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3736075",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    68
+   ],
+   "title_en": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+   "headline_zh": "五千分之一的 Higgs 稀有衰变：迄今最强证据",
+   "summary_zh": "报道称物理学家获得对一种极稀有 Higgs 玻色子衰变的最强证据，该衰变若被确认将有助于理解基本粒子如何获得质量。结果强化了标准模型，并接近验证一项长期预言。材料未给出具体衰变道、显著度数值与实验来源。",
+   "why_it_matters_zh": "稀有衰变是检验标准模型预言、间接探测新物理的敏感探针；显著度提升本身即是该方向的进展刻度。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "Higgs",
+    "稀有衰变",
+    "标准模型"
+   ],
+   "records": [
+    {
+     "ref": 68,
+     "channel": "news",
+     "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-12T13:45:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    70
+   ],
+   "title_en": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "headline_zh": "Roman 空间望远镜揭示星系碰撞的余波",
+   "summary_zh": "报道称 Roman 空间望远镜公布了一次正在进行的星系并合的高分辨率图像，显示被剥离的恒星流、被撕裂的矮星系以及一个活跃的超大质量黑洞，仅用九小时完成观测。材料未给出仪器波段与定量分析细节。",
+   "why_it_matters_zh": "宽视场 + 高效率的组合使单次观测即可覆盖并合全过程的空间证据，对星系演化研究的数据获取模式有示范意义。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "Roman望远镜",
+    "星系并合",
+    "恒星流"
+   ],
+   "records": [
+    {
+     "ref": 70,
+     "channel": "news",
+     "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-12T13:10:49+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    51
+   ],
+   "title_en": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "headline_zh": "破解紫杉醇完整生物合成路径并在烟草中实现生产",
+   "summary_zh": "报道称科学家解析出抗癌药物紫杉醇的完整生物合成“配方”，并通过工程化烟草植物实现该药物的生产。材料未给出产量、步骤数与酶学细节。",
+   "why_it_matters_zh": "紫杉醇长期依赖从红豆杉中提取，供应受限、成本高；异源植物生产若可放大，将改变其供应链结构。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "紫杉醇",
+    "合成生物学",
+    "植物工程"
+   ],
+   "records": [
+    {
+     "ref": 51,
+     "channel": "news",
+     "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-13T02:00:44+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    62
+   ],
+   "title_en": "Light can be tied into bright, complex knots",
+   "headline_zh": "把光打成明亮而复杂的光学结",
+   "summary_zh": "报道称研究者实现了由亮线构成的光学结（optical knots）。此前的光学结多为暗线或弱线，难以直接可视化；该工作使结结构以明亮形式呈现。材料未给出结的拓扑类型与实验实现方式。",
+   "why_it_matters_zh": "从“暗结”到“亮结”意味着结的拓扑结构可被直接成像与操控，对结构化光场与拓扑光学的研究工具是实质补充。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "光学结",
+    "焦散",
+    "结构化光"
+   ],
+   "records": [
+    {
+     "ref": 62,
+     "channel": "news",
+     "title": "Light can be tied into bright, complex knots",
+     "url": "https://phys.org/news/2026-12-bright-complex.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-12T18:20:01+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[1] SAM2 适配 VCOD：需确认“最小数据”的具体量级与是否伴随架构改动，这决定结论能否外推到其他伪装/小目标任务。",
+  "[2] 生成式点云配准：关注其在低重叠与跨源点云上的表现，这是生成式配准相对对应式方法最可能失守的场景。",
+  "[68] Higgs 稀有衰变：需核对显著度与是否为多实验联合结果，单实验 3σ 级证据与“确认”之间差距很大。",
+  "[51] 紫杉醇植物生产：关注产量与放大可行性，从“能合成”到“能供应”之间通常有数量级差距。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 264,
+   "dup_in_run": 0,
+   "already_seen": 73,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 126,
+   "unique": 63,
+   "candidates": 50
+  },
+  "hot": {
+   "fetched": 56,
+   "dup_in_run": 0,
+   "already_seen": 56,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 157,
+   "dup_in_run": 0,
+   "already_seen": 2,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 134,
+   "unique": 21,
+   "candidates": 21
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 4,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 101,
+   "kept": 100,
+   "elapsed_s": 0.9,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.41,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 6,
+   "kept": 0,
+   "elapsed_s": 0.7,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.69,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 46,
+   "kept": 46,
+   "elapsed_s": 3.63,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 77,
+   "kept": 77,
+   "elapsed_s": 3.23,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 33,
+   "kept": 33,
+   "elapsed_s": 4.77,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2,
+   "elapsed_s": 2.06,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1,
+   "elapsed_s": 1.66,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 5.22,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.8,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 4,
+   "elapsed_s": 0.64,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.17,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.06,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.2,
+   "error": ""
+  }
+ ]
+}
