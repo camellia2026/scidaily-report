@@ -1,0 +1,782 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16 00:15 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以 IEEE TPAMI 的计算机视觉与机器学习论文为主，另有 JAMA、NEJM 两项肿瘤临床试验和两篇 SIAM 数值算法论文。最值得关注的是 IDH1 突变 AML 的 III 期阳性结果（ivosidenib 联合强化化疗，EFS 风险比 0.32）与膀胱癌 BCG 菌株/皮内预免疫的 III 期试验；方法层面，AMP-PCG 用自适应混合精度与动态缩放把双精度 PCG 的收敛行为保留下来并取得显著加速，广义有限元的重叠区谱逼近给出了近指数衰减的先验误差界。计算机方向条目数量多但多数仅有标题，信息量有限，仅择要列出。",
+ "items": [
+  {
+   "refs": [
+    10
+   ],
+   "title_en": "Ivosidenib and Intensive Chemotherapy in IDH1 -Mutant Acute Myeloid Leukemia",
+   "headline_zh": "IDH1 抑制剂联合强化化疗显著改善 IDH1 突变 AML 的无事件生存",
+   "summary_zh": "III 期双盲安慰剂对照试验，纳入 487 例新诊断 IDH1 突变 AML 或伴原始细胞过多的 MDS 患者，1:1 随机接受口服 ivosidenib（500 mg 每日一次）或安慰剂，与诱导化疗同步，随后巩固治疗（化疗或造血干细胞移植）及单药维持。中位随访 24.4 个月时，主要终点事件风险比 0.32（95% CI 0.23–0.44，P<0.001），2 年无事件生存率 73.5% vs 34.7%；总生存亦显著偏向 ivosidenib 组（中位随访 35.9 个月）。",
+   "why_it_matters_zh": "把靶向 IDH1 的药物从复发/难治场景前移到一线诱导与维持，且以 EFS 和 OS 双终点阳性收尾，为 IDH1 突变 AML 的一线标准方案提供了 III 期证据；对 IDH 抑制剂能否与强化化疗安全叠加这一长期争议给出了直接回答。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "III期临床试验",
+    "AML",
+    "IDH1",
+    "靶向治疗"
+   ],
+   "records": [
+    {
+     "ref": 10,
+     "channel": "paper",
+     "title": "Ivosidenib and Intensive Chemotherapy in IDH1 -Mutant Acute Myeloid Leukemia",
+     "url": "https://doi.org/10.1056/nejmoa2612594",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmoa2612594",
+     "published": "2026-12-13T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial",
+   "headline_zh": "膀胱癌 BCG 治疗：东京株非劣效性与皮内预免疫的 III 期检验",
+   "summary_zh": "美国 70 个中心开展的 III 期开放标签随机试验，2017-02 至 2020-12 入组 1000 例 BCG 初治的高级别非肌层浸润性膀胱癌、PPD 阴性患者，984 例合格（中位年龄 70 岁，82.9% 男性）。共同主要假设为：膀胱内东京株 BCG 对 BCG live 非劣效；在东京株基础上加皮内预免疫优于单用膀胱内东京株。中位随访 4.6 年，预免疫组 327 例中 108 例（33%）、对照组 327 例中 104 例（32%）出现高级别复发或死亡（摘要在此处截断，非劣效与优效的正式结论未在给定材料中给出）。",
+   "why_it_matters_zh": "直接针对 BCG 药物短缺下的菌株替代问题，并检验“皮内预免疫增强膀胱内疗效”这一免疫学假设；若东京株被证明非劣效，将改变美国高级别 NMIBC 的供应与用药选择。注意给定摘要未包含最终统计结论。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "III期临床试验",
+    "膀胱癌",
+    "BCG",
+    "药物短缺"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Bacille Calmette-Guérin (BCG) Strain and Priming for Treatment of Bladder Cancer: A Randomized Clinical Trial",
+     "url": "https://doi.org/10.1001/jama.2026.23329",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.23329",
+     "published": "2026-12-14T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "An Adaptive Mixed-Precision and Dynamically Scaled Preconditioned Conjugate Gradient Algorithm",
+   "headline_zh": "自适应混合精度 PCG：按收敛容差与残差间隙动态切换精度",
+   "summary_zh": "提出 AMP-PCG：残差与矩阵-向量积先在双精度计算，依据设定的收敛容差和残差间隙估计切换到单精度；预条件残差与搜索方向按特征值分布选择全程半精度，或从双精度逐步降到单精度、半精度；半精度下每步对残差做动态缩放以抑制下溢。作者给出估计的理论支撑，GPU 数值实验显示相对双精度 PCG 有显著加速，同时保持大致相同的收敛速率与精度。",
+   "why_it_matters_zh": "混合精度迭代求解器的难点是低精度引入的舍入误差会破坏收敛判据；该工作把“何时降精度”变成由容差和残差间隙驱动的可判定规则，使低精度硬件（半精度单元）能安全用于大规模线性求解，而不必全程双精度。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "混合精度",
+    "预条件共轭梯度",
+    "GPU",
+    "数值算法"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "An Adaptive Mixed-Precision and Dynamically Scaled Preconditioned Conjugate Gradient Algorithm",
+     "url": "https://doi.org/10.1137/25m1834612",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m1834612",
+     "published": "2026-12-14T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Optimal Spectral Approximation in the Overlaps for Generalized Finite Element Methods",
+   "headline_zh": "广义有限元：把局部特征值问题限制在边界重叠环上",
+   "summary_zh": "针对粗糙系数二阶椭圆 PDE 的广义有限元方法，将局部逼近空间由“在整个局部子域上解特征值问题”改为“在子域边界周围的环上解特征值问题”，显著减小问题规模与系统矩阵带宽，加快谱计算。作者证明了局部逼近误差的近指数先验衰减，从而整体逼近误差近指数衰减；该方法也可作预条件子，理论稍作调整即可证明预条件迭代的最优收敛，数值实验验证了有效性与系数鲁棒性。",
+   "why_it_matters_zh": "把谱计算从子域体积搬到边界重叠区，是计算量上的实质削减而非常数优化；同时保留近指数收敛与预条件最优性，使这类多尺度方法在高对比度系数问题上更实用。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "广义有限元",
+    "多尺度方法",
+    "谱逼近",
+    "预条件"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Optimal Spectral Approximation in the Overlaps for Generalized Finite Element Methods",
+     "url": "https://doi.org/10.1137/25m1778717",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/25m1778717",
+     "published": "2026-12-15T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Beyond Convolution: Advancing Hypergraph Neural Networks With Hypergraph U-Nets",
+   "headline_zh": "超图 U-Net：把 U-Net 结构引入超图神经网络",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明其具体方法、实验设置与结果。",
+   "why_it_matters_zh": "标题指向将编码器-解码器式的 U-Net 结构用于超图神经网络，若成立则意味着超图学习从“卷积式”消息传递扩展到多尺度池化-上采样范式；具体贡献需查阅原文确认。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "超图神经网络",
+    "U-Net",
+    "多尺度"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Beyond Convolution: Advancing Hypergraph Neural Networks With Hypergraph U-Nets",
+     "url": "https://doi.org/10.1109/tpami.2026.3743238",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3743238",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Balancing Gradient Frequencies Facilitates Inductive Inference in Algorithmic Reasoning",
+   "headline_zh": "平衡梯度频率以改善算法推理中的归纳泛化",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明其具体方法、实验设置与结果。",
+   "why_it_matters_zh": "标题把算法推理的归纳能力问题归因于梯度频谱的不平衡，提示可从优化动力学（而非模型结构）入手改善长度外推；需原文验证其诊断与干预手段。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "算法推理",
+    "归纳偏置",
+    "梯度频谱"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Balancing Gradient Frequencies Facilitates Inductive Inference in Algorithmic Reasoning",
+     "url": "https://doi.org/10.1109/tpami.2026.3742445",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3742445",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    18
+   ],
+   "title_en": "Causal Effect Estimation Under Networked Interference Without Networked Unconfoundedness Assumption",
+   "headline_zh": "网络干扰下的因果效应估计：放松网络无混杂假设",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明其识别策略、估计量与实验。",
+   "why_it_matters_zh": "网络干扰下的因果推断通常依赖“网络无混杂”这一强假设，标题声称可在不依赖该假设时识别效应，若能给出可检验的替代条件，将扩大网络实验与观察性网络数据的可用范围。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "因果推断",
+    "网络干扰",
+    "可识别性"
+   ],
+   "records": [
+    {
+     "ref": 18,
+     "channel": "paper",
+     "title": "Causal Effect Estimation Under Networked Interference Without Networked Unconfoundedness Assumption",
+     "url": "https://doi.org/10.1109/tpami.2026.3741691",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3741691",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Rotation Equivariant Mamba for Vision Tasks",
+   "headline_zh": "旋转等变 Mamba：为状态空间视觉模型注入旋转对称性",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明其等变构造方式与实验结果。",
+   "why_it_matters_zh": "状态空间模型（Mamba）在视觉任务上缺少卷积/群等变网络那样的对称性归纳偏置；标题指向把旋转等变性做进该架构，若实现代价可控，可为高效视觉骨干补上几何先验。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "Mamba",
+    "等变性",
+    "视觉骨干"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "paper",
+     "title": "Rotation Equivariant Mamba for Vision Tasks",
+     "url": "https://doi.org/10.1109/tpami.2026.3748291",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3748291",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "VideoVista: Benchmarking Diverse and Complex Video-Language Interaction for MLLMs",
+   "headline_zh": "VideoVista：面向多模态大模型的复杂视频-语言交互基准",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明基准规模、任务构成与评测结论。",
+   "why_it_matters_zh": "多模态大模型的视频理解评测长期偏短片段、单轮问答；标题强调“多样且复杂的交互”，若基准设计成立，可为长时、多轮视频-语言能力提供更难的度量。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "基准",
+    "视频理解",
+    "多模态大模型"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "VideoVista: Benchmarking Diverse and Complex Video-Language Interaction for MLLMs",
+     "url": "https://doi.org/10.1109/tpami.2026.3741941",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3741941",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "Physics-Informed Dataset Distillation",
+   "headline_zh": "物理信息引导的数据集蒸馏",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明其如何把物理约束写入蒸馏目标及实验效果。",
+   "why_it_matters_zh": "数据集蒸馏此前主要在图像分类等任务上以匹配梯度/特征为目标；把物理方程或守恒约束纳入蒸馏，可能让蒸馏样本在科学计算代理模型训练中保持物理一致性。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "数据集蒸馏",
+    "物理信息",
+    "科学机器学习"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "paper",
+     "title": "Physics-Informed Dataset Distillation",
+     "url": "https://doi.org/10.1109/tpami.2026.3741107",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3741107",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    35
+   ],
+   "title_en": "GPU-Accelerated Computation of Persistent Homology for Topological Analysis of Image Data",
+   "headline_zh": "GPU 加速的持续同调计算，面向图像数据的拓扑分析",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出摘要，无法说明加速比、算法细节与数据规模。",
+   "why_it_matters_zh": "持续同调的计算成本长期限制拓扑数据分析在图像上的应用；若 GPU 实现能处理实际尺寸的图像数据，拓扑特征才可能进入常规图像分析流程。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "持续同调",
+    "GPU加速",
+    "拓扑数据分析"
+   ],
+   "records": [
+    {
+     "ref": 35,
+     "channel": "paper",
+     "title": "GPU-Accelerated Computation of Persistent Homology for Topological Analysis of Image Data",
+     "url": "https://doi.org/10.1109/tpami.2026.3741473",
+     "journal": "IEEE TPAMI",
+     "tier": "T1",
+     "doi": "10.1109/tpami.2026.3741473",
+     "published": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    55
+   ],
+   "title_en": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "headline_zh": "精氨酸口服补充在小鼠模型中减少淀粉样蛋白沉积",
+   "summary_zh": "据 ScienceDaily 报道，日本近畿大学的研究者在两种动物模型中观察到，口服精氨酸可减少毒性淀粉样蛋白的积累——这是阿尔茨海默病的主要病理标志之一。报道强调该氨基酸天然存在、价格低廉且易获得。",
+   "why_it_matters_zh": "若机制与剂量关系能在后续研究中确立，精氨酸作为已广泛可得的补充剂，其转化路径比新分子短；但目前仅为小鼠模型结果，不能外推到人。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "阿尔茨海默病",
+    "精氨酸",
+    "动物模型"
+   ],
+   "records": [
+    {
+     "ref": 55,
+     "channel": "news",
+     "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T10:38:55+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    59
+   ],
+   "title_en": "Mapping hidden lipids in tuberculosis bacteria",
+   "headline_zh": "结核杆菌表面脂质图谱：百年研究后仍有大量未知分子",
+   "summary_zh": "据 Phys.org 报道，Mass General Brigham 的 Yashodhan Nair 与 D. Branch Moody 领导的研究（发表于 Nature Microbiology）采用新的脂质分析方法，发现结核杆菌表面存在远超此前认知的未探索脂质分子，尽管该菌已被研究逾百年。报道以访谈形式介绍研究动机与过程。",
+   "why_it_matters_zh": "结核杆菌细胞壁脂质是宿主免疫识别与药物渗透的关键界面；表面脂质组被大幅扩充，意味着现有的抗原清单与屏障模型可能不完整，为疫苗与药物靶点提供新的候选分子。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "结核分枝杆菌",
+    "脂质组学",
+    "细胞壁"
+   ],
+   "records": [
+    {
+     "ref": 59,
+     "channel": "news",
+     "title": "Mapping hidden lipids in tuberculosis bacteria",
+     "url": "https://phys.org/news/2026-12-hidden-lipids-tuberculosis-bacteria.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T16:00:11+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    67
+   ],
+   "title_en": "Human DNA shows signs of data compression in how it controls genes",
+   "headline_zh": "基因调控区呈现“数据压缩”特征：精度与经济性的权衡",
+   "summary_zh": "据 Phys.org 报道，Weizmann 研究所 Yitzhak Pilpel 实验室在 Nature Communications 发表研究，结合计算机科学与演化生物学的工具，从整体和定量角度考察人类基因组调控区（而非以往少数关键基因），提出调控系统在保持高精度的同时以“压缩”方式节省存储空间。",
+   "why_it_matters_zh": "把信息论/压缩的视角引入调控序列分析，可能为解释非编码区的组织原则提供可量化的框架，并影响对非编码变异效应的解读方式。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "基因调控",
+    "信息压缩",
+    "非编码区"
+   ],
+   "records": [
+    {
+     "ref": 67,
+     "channel": "news",
+     "title": "Human DNA shows signs of data compression in how it controls genes",
+     "url": "https://phys.org/news/2026-12-human-dna-compression-genes.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T14:40:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    71
+   ],
+   "title_en": "Revenge of the plants? Host plants can silence genes in parasitic plants, color-changing experiment shows",
+   "headline_zh": "寄主植物可“沉默”寄生植物的基因",
+   "summary_zh": "据 Phys.org 报道，Donald Danforth 植物科学中心与密苏里大学的研究者发表于 Journal of Experimental Botany，通过变色实验显示寄主植物能够关闭取食它的寄生植物体内的一个基因，即寄主对寄生者存在反向的基因沉默作用。",
+   "why_it_matters_zh": "寄生植物与寄主的互作此前多从寄生者角度研究；若寄主可跨物种沉默寄生基因，则抗寄生性状的育种与 RNA 干预策略有了新的作用方向。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "寄生植物",
+    "基因沉默",
+    "寄主-寄生互作"
+   ],
+   "records": [
+    {
+     "ref": 71,
+     "channel": "news",
+     "title": "Revenge of the plants? Host plants can silence genes in parasitic plants, color-changing experiment shows",
+     "url": "https://phys.org/news/2026-12-revenge-host-silence-genes-parasitic.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T14:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    74
+   ],
+   "title_en": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+   "headline_zh": "早期宇宙中发现大质量星系团，刷新距离纪录",
+   "summary_zh": "据 Phys.org 报道，研究者在早期宇宙中发现一个大质量星系团并创下新的距离纪录。报道指出，星系团研究揭示大尺度结构如何形成；本地星系团核心的大质量星系多为“宁静”型、恒星形成不活跃，已有研究提示典型星系团的恒星形成主要发生在红移 3 之前的早期宇宙，而极遥远的星系团既难发现又稀少。",
+   "why_it_matters_zh": "在如此早期发现大质量星系团，对结构形成时标与宇宙学模型构成约束；具体红移、质量与发现方法需查阅原文（给定材料未给出）。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "星系团",
+    "早期宇宙",
+    "观测宇宙学"
+   ],
+   "records": [
+    {
+     "ref": 74,
+     "channel": "news",
+     "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+     "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T13:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    65
+   ],
+   "title_en": "Model reveals surprising 'ocean weather' activity off busy Australian coast",
+   "headline_zh": "澳大利亚东南海域最高分辨率模型揭示亚中尺度“海洋天气”",
+   "summary_zh": "据 Phys.org 报道，昆士兰大学研究者构建了澳大利亚东南昆士兰与新南威尔士北部海域迄今分辨率最高的模型，可刻画 1–10 公里尺度的亚中尺度过程，包括旋转涡旋（eddies）与水体间的锋面（fronts），类似海洋中的天气系统。",
+   "why_it_matters_zh": "亚中尺度过程此前多被模式分辨率滤掉；在繁忙海岸带解析这些结构，对渔业、污染物输运与海洋热交换的模拟有直接价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "亚中尺度",
+    "海洋模式",
+    "涡旋与锋面"
+   ],
+   "records": [
+    {
+     "ref": 65,
+     "channel": "news",
+     "title": "Model reveals surprising 'ocean weather' activity off busy Australian coast",
+     "url": "https://phys.org/news/2026-12-reveals-ocean-weather-busy-australian.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T15:00:11+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    64
+   ],
+   "title_en": "AI agents make fewer sales but fill staffing gaps at a Chinese call center",
+   "headline_zh": "呼叫中心实证：AI 坐席销售更差，但能填补人力缺口",
+   "summary_zh": "据 Phys.org 报道，发表于 PNAS Nexus 的一项中国呼叫中心研究发现，聊天机器人在促成销售上不如人类员工，但可在人类疲劳或不可用时充当灵活的替补。",
+   "why_it_matters_zh": "该研究把 AI 部署效果放在“人类状态波动”这一真实约束下评估，而非只看平均产能；对以人力弹性为核心的服务业自动化决策有直接参考价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "AI坐席",
+    "呼叫中心",
+    "现场实证"
+   ],
+   "records": [
+    {
+     "ref": 64,
+     "channel": "news",
+     "title": "AI agents make fewer sales but fill staffing gaps at a Chinese call center",
+     "url": "https://phys.org/news/2026-12-ai-agents-sales-staffing-gaps.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T15:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    70
+   ],
+   "title_en": "Data center bans can raise power bills and CO2 emissions",
+   "headline_zh": "数据中心选址限制可能推高电价与碳排放",
+   "summary_zh": "据 Phys.org 报道，数据中心的选址不仅影响周边与远处居民的电价，也影响其自身产生的污染；报道指出对数据中心的禁令可能反而提高电费与 CO2 排放。",
+   "why_it_matters_zh": "把数据中心政策从“建或不建”转为“建在哪里”的空间权衡问题，为地方能源与算力规划提供了反直觉的论据；具体模型与数值需查阅原文。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "数据中心",
+    "电价",
+    "碳排放",
+    "选址"
+   ],
+   "records": [
+    {
+     "ref": 70,
+     "channel": "news",
+     "title": "Data center bans can raise power bills and CO2 emissions",
+     "url": "https://phys.org/news/2026-12-center-power-bills-co2-emissions.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-15T14:00:04+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "refs [8]：BCG 试验摘要被截断，非劣效/优效的正式统计结论未在材料中给出，需查原文确认东京株是否达到非劣效。",
+  "refs [50]：Nature 报道称 OpenAI 最新数学成果令研究者震惊，但候选材料仅有标题，无具体内容，暂不单列。",
+  "refs [53]：Nature 讨论 CRISPR 疗法落地障碍，属评论/新闻而非研究论文，可作为背景阅读。",
+  "refs [56]：北极 2026 年创纪录绿化与海洋酸化加剧，太平洋盆地成为首个大范围腐蚀性海域；材料仅有标题，待原文核实数据。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 217,
+   "dup_in_run": 0,
+   "already_seen": 109,
+   "dropped_by_penalty": 5,
+   "dropped_by_window": 39,
+   "unique": 64,
+   "candidates": 50
+  },
+  "hot": {
+   "fetched": 56,
+   "dup_in_run": 0,
+   "already_seen": 56,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 171,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 122,
+   "unique": 49,
+   "candidates": 40
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 4,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 24,
+   "kept": 24,
+   "elapsed_s": 1.09,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.09,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.08,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.11,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.9,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.26,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 1.97,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 33,
+   "kept": 33,
+   "elapsed_s": 2.53,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 1,
+   "kept": 1,
+   "elapsed_s": 1.08,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2,
+   "elapsed_s": 1.96,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.44,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.84,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 4,
+   "elapsed_s": 1.14,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.21,
+   "error": ""
+  }
+ ]
+}
