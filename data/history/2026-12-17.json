@@ -1,0 +1,803 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17 10:50 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日 Nature 集中上线一批跨学科成果：高压三元氢化物 La–Sc–H 出现多篇独立报道，超导起始温度均指向约 270 K，是本期最值得追踪的物理线索；计算生物学方向出现零半径邻近标记酶 FlexID、多结构域蛋白构象系综预测 IDPFold2 与空间翻译组学 qRIBOmap 三项方法学进展；医学侧 NEJM 报道 elranatamab 在抗 CD38 治疗后复发难治多发性骨髓瘤的 III 期阳性结果，以及 bitopertin 治疗红细胞生成性原卟啉症的 III 期数据。另有 TDP-43 通过错误剪接把 AD、ALS、FTD 连成同一致病机制，以及 CTCF/MCM3 与 WAPL 调控黏连蛋白释放的机制解析。计算机与数学通道今日条目以会议式短文为主，仅选入一篇有完整摘要的数值方法论文。",
+ "items": [
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+   "headline_zh": "六方 LaSc2H24 在 195–268 GPa 下实现 270 K 以上超导",
+   "summary_zh": "在 195–268 GPa 压力区间内，六方相 LaSc2H24 表现出高于 270 K 的超导转变，作者报告了可重复的测量结果，称其为富氢化合物中已记录的最高临界温度。",
+   "why_it_matters_zh": "若可重复性成立，这是富氢超导体首次稳定跨过 270 K 门槛，把「近室温超导」从个案推进到可复现的候选体系；但所需压力仍在 200 GPa 量级，离实用化距离未变。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "超导",
+    "高压氢化物",
+    "La-Sc-H"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "paper",
+     "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+     "url": "https://www.nature.com/articles/s41586-026-11438-y",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11438-y",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16,
+    35
+   ],
+   "title_en": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+   "headline_zh": "同日两篇 La–Sc–H 工作：FIB 原位合成路线与零电阻温度",
+   "summary_zh": "同一天另有两条 La–Sc–H 报道：一篇用聚焦离子束原位制备与转移工艺在 240–260 GPa 合成镧钪氢化物并观察到近室温超导；另一篇在 187–276 GPa 给出高于 270 K 的起始温度，零电阻出现在约 236 K。",
+   "why_it_matters_zh": "三篇同日发表、压力区间与判据各不相同，说明该体系的超导信号正在被多个路径交叉验证；零电阻温度（约 236 K）与起始温度（>270 K）之间的落差，是后续判断该体系真实转变温度的关键争点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "超导",
+    "高压氢化物",
+    "原位合成"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "paper",
+     "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+     "url": "https://www.nature.com/articles/s41586-026-11367-w",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11367-w",
+     "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+     "ref": 35,
+     "channel": "paper",
+     "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+     "url": "https://www.nature.com/articles/s41586-026-11437-z",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11437-z",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Computational design of a zero-radius proximity labelling enzyme",
+   "headline_zh": "计算设计的 FlexID：零半径邻近标记酶",
+   "summary_zh": "作者通过计算工程化改造出一种底物宽泛的连接酶 FlexID，可在活细胞内用多种探针实现内源蛋白的零半径邻近标记，并用于高分辨互作组与细胞器蛋白质组图谱、靶点鉴定和相互作用筛选。",
+   "why_it_matters_zh": "传统邻近标记（如 BioID、APEX）的标记半径在纳米量级，会把邻近但无直接接触的蛋白一并标上；零半径意味着标记只发生在直接接触的残基上，把「互作组」的分辨率推到接触界面级别。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "邻近标记",
+    "蛋白质工程",
+    "互作组"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Computational design of a zero-radius proximity labelling enzyme",
+     "url": "https://www.nature.com/articles/s41586-026-11398-3",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11398-3",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Conformational ensemble prediction for multidomain proteins and complexes",
+   "headline_zh": "IDPFold2：把构象系综预测扩展到多结构域蛋白与复合物",
+   "summary_zh": "IDPFold2 可对折叠结构域、固有无序区以及多结构域蛋白给出构象系综预测，而非单一静态结构。",
+   "why_it_matters_zh": "结构预测的主流范式是输出一个最低能构象，但多结构域蛋白和复合物的功能往往取决于结构域之间的相对取向分布；把输出从「一个结构」变成「一个系综」，直接影响对变构、结合与相分离的建模方式。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "构象系综",
+    "无序区",
+    "结构预测"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Conformational ensemble prediction for multidomain proteins and complexes",
+     "url": "https://www.nature.com/articles/s41586-026-11440-4",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11440-4",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+   "headline_zh": "qRIBOmap：在组织原位同时读出转录本与翻译效率",
+   "summary_zh": "作者开发空间多组学方法 qRIBOmap，可在原位检测正在翻译的 mRNA 并直接定量翻译效率，据此在衰老脑组织中识别出广泛的转录—翻译解耦现象。",
+   "why_it_matters_zh": "转录水平变化常被直接当作功能变化，但翻译效率是独立一层调控；该方法让「原位、单细胞、带空间坐标」的翻译效率测量成为可能，为衰老与神经退行研究提供了一个此前缺失的观测维度。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "空间多组学",
+    "翻译效率",
+    "脑衰老"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+     "url": "https://www.nature.com/articles/s41586-026-11434-2",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11434-2",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing",
+   "headline_zh": "TDP-43 通过扣押剪接调控因子，把 AD 与 ALS/FTD 连成同一机制",
+   "summary_zh": "研究发现 TDP-43 病理通过将剪接调控因子滞留于胞质，在阿尔茨海默病中造成广泛的剪接缺陷，并导致 APP 异构体调控异常，从而把 AD、肌萎缩侧索硬化与额颞叶痴呆的 TDP-43 蛋白病归入共享的致病机制。",
+   "why_it_matters_zh": "这为三类临床与病理上长期分开的疾病提供了统一的分子解释，也提示针对 TDP-43 胞质滞留或剪接缺陷的干预可能具有跨诊断的适用性；APP 异构体被纳入这一链条，直接触及 AD 的核心病理环节。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "TDP-43",
+    "剪接",
+    "阿尔茨海默病",
+    "ALS"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing",
+     "url": "https://www.nature.com/articles/s41586-026-11394-7",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11394-7",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+   "headline_zh": "elranatamab III 期：抗 CD38 治疗后复发难治骨髓瘤 PFS 74.1% vs 48.3%",
+   "summary_zh": "III 期试验纳入既往接受过 1–4 线治疗（含抗 CD38 与来那度胺）的复发难治多发性骨髓瘤患者，263 例接受 BCMA-CD3 双特异性抗体 elranatamab，260 例接受研究者选择的联合方案。中位随访 9.6 个月时，elranatamab 显著延长无进展生存（P<0.001），12 个月 PFS 为 74.1% 对 48.3%，多数临床相关亚组倾向 elranatamab；总生存数据尚不成熟。给药强度从第 1 周期每周一次递减至第 2–3 周期每两周一次、此后每四周一次，不依赖疗效调整。",
+   "why_it_matters_zh": "这是抗 CD38 暴露后人群中的预设第二次中期分析，直接给出了双特异性抗体相对于现有联合化疗的 PFS 优势幅度；固定递减给药方案（不依赖缓解深度）若被采纳，会改变这类药物在门诊场景下的可行性判断。OS 未成熟意味着结论仍待随访。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "多发性骨髓瘤",
+    "双特异性抗体",
+    "III期试验"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+     "url": "https://doi.org/10.1056/nejmoa2613294",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmoa2613294",
+     "published": "2026-12-15T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
+   "headline_zh": "bitopertin III 期：无痛日照时间增加 12.2 小时，原卟啉 IX 降 41.4 个百分点",
+   "summary_zh": "国际多中心、双盲、安慰剂对照 III 期试验纳入 183 名 12 岁以上红细胞生成性原卟啉症或 X 连锁原卟啉症患者，随机接受甘氨酸转运体 1 抑制剂 bitopertin 60 mg 每日一次或安慰剂，共 24 周。治疗末月无光毒性疼痛日的 10:00–18:00 日照总时长为 41.1 小时对 28.9 小时（组间差 12.2 小时，95% CI 5.0–19.5，P=0.001）；第 24 周全血游离原卟啉 IX 较基线的降幅组间差为 −41.4 个百分点。",
+   "why_it_matters_zh": "该病此前缺乏针对病理机制的疗法，现有手段多为止痛与避光；两个主要终点同时达标，说明抑制甘氨酸转运体 1 能同时改善生化蓄积与患者实际的光耐受，把「能不能晒太阳」这一功能性指标变成了可测量的试验终点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "原卟啉症",
+    "III期试验",
+    "甘氨酸转运体"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "paper",
+     "title": "Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria",
+     "url": "https://doi.org/10.1056/nejmoa2613896",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmoa2613896",
+     "published": "2026-12-15T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    13,
+    27
+   ],
+   "title_en": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
+   "headline_zh": "WAPL 释放黏连蛋白的机制，以及 CTCF/MCM3 如何用同一 YxF 基序拮抗",
+   "summary_zh": "一篇工作解析 WAPL 诱导黏连蛋白从 DNA 上释放的机制，显示高度保守的染色体因子可拮抗这一过程；另一篇显示 CTCF 与 MCM3 通过共享的 YxF 基序结合黏连蛋白、阻止 WAPL 介导的释放，从而促进姐妹染色单体黏连，并参与姐妹染色单体对齐与复制应激响应。",
+   "why_it_matters_zh": "两篇合起来把「黏连蛋白何时被卸下」从现象描述推进到可操作的分子开关：同一结合界面既被 WAPL 用于释放，也被 CTCF/MCM3 用于保护，这为解释染色体折叠如何在不同细胞过程中被切换提供了统一框架，并指向高保真 DNA 修复。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "黏连蛋白",
+    "WAPL",
+    "CTCF",
+    "染色质折叠"
+   ],
+   "records": [
+    {
+     "ref": 13,
+     "channel": "paper",
+     "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
+     "url": "https://www.nature.com/articles/s41586-026-11416-4",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11416-4",
+     "published": "2026-12-16T00:00:00+00:00"
+    },
+    {
+     "ref": 27,
+     "channel": "paper",
+     "title": "Cohesion establishment by CTCF and MCM3",
+     "url": "https://www.nature.com/articles/s41586-026-11418-2",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11418-2",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    30
+   ],
+   "title_en": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
+   "headline_zh": "单个 PROTAC 分子清除全部常见 TREX1 致病突变体，同时保留野生型",
+   "summary_zh": "作者利用 TREX1 致病突变体的错误定位特性，设计单一蛋白降解靶向嵌合体，可清除导致视网膜血管病伴脑白质病的所有常见 TREX1 变异体，而不影响膜锚定的野生型 TREX1。",
+   "why_it_matters_zh": "这是把 PROTAC 用于遗传病的少见思路：不是抑制酶活，而是利用突变体与野生型在亚细胞定位上的差异实现选择性降解——一个分子覆盖多种变异，绕开了为每个突变单独开发药物的难题。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "PROTAC",
+    "TREX1",
+    "选择性降解"
+   ],
+   "records": [
+    {
+     "ref": 30,
+     "channel": "paper",
+     "title": "TREX1 mislocalization enables PROTAC therapy for a genetic disease",
+     "url": "https://www.nature.com/articles/s41586-026-11373-y",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11373-y",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+   "headline_zh": "纳米抗体 CAR 改造 DC1：肿瘤触发的 TLR 信号带来多克隆新抗原免疫",
+   "summary_zh": "作者用纳米抗体构建嵌合抗原受体，绕开 DC1 亚群特异的表达限制，使树突状细胞在肿瘤触发下启动 Toll 样受体信号，增强交叉呈递，诱导持久肿瘤排斥，并扩增干细胞样、多克隆的新抗原特异性 T 细胞免疫与记忆。",
+   "why_it_matters_zh": "治疗性疫苗常受限于单一抗原表位导致的免疫逃逸；这里的关键在于把抗原呈递细胞改造成「肿瘤触发即激活」的状态，并产生多克隆 T 细胞应答，等于把新抗原选择权交回体内。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "CAR",
+    "树突状细胞",
+    "新抗原",
+    "TLR"
+   ],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "paper",
+     "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+     "url": "https://www.nature.com/articles/s41586-026-11413-7",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11413-7",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+   "headline_zh": "saskemycin：靶向核糖体新位点的分枝杆菌选择性天然抗生素",
+   "summary_zh": "saskemycin 是一种对分枝杆菌具有选择性的天然抗生素，作用于此前未被利用的核糖体位点、干扰翻译，并利用分枝杆菌缺失特定 rRNA 甲基转移酶这一特征实现选择性，可作为抗生素开发的模块化骨架。",
+   "why_it_matters_zh": "耐药结核的核心困境是可用靶点被反复使用；这里的选择性机制来自物种间 rRNA 甲基化修饰的差异，等于把「修饰组差异」变成可成药靶点，且骨架可改造。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "抗生素",
+    "核糖体",
+    "分枝杆菌"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "paper",
+     "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+     "url": "https://www.nature.com/articles/s41586-026-11422-6",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11422-6",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    22
+   ],
+   "title_en": "O -Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
+   "headline_zh": "去乙酰化副产物 O-乙酰-ADP-核糖被鉴定为直接信号代谢物，抑制 ACADM",
+   "summary_zh": "研究将 sirtuin 介导去乙酰化反应的副产物 2/3′-O-乙酰-ADP-核糖鉴定为直接信号代谢物，它通过抑制 ACADM 调控脂肪酸 β 氧化。",
+   "why_it_matters_zh": "长期以来该分子被视为去乙酰化反应的惰性副产物；把它重新定义为直接调控脂肪酸氧化的信号分子，意味着 sirtuin 活性变化会通过代谢物本身而非仅通过底物乙酰化状态影响脂代谢。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "代谢信号",
+    "sirtuin",
+    "脂肪酸氧化"
+   ],
+   "records": [
+    {
+     "ref": 22,
+     "channel": "paper",
+     "title": "O -Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
+     "url": "https://www.nature.com/articles/s41586-026-11443-1",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11443-1",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+   "headline_zh": "新计算方法解析骨髓增生异常综合征的骨髓微环境与免疫图谱",
+   "summary_zh": "作者开发计算方法，对人骨髓增生异常综合征的骨髓微环境与适应性免疫景观进行高分辨空间与单细胞分子分析。",
+   "why_it_matters_zh": "MDS 的克隆演化研究多聚焦造血细胞本身，而治疗反应与疾病进展很大程度上取决于骨髓生态位；空间+单细胞的分辨率使「病变细胞与其微环境邻居」的关系可以被直接测量。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "MDS",
+    "骨髓微环境",
+    "空间单细胞"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+     "url": "https://www.nature.com/articles/s41586-026-11430-6",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11430-6",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Projected AMOC weakening linked to numerical rather than physical mixing",
+   "headline_zh": "AMOC 预估减弱主要来自数值混合，而非物理混合",
+   "summary_zh": "模拟结果显示，大西洋经向翻转环流预估减弱中的大部分与数值混合而非物理混合相关，提示数值混合是模式不确定性的关键来源。",
+   "why_it_matters_zh": "这直接质疑了气候模式中 AMOC 未来减弱信号的来源归属：如果主要贡献来自数值格式而非物理过程，那么基于这些模式的环流崩溃时间表需要重新审视，也给出了一个明确的模式改进方向。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "AMOC",
+    "数值混合",
+    "模式不确定性"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "paper",
+     "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+     "url": "https://www.nature.com/articles/s41586-026-11446-y",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11446-y",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "A shortcut in Atlantic overturning",
+   "headline_zh": "巴西海盆示踪实验：深层南极水经中大西洋断裂带上升逾 2000 米",
+   "summary_zh": "巴西海盆示踪剂释放实验的长期观测显示，深层南极水通过一条中大西洋断裂带上升超过 2000 米，构成大西洋翻转环流中的一条捷径。",
+   "why_it_matters_zh": "翻转环流的上翻路径长期依赖间接推断；示踪剂直接观测到一条此前未被纳入的快速上升通道，会改变对深层水停留时间与热量、碳输送路径的估算。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "翻转环流",
+    "示踪剂",
+    "深层水"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "paper",
+     "title": "A shortcut in Atlantic overturning",
+     "url": "https://www.nature.com/articles/s41586-026-11426-2",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11426-2",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "Spectral observations of Earth as a habitable exoplanet analogue",
+   "headline_zh": "APEX 从太空观测地球，建立系外行星盘积分光谱的宜居类比",
+   "summary_zh": "NASA 的 APEX 航天器对地球的观测建立了用于解释系外行星盘积分光谱的类比，其中海洋镜面反射（ocean glint）可作为表面液体的可探测指标。",
+   "why_it_matters_zh": "系外行星观测只能拿到盘积分光谱，缺少「已知答案」的标定样本；把地球当作系外行星来观测，为「液态水」这一宜居判据提供了可直接对照的光谱特征。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "系外行星",
+    "宜居性",
+    "光谱"
+   ],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "paper",
+     "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+     "url": "https://www.nature.com/articles/s41586-026-11395-6",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11395-6",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+   "headline_zh": "GHOST 仪器发现大爆炸后十亿年、化学成分近乎原始的气体",
+   "summary_zh": "新仪器 GHOST 的观测发现一个含有迄今最原始化学成分气体的星系，作者据此推测该时期可能存在比现今观测更偏重的大质量初始质量函数。",
+   "why_it_matters_zh": "早期星系中残留未受污染的气体，为初始质量函数是否随宇宙时间变化提供了直接观测约束；这触及恒星形成与重元素增丰的基本假设。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "早期星系",
+    "初始质量函数",
+    "光谱观测"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "paper",
+     "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+     "url": "https://www.nature.com/articles/s41586-026-11349-y",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11349-y",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    41
+   ],
+   "title_en": "Projected Sobolev Natural Gradient Descent for Efficient Neural Network Solution of the Gross–Pitaevskii Equation",
+   "headline_zh": "投影 Sobolev 自然梯度下降：保持归一化约束的神经网络基态求解",
+   "summary_zh": "作者将连续黎曼 Sobolev 梯度流投影到归一化神经网络的切空间，导出保持归一化约束的离散自然梯度下降算法；实现上采用变分蒙特卡洛与混合采样处理归一化常数，并用无矩阵 Nyström 预条件共轭梯度近似算子。数值实验显示其收敛显著快于物理信息神经网络，在固定隐层结构下墙钟时间与内存随维度近似恒定，所得解还可作为传统高精度求解器的优质初值。论文获 SIAM 可复现性徽章，代码与数据已公开。",
+   "why_it_matters_zh": "神经网络求解 PDE 的常见做法是把约束作为惩罚项加入损失，收敛慢且约束不精确；把约束直接做进梯度流的几何结构里，既保证归一化严格成立，又给出了可复现的实现路径。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "自然梯度",
+    "Gross-Pitaevskii",
+    "神经网络PDE求解",
+    "可复现"
+   ],
+   "records": [
+    {
+     "ref": 41,
+     "channel": "paper",
+     "title": "Projected Sobolev Natural Gradient Descent for Efficient Neural Network Solution of the Gross–Pitaevskii Equation",
+     "url": "https://doi.org/10.1137/26m1841495",
+     "journal": "SIAM Journal on Scientific Computing",
+     "tier": "T2",
+     "doi": "10.1137/26m1841495",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "La–Sc–H 同日三篇（refs 16/19/35）：起始温度 >270 K 与零电阻约 236 K 之间的落差、以及 187–276 GPa 的压力区间差异，是判断该体系真实转变温度的关键；等待独立复现与磁化率、比热等佐证测量。",
+  "elranatamab（ref 11）：OS 数据尚未成熟，且为预设第二次中期分析；后续随访将决定 PFS 优势能否转化为生存获益。",
+  "FlexID（ref 2）：「零半径」标记在活细胞内的实际标记半径与背景水平需要独立方法学验证；若成立，将影响互作组学的实验设计标准。",
+  "AMOC 数值混合归因（ref 28）：若被其他模式组复现，可能波及一批基于 CMIP 类模拟的环流预估结论。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 261,
+   "dup_in_run": 0,
+   "already_seen": 163,
+   "dropped_by_penalty": 5,
+   "dropped_by_window": 46,
+   "unique": 47,
+   "candidates": 47
+  },
+  "hot": {
+   "fetched": 57,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 154,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 117,
+   "unique": 37,
+   "candidates": 37
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 4,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 45,
+   "kept": 43,
+   "elapsed_s": 1.01,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.31,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.32,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.74,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 3.74,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 4.27,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 40,
+   "kept": 40,
+   "elapsed_s": 3.82,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 3,
+   "kept": 3,
+   "elapsed_s": 1.87,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 3,
+   "kept": 3,
+   "elapsed_s": 2.89,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.95,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.96,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 4,
+   "elapsed_s": 0.98,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.15,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.22,
+   "error": ""
+  }
+ ]
+}
