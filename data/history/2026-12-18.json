@@ -1,0 +1,783 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18 08:50 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日简报聚焦多项具有明确机制突破的顶刊研究：中性粒细胞氧化防御与抗菌肽的协同作用被揭示为一种新的翻译后修饰免疫调控机制；moiré 陈带中首次在同一体系观察到分数量子反常霍尔态、重入量子反常霍尔态与超导迹象；扫描约瑟夫森隧道显微镜为铁基超导体配对对称性提供了原子尺度的实空间证据；应变调控的 Sr2RuO4 中非朗道准粒子的微观谱学特征被直接解析。此外，CO2 基超分子塑料、mRNA 5′端扩展、多胺代谢介导的癫痫耐药机制以及社会性蜘蛛突变率下降等研究，分别从材料、转录调控、药理学和演化基因组学角度提出了新机制。预印本条目已标注。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+   "headline_zh": "髓过氧化物酶衍生的次卤酸对α-防御素酪氨酸进行卤化，将其重编程为强效免疫调节因子",
+   "summary_zh": "该研究揭示了中性粒细胞氧化防御与非氧化防御之间此前未被认识到的协同作用：髓过氧化物酶产生的次卤酸选择性卤化人中性粒细胞肽 HNP1–3 的酪氨酸残基。这一翻译后修饰在人和大鼠中性粒细胞中均存在，并在中性粒细胞富集的炎症疾病中显著。卤化增加了 HNP1 的疏水性但不改变其结构，将防御素重编程为强效免疫调节介质。对人卤化蛋白质组的分析进一步表明，次卤酸可通过氧化机制重塑免疫蛋白功能。",
+   "why_it_matters_zh": "该工作把中性粒细胞的两套杀伤系统（活性氧/次卤酸与抗菌肽）从“各自独立”改写为“化学修饰介导的功能协同”，并提示卤化蛋白质组是免疫调控的一个此前未被系统探索的层面，为炎症性疾病中防御素功能异常提供了新的解释框架。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "中性粒细胞",
+    "髓过氧化物酶",
+    "防御素",
+    "翻译后修饰",
+    "卤化"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "paper",
+     "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
+     "url": "https://doi.org/10.1126/science.aee6948",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aee6948",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+   "headline_zh": "扭曲双层MoTe2首个moiré陈带中同时出现整数量子反常霍尔、分数量子反常霍尔、重入量子反常霍尔与超导迹象",
+   "summary_zh": "研究在扭曲双层 MoTe2 的第一个 moiré 陈带中报告了整数量子反常霍尔效应、分数量子反常霍尔效应、重入量子反常霍尔效应以及超导迹象的观察。超导相从具有反常霍尔效应的谷极化正常态中涌现，并紧邻分数量子反常霍尔态和重入量子反常霍尔态。",
+   "why_it_matters_zh": "同一 moiré 陈带中拓扑有序态与超导的共存和相邻关系，为研究陈带中多体量子相的竞争与交织提供了可调平台，也把分数量子反常霍尔与超导的关联从理论设想推进到实验可检验的体系。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "moiré",
+    "陈带",
+    "量子反常霍尔",
+    "超导",
+    "MoTe2"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+     "url": "https://doi.org/10.1126/science.adw7532",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.adw7532",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling",
+   "headline_zh": "扫描约瑟夫森隧道显微镜在实空间直接成像铁基超导体的符号反转配对态",
+   "summary_zh": "研究使用扫描约瑟夫森隧道显微镜（SJTM）在 SrTiO3(001) 上外延生长的单层高温 Fe(Te,Se) 和 FeSe 薄膜中观察到半晶胞周期的约瑟夫森隧道调制。在 s 波超导针尖下，沿次近邻 Fe 原子连线方向的约瑟夫森隧道几乎消失。结合显示完整超导能隙的单粒子隧道谱，结果与符号反转的无节点 d 波配对对称性一致。",
+   "why_it_matters_zh": "多带铁基超导体的配对对称性长期因相位敏感实验受挫而难以判定；该工作把 SJTM 确立为原子尺度、空间分辨的配对对称性探测工具，为各类非常规超导体提供了可推广的实空间判据。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "铁基超导",
+    "配对对称性",
+    "扫描约瑟夫森隧道显微镜",
+    "d波"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling",
+     "url": "https://doi.org/10.1126/science.adx9157",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.adx9157",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Non-Landau quasiparticles in strain-tuned Sr\n                    <sub>2</sub>\n                    RuO\n                    <sub>4</sub>",
+   "headline_zh": "应变调控Sr2RuO4中非朗道准粒子的谱学证据：散射率异常但准粒子残留与质量增强无奇异性",
+   "summary_zh": "研究结合聚焦离子束微加工与激光角分辨光电子能谱，在单轴压力下对 Sr2RuO4 的量子临界激发进行了谱学成像。当材料被调谐穿过临界点时，准粒子获得异常的非朗道散射率，但在准粒子残留和质量增强中均未出现奇异性迹象。",
+   "why_it_matters_zh": "非费米液体金属的微观单粒子激发一直难以直接观测；该工作表明准粒子在临界点附近异常“稳健”，为范霍夫体系与反常金属理论提供了基准性实验约束，也展示了微加工与激光 ARPES 结合在应变调控量子材料中的能力。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "Sr2RuO4",
+    "非费米液体",
+    "准粒子",
+    "ARPES",
+    "单轴应变"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "Non-Landau quasiparticles in strain-tuned Sr\n                    <sub>2</sub>\n                    RuO\n                    <sub>4</sub>",
+     "url": "https://doi.org/10.1126/science.adx4103",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.adx4103",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+   "headline_zh": "毫开尔文温度下强耦合超压缩自腔等离激元极化激元的实现与谱学探测",
+   "summary_zh": "研究构建了一个在毫开尔文温度下实现并探测自腔共振的平台：超导层定义的自腔结构实现 10^7 至 10^10 的电磁体积压缩；集成石墨烯层后，观察到频率低至 0.04 THz 的欠阻尼腔等离激元极化激元，并与腔模发生避免交叉。为测量此类谱，作者部署了基于超导电路的毫开尔文兼容亚太赫兹谱仪。",
+   "why_it_matters_zh": "该平台把自腔共振的谱学测量推进到毫开尔文温区，使腔-物质杂化体系的光谱与输运同时测量成为可能，为腔修饰物态的研究提供了此前缺失的实验手段。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "自腔",
+    "等离激元极化激元",
+    "毫开尔文",
+    "石墨烯",
+    "超导电路"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+     "url": "https://doi.org/10.1126/science.aej8867",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aej8867",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+   "headline_zh": "仅用内禀自旋轨道耦合与电子驱动频率实现硅中核自旋系综的锁相",
+   "summary_zh": "研究在硅量子点中仅以内部自旋轨道耦合和电子驱动频率为参考，对硅-29 核自旋系综实现锁相，无需外部微波相位参考。当量子点电子被周期性驱动时，核自旋对齐到由电子自旋轨道耦合与驱动协议时序决定的相位。这使作者能够测量核自旋的相干进动和非均匀退相干。",
+   "why_it_matters_zh": "核自旋相干控制通常依赖外部相位参考；该方案把相位基准内化到器件自身的自旋轨道耦合中，为固态核自旋系综的相干操控提供了一条简化外部控制链路的路径。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "核自旋",
+    "硅量子点",
+    "自旋轨道耦合",
+    "锁相",
+    "相干控制"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
+     "url": "https://doi.org/10.1126/science.aek1747",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aek1747",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+   "headline_zh": "RNA引导的III-E型CRISPR-Cas蛋白酶切割CahL并组装成膜穿孔复合物Craspore，介导流产感染防御",
+   "summary_zh": "研究在一种脱硫杆菌科细菌中鉴定出此前未表征的 III-E 型通路：Cas7-11:Csx29 复合物以靶 RNA 依赖的方式切割 CRISPR 相关溶血素样蛋白 CahL。冷冻电镜结构与生化重构显示，被切割的 CahL 寡聚化形成大型膜通透孔道 Craspore。在异源重构细菌中，Craspore 形成诱导宿主细胞死亡并降低噬菌体扩增。作者进一步将该 RNA 引导的蛋白酶-孔道通路工程化为可重定向至指定转录本的可编程细胞杀伤系统。",
+   "why_it_matters_zh": "该工作把 III-E 型 CRISPR 蛋白酶的 RNA 识别-蛋白水解活性与孔道形成型流产感染连接起来，阐明了防御执行的分子步骤，并展示了将其改造成可编程细胞杀伤工具的可行性。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "CRISPR",
+    "III-E型",
+    "Craspore",
+    "流产感染",
+    "膜穿孔"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "paper",
+     "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+     "url": "https://doi.org/10.1126/science.aej0732",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aej0732",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis",
+   "headline_zh": "突变IDH通过启动子高甲基化沉默Gsx2，重编程神经祖细胞命运并促进胶质瘤发生",
+   "summary_zh": "研究通过时间分辨单细胞基因组学在工程小鼠中捕捉 Idh 突变胶质瘤起始的动态过程。突变 Idh 激活神经祖细胞并诱导其谱系转换，以牺牲中间神经元为代价扩增允许转化的少突胶质前体细胞。谱系转换由 Gsx2（神经发生所需的同源框基因）启动子高甲基化和沉默介导；敲除 Gsx2 可重现突变 Idh 的 NPC 命运重编程，而恢复 Gsx2 则抑制突变 Idh 驱动的胶质瘤发生。",
+   "why_it_matters_zh": "该工作把 IDH 突变这一早期致癌事件与明确的发育谱系重编程机制（Gsx2 沉默）联系起来，并证明恢复 Gsx2 可抑制肿瘤发生，为干预 IDH 突变胶质瘤的起始提供了可检验的靶点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "IDH突变",
+    "胶质瘤",
+    "Gsx2",
+    "谱系重编程",
+    "单细胞基因组学"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis",
+     "url": "https://doi.org/10.1126/science.aeb4238",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeb4238",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+   "headline_zh": "单剂基因治疗在SHANK3突变小鼠和狨猴中逆转神经与行为缺陷",
+   "summary_zh": "针对 SHANK3 基因缺失导致的严重自闭症伴智力障碍，研究在携带 SHANK3 突变的小鼠和狨猴中注射携带缩短版 SHANK3 基因的病毒载体，单剂治疗改善了脑功能和行为，神经与行为缺陷得到逆转。",
+   "why_it_matters_zh": "SHANK3 缺失目前无有效治疗；该工作在两种动物模型中显示单剂基因治疗可逆转已出现的神经和行为缺陷，为临床开发提供了临床前支持。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "SHANK3",
+    "自闭症",
+    "基因治疗",
+    "狨猴"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "paper",
+     "title": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+     "url": "https://doi.org/10.1038/d41586-026-03955-7",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/d41586-026-03955-7",
+     "published": "2026-12-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    22
+   ],
+   "title_en": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+   "headline_zh": "转录起始时短新生RNA解离并重新退火至上游模板，导致mRNA 5′端添加尿苷或腺苷的“5′扩展”",
+   "summary_zh": "研究描述了一种在转录起始时向 mRNA 5′端添加尿苷或腺苷的加工形式，称为 5′扩展。该过程发生在含短尿苷或腺苷 tract 的转录起始位点，源于短新生转录本解离后重新退火到 DNA 模板上游。高 UTP 水平促进这些原本流产的转录本重新起始，导致 5′扩展和基因表达增加。数千个基因发生 5′扩展，该现象在演化上保守且受动态调控。",
+   "why_it_matters_zh": "该机制把核苷酸可用性（UTP 水平）与 mRNA 5′序列及基因表达直接耦合，揭示了一种共转录的、此前未被认识的 mRNA 加工层面，对理解转录起始调控和 RNA 序列与基因组序列的偏差具有普遍意义。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "mRNA加工",
+    "5′扩展",
+    "UTP",
+    "转录起始",
+    "共转录"
+   ],
+   "records": [
+    {
+     "ref": 22,
+     "channel": "paper",
+     "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
+     "url": "https://doi.org/10.1126/science.aef0738",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aef0738",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
+   "headline_zh": "精胺合酶表达下降致N1-乙酰亚精胺累积，干扰药物与电压门控钠通道结合而介导癫痫耐药",
+   "summary_zh": "研究鉴定出多胺代谢改变是靶向钠通道的常用抗癫痫药物耐药机制。精胺合酶（SMS）表达降低导致代谢物 N1-乙酰亚精胺累积，后者干扰药物与电压门控 Na+ 通道的结合，从而削弱药物的抑制作用。在人和小鼠模型中恢复 SMS 表达可恢复药物敏感性。",
+   "why_it_matters_zh": "该工作揭示了细胞代谢与抗癫痫药物分子作用之间的意外联系，说明代谢改变可使一个成熟的治疗靶点产生耐药，并提出通过靶向该机制恢复药物反应性的策略。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "癫痫",
+    "耐药",
+    "多胺代谢",
+    "钠通道",
+    "精胺合酶"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "paper",
+     "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
+     "url": "https://doi.org/10.1126/science.aef6278",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aef6278",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+   "headline_zh": "Stegodyphus蜘蛛三次独立演化出社会性，每次伴随约50%的新生突变率下降",
+   "summary_zh": "研究在 Stegodyphus 属蜘蛛中检验突变率演化的驱动因素；该属在过去百万年内独立演化出社会性三次，且社会性与有效种群大小（Ne）降低相关。每次向社会性的转变都伴随新生生殖系突变率约 50% 的下降。这与漂变屏障假说（预测小 Ne 种群选择效力降低会提高突变率）相反。突变率下降未伴随 DNA 修复通路表达增加，且跨突变类别和体细胞组织均出现。",
+   "why_it_matters_zh": "结果挑战了漂变屏障假说对突变率演化的解释，提示趋同的生活史变化（体型变小、卵更少更大）可快速重塑突变率，为理解突变率演化的选择驱动因素提供了自然重复实验的证据。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "突变率",
+    "社会性",
+    "蜘蛛",
+    "生活史",
+    "漂变屏障"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "paper",
+     "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+     "url": "https://doi.org/10.1126/science.aeb4028",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeb4028",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "Supramolecular plastics from carbon dioxide",
+   "headline_zh": "以CO2为单体的超分子塑料：室温数秒内由多齿胺与胍混合物捕获空气稀释CO2并聚合",
+   "summary_zh": "研究报道以 CO2 为单体的超分子塑料（SPs⊃CO2）：多齿胺与胍的混合物不仅能稳定捕获纯 CO2，还能从空气中捕获稀释 CO2，形成盐桥胍鎓氨基甲酸酯超分子聚合物。与使用 CO2 的共价聚合不同，该超分子离子聚合在环境条件下数秒内完成。改变胺和胍可得到从软到高模量的一系列热塑性材料，其中一种表现出反常的冲击硬化特性。与氢氧化钙矿化可将捕获的 CO2 转化为碳酸钙，并释放原始胺-胍混合物以重复捕获 CO2。",
+   "why_it_matters_zh": "该工作把 CO2 从“需要高纯度和苛刻条件的共价单体”变为可在室温、数秒内从空气直接捕获并聚合的超分子单体，且材料可矿化解聚并循环使用捕获组分，为气候友好型可回收塑料提供了新路线。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "CO2利用",
+    "超分子塑料",
+    "空气捕获",
+    "可回收",
+    "冲击硬化"
+   ],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "paper",
+     "title": "Supramolecular plastics from carbon dioxide",
+     "url": "https://doi.org/10.1126/science.aeg3072",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aeg3072",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    33
+   ],
+   "title_en": "Eating battery noodles for in-body power",
+   "headline_zh": "可食用“电池面条”经胃肠道磁导航至植入器件供电，单根日供能超11毫瓦时",
+   "summary_zh": "研究提出“吃即供电”范式：将电池面条（B-noodles）纳入日常饮食，摄入后磁导航至指定器件，维持可靠连接并在胃肠道严苛环境下稳定供电。单根 B-noodle 在微型尺寸下每天提供超过 11 毫瓦时（最高达临床需求的 18 倍），耗尽后脱离并降解。这种中继式方法将器件寿命与单次植入所限的尺寸解耦，可使系统体积缩小最多 90%，并支持经胃肠道植入。",
+   "why_it_matters_zh": "该工作把体内器件的供电从“预集成电池”改为“可摄入、可降解的中继模块”，有望消除为更换电池而进行的侵入性手术，并支持跨胃肠道及邻近重要器官的治疗场景。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "可食用电池",
+    "体内供电",
+    "磁导航",
+    "可降解",
+    "植入器件"
+   ],
+   "records": [
+    {
+     "ref": 33,
+     "channel": "paper",
+     "title": "Eating battery noodles for in-body power",
+     "url": "https://doi.org/10.1126/science.aec8672",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aec8672",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+   "headline_zh": "气体吸附晶体学结合三维电子衍射，解析柔性纳米沸石在CO2压力下的结构演化与主客体化学",
+   "summary_zh": "研究建立气体吸附晶体学策略，将定制样品预处理系统与三维电子衍射结合，解析了结构复杂且柔性的 RHO 型 DNL-6 和 STI 型辉沸石在压力依赖下的结构演化与主客体相互作用，包括骨架柔性、阳离子迁移和吸附质位置。DNL-6 在特定 CO2 压力下表现为阳离子调控的晶间双相共存而非晶内纳米畴形成；STI 型沸石尽管具有相同的 I 型 CO2 吸附等温线，却表现出阳离子可调的骨架柔性。",
+   "why_it_matters_zh": "该方法把原子尺度结构解析扩展到压力依赖的柔性纳米沸石，并揭示吸附等温线相同但结构行为不同的情况，为理性设计吸附剂提供了此前难以获得的原子级信息，且可推广至电子束敏感的金属有机框架。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "三维电子衍射",
+    "沸石",
+    "气体吸附",
+    "柔性骨架",
+    "CO2"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "paper",
+     "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+     "url": "https://doi.org/10.1126/science.aec6639",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aec6639",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle",
+   "headline_zh": "SLIM着陆器在Shioli坑附近观测到含厘米级橄榄石碎屑的岩石，指示其橄榄石来自月幔",
+   "summary_zh": "研究利用智能月球着陆器（SLIM）数据分析了着陆点附近 Shioli 坑的一块岩石。该岩石的矿物学、碎屑尺寸和 Mg#（Mg/Fe 摩尔比）指示其橄榄石来自月幔。结合 Kaguya 轨道器的全球观测，作者计算了月幔浅部的 Mg#，结果与月幔翻转模型一致，并约束了月球的整体成分。",
+   "why_it_matters_zh": "此前没有已知月球样品直接来自月幔；该原位测量为月幔浅部成分提供了直接约束，并与月幔翻转模型相互印证，对月球整体成分和演化模型构成检验。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "月球",
+    "月幔",
+    "橄榄石",
+    "SLIM",
+    "原位探测"
+   ],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "paper",
+     "title": "Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle",
+     "url": "https://doi.org/10.1126/science.ads9600",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.ads9600",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    44
+   ],
+   "title_en": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+   "headline_zh": "细胞外基质-整合素-YAP1/TEAD信号是前列腺癌向神经内分泌谱系转变的关键刹车",
+   "summary_zh": "研究鉴定出细胞外基质-整合素-YAP1/TEAD 信号是治疗相关神经内分泌前列腺癌（NEPC）谱系转变的关键抑制因素。整合素信号缺失激活 LATS1/2、抑制 YAP1/TEAD，并诱导 ASCL1 和神经内分泌基因表达；恢复 YAP1/TEAD 可阻止或逆转该转变。NOTCH 和 AR 信号与 YAP/TEAD 协同抑制 ASCL1，三者联合抑制可在体外将 PRAD 完全重编程为 NEPC。谱系转变伴随 FOXA1 和 TEAD 从 PRAD 特异性增强子向 NEPC 特异性增强子重新分布，并需要 FOXA1 的先导活性。",
+   "why_it_matters_zh": "该工作把微环境基质信号与前列腺癌治疗诱导的谱系可塑性联系起来，指出 YAP/TEAD 是限制向 NEPC 转变的可调控节点，为干预治疗诱导的谱系改变提供了潜在治疗机会。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "前列腺癌",
+    "神经内分泌转化",
+    "YAP/TEAD",
+    "细胞外基质",
+    "谱系可塑性"
+   ],
+   "records": [
+    {
+     "ref": 44,
+     "channel": "paper",
+     "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+     "url": "https://doi.org/10.1126/science.aee0783",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.aee0783",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    30
+   ],
+   "title_en": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+   "headline_zh": "烷基营养型产甲烷作用对石油烃碳同位素分馏极小，解释地下微生物甲烷13C富集的长期悖论",
+   "summary_zh": "研究培养烷基营养型产甲烷菌 Candidatus Methanoliparum 于石油烃上，观察到极小的碳同位素分馏（ε_CH4-hydrocarbon 低至 −9‰），δ13C-CH4 值高达 −41‰。进一步表明大部分甲烷保留了石油的 δ13C 特征，仅有一份受化学计量约束的、来自分馏 CO2 还原的贡献。",
+   "why_it_matters_zh": "该工作解决了次生微生物气中 δ13C 长期存在的悖论，揭示了地下环境中 13C 富集微生物甲烷形成的一种此前未被认识到的机制，对微生物气成因判识和碳同位素示踪具有直接意义。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "产甲烷",
+    "碳同位素",
+    "石油烃",
+    "地下储层",
+    "Methanoliparum"
+   ],
+   "records": [
+    {
+     "ref": 30,
+     "channel": "paper",
+     "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+     "url": "https://doi.org/10.1126/science.adz3871",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.adz3871",
+     "published": "2026-12-17T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "NEJM 扎伊尔埃博拉疫苗随机试验五年结果（候选[13]），候选行无摘要，待获取全文后评估。",
+  "Nature 钙钛矿-CIGS 叠层电池的 descriptor 引导配位工程（候选[15]），候选行仅有标题与 DOI，待补充摘要。",
+  "Nature 报道天然肽使衰老造血干细胞恢复年轻（候选[49]），候选行无摘要，待核实具体机制与数据。",
+  "对话式 AI 工具用自然语言预测并解释蛋白质功能（候选[51]），属科学媒体报道，待查原始论文后决定是否纳入。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 331,
+   "dup_in_run": 0,
+   "already_seen": 197,
+   "dropped_by_penalty": 7,
+   "dropped_by_window": 45,
+   "unique": 82,
+   "candidates": 50
+  },
+  "hot": {
+   "fetched": 57,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 156,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 118,
+   "unique": 38,
+   "candidates": 38
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 4,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 103,
+   "kept": 101,
+   "elapsed_s": 1.05,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.2,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.36,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 12,
+   "kept": 0,
+   "elapsed_s": 0.56,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.34,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 2.57,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 47,
+   "kept": 47,
+   "elapsed_s": 2.28,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 2.2,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 2.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "ok",
+   "fetched": 3,
+   "kept": 3,
+   "elapsed_s": 2.12,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2,
+   "elapsed_s": 4.65,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.14,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.21,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 4,
+   "elapsed_s": 0.68,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.23,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.09,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.3,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.13,
+   "error": ""
+  }
+ ]
+}
