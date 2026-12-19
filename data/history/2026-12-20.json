@@ -1,0 +1,846 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20 07:56 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日简报以两项高被引成果为主：一项是意识理论（IIT 与 GNWT）的对抗性协作实验，另一项是 KATRIN 对中微子质量上限的进一步收紧。此外，我们选取了若干具有明确方法学或机制新意的报道，涵盖引力波事件确认、激子磁响应、膜转运马达、手性分子合成、古 DNA 与地球化学等方向。医学与政策类条目多为新闻性报道，材料单薄，仅择要收录。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness | Nature · T0 · 综合 · 被引 640",
+   "headline_zh": "意识两大理论的对抗性协作检验：双方核心预测均受挑战",
+   "summary_zh": "由理论中立联盟组织的预注册对抗性协作，直接对比整合信息理论（IIT）与全局神经元工作空间理论（GNWT）。256 名被试观看不同时长的阈上刺激，同时采集 fMRI、MEG 与颅内 EEG。结果显示意识内容信息出现在视觉、腹侧颞叶与下额叶皮层，枕叶与外侧颞叶的持续响应反映刺激时长，额叶与早期视觉区之间存在内容特异性同步。IIT 关于后部皮层持续同步的预测未获支持，GNWT 关于刺激结束时全局点燃的预测也基本落空。",
+   "why_it_matters_zh": "这是意识研究领域少见的、由对立理论方共同预注册设计的直接对决，把长期各自积累证据的两套理论放到同一实验框架下检验。结果对两者核心主张都构成实质挑战，也波及共享部分预测的其他意识理论，为后续理论修正提供了可复用的实验范式。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "意识理论",
+    "对抗性协作",
+    "预注册",
+    "多模态神经影像"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "hot",
+     "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+     "url": "https://doi.org/10.1038/s41586-025-08888-1",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-025-08888-1",
+     "published": "2025-04-30T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Direct neutrino-mass measurement based on 259 days of KATRIN data | Science · T0 · 综合 · 被引 625",
+   "headline_zh": "KATRIN 259 天数据将电子反中微子质量上限收紧至 0.45 eV",
+   "summary_zh": "KATRIN 对氚 β 衰变端点附近进行精密谱学测量，基于前五个测量 campaign、259 天采集的 3600 万个电子，结合本底水平的大幅降低与系统误差改进，给出有效电子反中微子质量的最佳拟合值，并在 90% 置信度下得到 mν < 0.45 eV 的上限，较此前界限收紧近一倍。",
+   "why_it_matters_zh": "中微子绝对质量是粒子物理与宇宙学的共同关键量。该结果把直接测量上限推进到 0.45 eV 量级，压缩了简并质量序与宇宙学求和约束之间的参数空间，也为后续 KATRIN 升级与下一代实验的目标设定提供了基准。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "中微子质量",
+    "氚β衰变",
+    "精密谱学",
+    "KATRIN"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "hot",
+     "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data",
+     "url": "https://doi.org/10.1126/science.adq9592",
+     "journal": "Science",
+     "tier": "T0",
+     "doi": "10.1126/science.adq9592",
+     "published": "2025-04-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "Gravitational wave discoveries reveal black hole mysteries | Phys.org",
+   "headline_zh": "国际协作确认 100 个新引力波信号，聚焦黑洞形成与并合",
+   "summary_zh": "伯明翰大学天体物理学家参与的国际协作确认了 100 个新的引力波信号，报道称这些信号为黑洞如何形成、增长与碰撞提供了新线索。",
+   "why_it_matters_zh": "一次性新增百个事件显著扩充了引力波事件样本，使黑洞质量分布与并合率的统计研究从个案走向群体约束。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "引力波",
+    "黑洞",
+    "国际协作"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "news",
+     "title": "Gravitational wave discoveries reveal black hole mysteries",
+     "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T22:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor | Phys.org",
+   "headline_zh": "层状磁性半导体中 2 特斯拉磁场使激子能量移动创纪录",
+   "summary_zh": "华沙大学物理学院与弗罗茨瓦夫理工大学及明斯特、布拉格、格勒诺布尔的研究中心合作，在层状磁性半导体中观察到磁场对激子的异常强效应：约 2 特斯拉的适中磁场即可产生创纪录的激子能量移动。成果发表于 Nature Communications。",
+   "why_it_matters_zh": "在低磁场下获得巨大激子能量调控，意味着这类层状磁性半导体可能用于低功耗磁光调制与激子器件，降低对强磁场的依赖。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "激子",
+    "磁性半导体",
+    "磁光效应",
+    "二维材料"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "news",
+     "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+     "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T19:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    33
+   ],
+   "title_en": "How a bacterial motor captures proteins during membrane translocation | Phys.org",
+   "headline_zh": "细菌膜转运马达 SecDF 如何捕获蛋白链的机制解析",
+   "summary_zh": "细菌中未折叠蛋白链经 SecYEG 通道跨膜转运，通道本身不能独立完成转运，需依赖分子马达：SecA 从胞内推动蛋白进入通道，SecDF 则在另一侧利用质子梯度能量驱动转运后期阶段。报道聚焦 SecDF 在膜转运过程中捕获蛋白的方式。",
+   "why_it_matters_zh": "厘清 SecDF 捕获底物的步骤，有助于理解质子梯度如何被转化为机械功，也为靶向细菌分泌系统的抗菌策略提供结构机制层面的切入点。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "蛋白转运",
+    "SecYEG",
+    "SecDF",
+    "质子梯度"
+   ],
+   "records": [
+    {
+     "ref": 33,
+     "channel": "news",
+     "title": "How a bacterial motor captures proteins during membrane translocation",
+     "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T01:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    34
+   ],
+   "title_en": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery | Phys.org",
+   "headline_zh": "新化学策略打通难制备手性叔醇的合成路径",
+   "summary_zh": "手性叔醇（中心碳连有羟基与三个不同碳基团）存在于多种生物活性分子中，其两个镜像异构体的选择性构建长期是合成难题。报道介绍一种新化学策略，可获取这类难以制备的手性三维分子，面向药物发现需求。",
+   "why_it_matters_zh": "手性叔醇是药物化学中的常见骨架，能否可控地得到单一对映体直接影响候选分子的设计与活性。该策略若具普适性，可扩展可及的手性三维化学空间。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "手性",
+    "叔醇",
+    "不对称合成",
+    "药物发现"
+   ],
+   "records": [
+    {
+     "ref": 34,
+     "channel": "news",
+     "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
+     "url": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T13:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    35
+   ],
+   "title_en": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age | Phys.org",
+   "headline_zh": "法国 2.3 万年前女性遗骸携带西伯利亚 DNA，提示冰期远距离联系",
+   "summary_zh": "在末次盛冰期（约 2.5 万至 2 万年前）背景下，法国一处距今约 2.3 万年的女性墓葬中检出西伯利亚来源的 DNA，报道称这揭示了冰期人群之间的长距离接触。",
+   "why_it_matters_zh": "若该遗传联系成立，将把冰期欧洲与西伯利亚人群的互动时间与地理跨度向前推进，对理解冰期人群迁移路线与避难所结构有直接意义。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "古DNA",
+    "末次盛冰期",
+    "人群迁移"
+   ],
+   "records": [
+    {
+     "ref": 35,
+     "channel": "news",
+     "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age",
+     "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T13:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    39
+   ],
+   "title_en": "Honeybee semen contains a secret weapon against a deadly parasite | ScienceDaily",
+   "headline_zh": "蜜蜂精液中的保护性酸类可抑制 Nosema 寄生虫",
+   "summary_zh": "加州大学河滨分校研究人员发现，雄性蜜蜂在精液中产生保护性酸类，可阻止 Nosema 的传播。该寄生虫损害蜜蜂肠道，可导致蜜蜂从内部饿死。",
+   "why_it_matters_zh": "Nosema 是全球蜂群健康的主要威胁之一。发现精液中的天然防御因子，为选育抗性蜂种或开发干预手段提供了具体靶点。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "蜜蜂",
+    "Nosema",
+    "精液",
+    "天然防御"
+   ],
+   "records": [
+    {
+     "ref": 39,
+     "channel": "news",
+     "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T04:11:40+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "Cleaner shipping fuels could be warming the planet more than previously thought | Phys.org",
+   "headline_zh": "航运燃料硫含量削减或带来超出预期的增温效应",
+   "summary_zh": "2020 年国际海事组织新规将船用燃料硫含量削减，使航运二氧化硫排放下降约 80%。空气质量改善的同时，排放形成的硫酸盐细颗粒减少，而这类颗粒原本提供部分抵消温室气体增温的冷却作用。报道称其增温影响可能比此前认为的更大。",
+   "why_it_matters_zh": "这是减排政策中气溶胶—辐射相互作用的典型权衡案例，提示以空气质量为目标的法规需同时评估其对辐射强迫的净效应。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "航运排放",
+    "硫酸盐气溶胶",
+    "辐射强迫",
+    "IMO"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "news",
+     "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+     "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T18:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "Accidental discovery leads to a flu test that uses an airborne signal | Phys.org",
+   "headline_zh": "偶然发现催生基于空气传播信号的流感检测装置",
+   "summary_zh": "报道描述一种类似烟雾探测器、可安装在天花板上的小型装置，用于监测空气中的流感颗粒，并可在颗粒浓度超过阈值时向手机发送通知，设想用于教室、医院或畜舍。",
+   "why_it_matters_zh": "把流感检测从个体采样转向空间连续监测，若灵敏度与特异性成立，可在传播链早期提供环境预警，改变呼吸道病原监测的部署方式。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "流感",
+    "空气传播",
+    "传感器",
+    "环境监测"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+     "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T14:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    37
+   ],
+   "title_en": "Most small near-Earth asteroids are spinning wildly fast | Phys.org",
+   "headline_zh": "多数小型近地小行星自转极快",
+   "summary_zh": "利用西班牙特德天文台新投入运行的两米双筒望远镜（TTT）观测，天文学家在发表于 Astronomy & Astrophysics 的研究中发现，绝大多数小型近地小行星自转速度极快，与人们对小行星缓慢自转的传统印象不同。",
+   "why_it_matters_zh": "小尺寸天体的快速自转对碎石堆结构的稳定性、YORP 效应以及潜在偏转方案的设计都有约束，样本扩大后可用于检验小行星演化模型。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "近地小行星",
+    "自转",
+    "TTT",
+    "观测天文学"
+   ],
+   "records": [
+    {
+     "ref": 37,
+     "channel": "news",
+     "title": "Most small near-Earth asteroids are spinning wildly fast",
+     "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T03:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "How powerful forces near Japan helped rip Baja California away from Mexico | ScienceDaily",
+   "headline_zh": "日本附近俯冲带的相互作用或加速了加利福尼亚湾的形成",
+   "summary_zh": "先进计算机模拟显示，约 1200 万年前两个相互作用的俯冲带在日本附近产生额外应力，跨越太平洋传递，可能使加利福尼亚湾的形成加速 3000 万至 8000 万年。",
+   "why_it_matters_zh": "该模拟把远场俯冲带动力学与板块裂解事件联系起来，提示板块边界演化不能只在局部尺度上解释，对裂谷与洋盆形成的动力学建模有方法学启示。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "俯冲带",
+    "加利福尼亚湾",
+    "数值模拟",
+    "板块构造"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "news",
+     "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T02:35:19+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "What’s Known About Whether GLP-1 Drugs Are Linked to a Rare Form of Vision Loss | JAMA · T0 · 医学",
+   "headline_zh": "GLP-1 受体激动剂与罕见视神经病变的关联证据梳理",
+   "summary_zh": "JAMA 医学新闻文章梳理了胰高血糖素样肽-1 受体激动剂（GLP-1 RA）使用与非动脉炎性前部缺血性视神经病变（NAION）之间可能关联的现有认识。",
+   "why_it_matters_zh": "GLP-1 RA 使用人群迅速扩大，任何与不可逆视力丧失相关的信号都需要明确证据强度，该梳理有助于临床医生在处方沟通中把握风险表述的分寸。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "GLP-1受体激动剂",
+    "NAION",
+    "药物警戒"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "What’s Known About Whether GLP-1 Drugs Are Linked to a Rare Form of Vision Loss",
+     "url": "https://doi.org/10.1001/jama.2026.22582",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.22582",
+     "published": "2026-12-18T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    14
+   ],
+   "title_en": "European research funding under threat as ‘runner up’ schemes face budget cuts | Nature · T0 · 综合",
+   "headline_zh": "欧洲“亚军”科研资助计划面临预算削减",
+   "summary_zh": "Nature 报道称，旨在挽救未能获得欧洲研究理事会（ERC）资助的优秀研究项目的资助计划正面临预算压力。",
+   "why_it_matters_zh": "这类补充性资助机制是 ERC 高竞争率下的缓冲带，其收缩会直接改变欧洲基础研究申请者的经费获取路径。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "科研资助",
+    "ERC",
+    "欧洲"
+   ],
+   "records": [
+    {
+     "ref": 14,
+     "channel": "paper",
+     "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+     "url": "https://doi.org/10.1038/d41586-026-03912-4",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/d41586-026-03912-4",
+     "published": "2026-12-18T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "New shrew found hiding out in the Rockies | Phys.org",
+   "headline_zh": "落基山南部发现新种鼩鼱，为美国近九十年首个新陆生哺乳动物",
+   "summary_zh": "在落基山南部发现一种体长约 7.6 厘米、体重轻于一枚五分镍币的鼩鼱新种，报道称这是美国近九十年来发现的首个陆生哺乳动物新种。",
+   "why_it_matters_zh": "在生物多样性调查充分的地区仍能发现新的陆生哺乳动物，说明小型兽类的野外调查与分类学工作仍有缺口。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "新种",
+    "鼩鼱",
+    "哺乳动物",
+    "落基山"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "news",
+     "title": "New shrew found hiding out in the Rockies",
+     "url": "https://phys.org/news/2026-12-shrew-rockies.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T20:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    22
+   ],
+   "title_en": "First images from Roman telescope foretell bright future | Phys.org",
+   "headline_zh": "罗曼空间望远镜首批图像公布",
+   "summary_zh": "NASA 新的旗舰天文台南希·格雷斯·罗曼空间望远镜公布首批图像，康奈尔大学一位参与该项目部分工作的研究者表示，这些图像展示了望远镜未来的产出能力。",
+   "why_it_matters_zh": "首批图像是判断该望远镜巡天效率与数据质量的第一个公开信号，对依赖其大视场巡天的宇宙学与系外行星研究计划有参考价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "罗曼望远镜",
+    "空间天文台",
+    "首批图像"
+   ],
+   "records": [
+    {
+     "ref": 22,
+     "channel": "news",
+     "title": "First images from Roman telescope foretell bright future",
+     "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T20:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Removing short polymer chains helps organic semiconductors perform more consistently | Phys.org",
+   "headline_zh": "去除短聚合物链可提升有机半导体性能一致性",
+   "summary_zh": "报道指出，去除短聚合物链有助于有机半导体表现得更稳定一致。文章同时提到，传统硅基半导体生产能耗高且可能涉及环境有害化学品。",
+   "why_it_matters_zh": "有机半导体的批次一致性是其实用化的主要障碍之一，若短链组分是性能波动的来源，则纯化工艺可作为直接的工程改进手段。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "有机半导体",
+    "聚合物",
+    "纯化",
+    "器件一致性"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "Removing short polymer chains helps organic semiconductors perform more consistently",
+     "url": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T16:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "Protein self-assembly offers clues to how neurons build their synapses | Phys.org",
+   "headline_zh": "蛋白自组装为神经元突触构建提供线索",
+   "summary_zh": "报道从蛋白自组装角度探讨神经元如何构建突触这一专门化连接结构，化学信号在此从一个细胞传递到下一个细胞。",
+   "why_it_matters_zh": "突触形成涉及大量蛋白的时空组织，自组装视角可能把结构生物学与突触发育联系起来，为理解突触组装的组织原则提供切入点。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "突触",
+    "蛋白自组装",
+    "神经元"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "news",
+     "title": "Protein self-assembly offers clues to how neurons build their synapses",
+     "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T22:00:08+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "AI amplifies injustice already embedded in policing, study argues | Phys.org",
+   "headline_zh": "研究认为警务 AI 放大既有不平等",
+   "summary_zh": "巴斯大学的新研究提出，人工智能被引入的司法系统本身并非中立，因此 AI 会放大警务中已有的不平等。",
+   "why_it_matters_zh": "该论证把算法公平性问题从模型层面移回制度层面，提示仅靠技术性去偏难以解决根植于数据生成过程的偏差。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "算法公平",
+    "警务",
+    "AI治理"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "AI amplifies injustice already embedded in policing, study argues",
+     "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T17:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    30
+   ],
+   "title_en": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? | Phys.org",
+   "headline_zh": "AI 介入千禧年数学难题：进展与争议并存",
+   "summary_zh": "报道提到，Anthropic 一名研究者于 2026 年 11 月 20 日宣布用 AI 模型解决黎曼猜想；一个月前 OpenAI 研究者声称用 AI 解决 Navier-Stokes 问题，但数学家仍在争论是否真正解决以及解答是否原创。",
+   "why_it_matters_zh": "该报道呈现了 AI 参与数学发现时的一个现实问题：宣称与验证之间的落差，以及原创性判定缺乏共识，这对如何评估 AI 数学成果提出了方法学要求。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "AI for math",
+    "黎曼猜想",
+    "Navier-Stokes",
+    "可验证性"
+   ],
+   "records": [
+    {
+     "ref": 30,
+     "channel": "news",
+     "title": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
+     "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T14:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Surviving is not thriving: A perspective on Earth's oxygenation | Phys.org",
+   "headline_zh": "地球氧化事件再审视：存活不等于繁荣",
+   "summary_zh": "文章回顾地球大气并非一直富氧：数十亿年前，海洋中出现能通过光合作用产氧的微生物（包括现代蓝细菌的祖先），它们最终帮助改变了行星大气与地表环境。作者以“存活不等于繁荣”的视角讨论这一氧化过程。",
+   "why_it_matters_zh": "把氧化事件从“阈值式跃迁”重新表述为生物存活与生态繁荣之间的差别，为解读地质记录中的氧气指标提供了不同的解释框架。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "大氧化事件",
+    "蓝细菌",
+    "地球化学"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "news",
+     "title": "Surviving is not thriving: A perspective on Earth's oxygenation",
+     "url": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-19T23:20:02+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "refs [6]：Nature 汇总全球最大机器学习会议上的五项 AI 发现，可作为追踪会议热点与后续论文的入口。",
+  "refs [23]：地基望远镜对抗大气模糊的新光学方案，涉及自适应光学与图像锐化，值得关注其后续在具体观测项目中的部署。",
+  "refs [18]：挪威传统酿造酵母 Kveik 的基因组研究，涉及驯化历史与菌株资源，对发酵与酵母遗传学读者有参考价值。",
+  "refs [32]：加拿大 2022 年一次性塑料禁令后目标垃圾下降，但研究者指出更大问题仍在，可作为塑料政策评估的案例跟踪。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 292,
+   "dup_in_run": 0,
+   "already_seen": 224,
+   "dropped_by_penalty": 8,
+   "dropped_by_window": 46,
+   "unique": 14,
+   "candidates": 14
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 56,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 2,
+   "candidates": 2
+  },
+  "news": {
+   "fetched": 163,
+   "dup_in_run": 0,
+   "already_seen": 1,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 138,
+   "unique": 24,
+   "candidates": 24
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 6,
+   "dup_in_run": 0,
+   "already_seen": 5,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 84,
+   "kept": 81,
+   "elapsed_s": 0.76,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.21,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.34,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.37,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.22,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 4,
+   "kept": 0,
+   "elapsed_s": 0.76,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 0.61,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 47,
+   "kept": 47,
+   "elapsed_s": 2.54,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 4.25,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 1.76,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.23,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.24,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.15,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.11,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 6,
+   "elapsed_s": 0.75,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.29,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.07,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.23,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.33,
+   "error": ""
+  }
+ ]
+}
