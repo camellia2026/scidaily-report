@@ -1,0 +1,542 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21 08:32 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以科学媒体报道为主，覆盖地球科学、生态与演化、行星科学、农业与入侵物种管理等方向。最值得关注的是波多黎各近海地震目录的大幅扩充及其对板块结构的指示、Gaia 一次性释放的数千颗系外行星候选，以及斑衣蜡蝉弹射排泄物的高速摄像机制研究。此外，植物韧皮部糖运输、海洋无脊椎动物与生殖衰老、器官尺度体内噬菌体展示等条目提供了方法或机制层面的新线索。多条报道为会议进展或科普性内容，材料单薄，未纳入。",
+ "items": [
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+   "headline_zh": "机器学习把波多黎各近海地震目录翻了一倍多，并指向板块撕裂",
+   "summary_zh": "SMU 领衔的团队把多种现成的机器学习工具组合起来，用于波多黎各与维尔京群岛以北地震活跃区的地震检测，使该区域已探测到的地震数量增加了一倍以上，新增事件多为小震。结果揭示出深部地震活动存在一个空缺，作者据此提出该区域下方可能存在板块撕裂。",
+   "why_it_matters_zh": "小震目录的完整性直接决定能否看清深部构造；这里用现成工具的组合而非新算法，就把目录扩充了一倍以上，说明同类区域的历史地震数据可能被系统性低估，板块撕裂这类构造假说也因此有了可检验的地震学证据。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "机器学习",
+    "地震检测",
+    "板块构造",
+    "波多黎各"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "news",
+     "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+     "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T22:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+   "headline_zh": "Gaia 一次数据释放公布数千颗新的系外行星候选",
+   "summary_zh": "报道称，2026 年 12 月 2 日 Gaia 望远镜一次性释放数据，公布了数千颗太阳系外的新潜在行星。候选条目未提供探测方法、候选体筛选标准或确认状态等细节。",
+   "why_it_matters_zh": "系外行星通常靠逐个观测发现，年发现量为数百颗；若 Gaia 的批量释放能提供数千颗候选，行星统计样本的规模将发生量级变化，但候选体的证认与后续观测需求需看原文。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "Gaia",
+    "系外行星",
+    "巡天数据"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "news",
+     "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+     "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T20:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7,
+    8
+   ],
+   "title_en": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+   "headline_zh": "斑衣蜡蝉用“内置弹射器”甩掉黏性排泄物",
+   "summary_zh": "美国农业部马萨诸塞州实验室用高速摄像机和放大镜头拍摄笼中盆栽上的斑衣蜡蝉排尿。研究发现，这种入侵昆虫通过快速甩动尾部附肢，以超过猎豹冲刺的加速度把黏性液体废物弹射出去，机制类似弹射器。",
+   "why_it_matters_zh": "斑衣蜡蝉是美国重点防控的入侵昆虫，其排泄物的黏性行为此前缺少定量描述；把弹射的加速度与流体性质测清楚，为评估其取食危害、传播途径以及设计行为干扰型防控手段提供了物理层面的依据。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "斑衣蜡蝉",
+    "高速摄像",
+    "入侵物种",
+    "生物力学"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "news",
+     "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+     "url": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T19:00:01+00:00"
+    },
+    {
+     "ref": 8,
+     "channel": "news",
+     "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+     "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T18:00:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
+   "headline_zh": "体内噬菌体展示揭示全器官与组织中肽段的不同组织方式",
+   "summary_zh": "肽是可用于治疗多种疾病的天然氨基酸链，以往发现新肽的研究多聚焦于从靶器官中回收的单个序列。该工作采用体内噬菌体展示，在完整器官和组织层面考察肽段的组织方式，报告了与逐个序列视角不同的分布特征。",
+   "why_it_matters_zh": "如果肽在器官内不是随机散布而是有特定组织方式，那么以单个序列为单位的筛选与递送设计可能漏掉关键信息；这为靶向肽的发现和器官水平递送策略提供了新的观察尺度。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "噬菌体展示",
+    "肽",
+    "器官靶向"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "news",
+     "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
+     "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T18:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "Marine invertebrates offer clues to fertility and aging",
+   "headline_zh": "海洋无脊椎动物为生殖与衰老研究提供线索",
+   "summary_zh": "报道介绍被囊动物 Botryllus：它与人类共享近 75% 的基因，是人类的最近无脊椎近亲，能在海床上形成群体，兼具无性与有性生殖，世代更替快。数十年来，对它的研究在生殖与衰老问题上持续产出线索。",
+   "why_it_matters_zh": "兼具无性出芽与有性生殖、世代周期短的近亲物种，适合把生殖模式转换与衰老过程放在同一体系里比较；这类体系的价值在于可操作性和与人类的遗传接近性同时具备。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "被囊动物",
+    "Botryllus",
+    "生殖",
+    "衰老"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "news",
+     "title": "Marine invertebrates offer clues to fertility and aging",
+     "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T20:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Sugar transport in plants is key to crop yields and plant protection",
+   "headline_zh": "韧皮部糖运输关系作物产量与植物保护",
+   "summary_zh": "报道指出，韧皮部负责把光合作用产生的富能物质从叶片运往果实、根或块茎，直接影响产量；但富含营养的汁液同时也吸引害虫。候选条目未给出具体研究结果或数据。",
+   "why_it_matters_zh": "把产量与虫害放在同一条运输通道上看，意味着韧皮部既是产量性状的靶点，也是害虫取食的入口；这一视角对兼顾高产与抗虫的育种和防控思路有直接参考价值。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "韧皮部",
+    "糖运输",
+    "作物产量",
+    "害虫"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "news",
+     "title": "Sugar transport in plants is key to crop yields and plant protection",
+     "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T00:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+   "headline_zh": "研究揭示“永久化学品”降解过程中此前未知的步骤",
+   "summary_zh": "PFAS 是持久性合成化学品，长期受到关注的是如何将其销毁；但即使在极端高温下，这些化合物经历的一系列化学反应仍未被完全理解。该研究报告了其中此前隐藏的反应步骤。",
+   "why_it_matters_zh": "降解路径不清，处理工艺就只能靠经验试错；把高温下的中间反应步骤补全，才有可能判断哪些条件真正导致矿化、哪些只是生成新的持久产物。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "PFAS",
+    "降解机理",
+    "持久性污染物"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "news",
+     "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+     "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T13:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Using satellites and traditional knowledge to map nature's grocery store",
+   "headline_zh": "卫星影像、原住民知识与机器学习结合，绘制澳大利亚北部湿地资源图",
+   "summary_zh": "澳大利亚北部湿地受天气、偏远和可达性限制，长期难以制图。该工作把卫星影像、原住民知识与机器学习结合起来，对这片关键景观的资源分布做出更清晰的刻画。",
+   "why_it_matters_zh": "湿地被视为“自然的食品店”，但缺图意味着资源管理与获取都缺少依据；把传统知识与遥感、机器学习并置，提供了一条在偏远地区做高分辨率资源制图的可行路径。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "湿地",
+    "遥感",
+    "原住民知识",
+    "机器学习"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "news",
+     "title": "Using satellites and traditional knowledge to map nature's grocery store",
+     "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T23:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    14
+   ],
+   "title_en": "Fossil hunters uncover Japan's oldest known mammal relative",
+   "headline_zh": "日本发现已知最古老的哺乳动物近亲化石",
+   "summary_zh": "晚三叠世日本已产出大量植物、昆虫甚至鱼类化石，但陆地上有什么动物并不清楚。古生物学家在日本的工作可能发现了该国首个二齿兽类——一类以植物为食的早期哺乳动物近亲。",
+   "why_it_matters_zh": "二齿兽类在晚三叠世的日本尚属空白记录；这一发现若成立，将补上东亚该时期陆生脊椎动物分布的一块拼图，为区域对比提供新地点。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "二齿兽",
+    "晚三叠世",
+    "日本",
+    "化石"
+   ],
+   "records": [
+    {
+     "ref": 14,
+     "channel": "news",
+     "title": "Fossil hunters uncover Japan's oldest known mammal relative",
+     "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T15:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "People in cities know less about nature than those in the countryside",
+   "headline_zh": "丹麦调查：城市居民的自然知识少于乡村居民",
+   "summary_zh": "哥本哈根大学的研究首次对丹麦全国人口与自然的关系做了较全面的刻画，发现城市居民的自然知识低于乡村居民；同时，丹麦人对什么算作“自然”并无共识。",
+   "why_it_matters_zh": "自然知识水平与“自然”定义的群体分歧，会直接影响公众参与生态政策与保护行动的基础；这项调查提供了可量化的基线，也提示保护沟通需要先处理概念分歧。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "自然知识",
+    "城乡差异",
+    "丹麦",
+    "公众认知"
+   ],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "news",
+     "title": "People in cities know less about nature than those in the countryside",
+     "url": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-20T14:00:02+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[11] 国际海事组织净零框架第二次推迟：MEPC 85 未通过正式文本，仅产出三页修订大纲，谈判推至 2027 年。属政策进程而非科研产出，航运减排相关研究者可留意后续文本。",
+  "[13] 墨累-达令盆地湿地水量不足的新研究：候选条目仅有背景描述，未见具体方法与数据，待原文补充后再评估。",
+  "[17] 数字化转型与生态创新对企业生产率的联合效应：候选条目只提出问题，未给出结果，暂不单列。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 230,
+   "dup_in_run": 0,
+   "already_seen": 163,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 65,
+   "unique": 0,
+   "candidates": 0
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 163,
+   "dup_in_run": 0,
+   "already_seen": 1,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 145,
+   "unique": 17,
+   "candidates": 17
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 5,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 19,
+   "elapsed_s": 0.68,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.11,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.08,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.1,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.35,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.29,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 2.13,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 2.51,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.16,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.24,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 3.3,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.4,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 5,
+   "elapsed_s": 0.91,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.06,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.38,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.21,
+   "error": ""
+  }
+ ]
+}
