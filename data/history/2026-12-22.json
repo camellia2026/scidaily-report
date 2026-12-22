@@ -1,0 +1,752 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22 10:47 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以科学媒体转述为主，覆盖计算复杂性、古生物、植物与动物发育、催化与材料、天文与空间天气等方向。最值得关注的是计算复杂性领域一项据称推翻旗舰假设的结果（[2]），以及 PUNCH 任务把太阳风暴到达时间预报压缩到约 30 分钟（[16]，预印本）。生命科学方面，斑马鱼卵首次分裂的力学机制（[5]）、鸡胚细胞自组织分选（[22]）和一种在发育中删除约 61% 自身 DNA 的蠕虫（[25]）提供了新的机制线索。材料与化工方向，钛催化聚酯醇解回收（[8]）和过渡金属二硫化物基面活化（[9]）指向可放大的催化路线。多数条目仅有媒体摘要，细节有限，以下解读以候选材料为限。",
+ "items": [
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "headline_zh": "一项与 P vs NP 密切相关的旗舰假设被推翻，计算复杂性界震动",
+   "summary_zh": "Quanta 报道称，一项与著名「P versus NP」问题密切相关的结果推翻了关于计算问题究竟有多难的核心假设，令计算机科学家感到震动。候选材料未给出该假设的具体表述、证明思路或作者信息，仅说明其影响范围。",
+   "why_it_matters_zh": "如果该结果成立，将改变复杂性理论中对问题难度分层的基本预期——这类假设长期被当作分析算法下界的出发点。具体改变了哪些结论，需查阅原文确认。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "P vs NP",
+    "复杂性理论",
+    "科学要闻"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "news",
+     "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+     "journal": "Quanta Magazine",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T16:25:56+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
+   "headline_zh": "PUNCH 四星编队把太阳风暴到达时间预报误差压到约 30 分钟",
+   "summary_zh": "SwRI 的 Craig DeForest 等人的论文（已在 arXiv 预印本服务器发布，投稿至 Space Weather，尚未经同行评审）显示，NASA 的 PUNCH（Polarimeter to Unify the Corona and Heliosphere）任务能把太阳风暴抵达地球的时间不确定度缩小到约 30 分钟。此前预报员长期只能依靠相当于「模糊小窗口」的观测，难以精确判断强风暴何时到达。",
+   "why_it_matters_zh": "对电网和卫星运营方而言，多出的约半小时可用于提前采取保护性操作；这改变了强太阳风暴到达时间只能粗略估计的现状。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "PUNCH",
+    "太阳风暴",
+    "预印本",
+    "空间天气"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "news",
+     "title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
+     "url": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T23:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "How a zebrafish egg forms its first two cells without splitting the yolk",
+   "headline_zh": "斑马鱼卵首次分裂：细胞自建蛋白缆完成切割，不劈开卵黄",
+   "summary_zh": "斑马鱼卵由大块卵黄和顶部一小块细胞质帽组成，此前其首次分裂的力学机制不清楚。ISTA 的研究者在 Nature Cell Biology 报告：分裂时细胞先形成一条蛋白缆作为「工具」，随后该缆脱离以完成切割，两个细胞之间再形成分隔。",
+   "why_it_matters_zh": "揭示了在巨大卵黄阻碍下完成胞质分裂的一种替代力学方案，为理解非哺乳类卵的早期发育和细胞分裂装置的多样性提供了具体机制。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "斑马鱼",
+    "胞质分裂",
+    "卵黄",
+    "Nature Cell Biology"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "news",
+     "title": "How a zebrafish egg forms its first two cells without splitting the yolk",
+     "url": "https://phys.org/news/2026-12-zebrafish-egg-cells-yolk.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T21:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "headline_zh": "一种蠕虫在早期发育中系统性删除约 61% 的自身 DNA",
+   "summary_zh": "ScienceDaily 报道，科学家发现一种蠕虫在早期发育过程中系统性地删除约 61% 的 DNA，同时仅在两个细胞中保留完整基因组。报道称理解这一过程可能为新的基因组编辑技术铺路。候选材料未给出物种名与机制细节。",
+   "why_it_matters_zh": "程序性、大比例的基因组删除是极端的发育调控现象；若能解析其识别与切除机制，可能为定向基因组操作提供新的工具思路。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "基因组删除",
+    "发育",
+    "基因组编辑"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "news",
+     "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T13:00:53+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    22
+   ],
+   "title_en": "Chicken limb cells sort themselves into cartilage and soft tissue",
+   "headline_zh": "鸡胚肢芽细胞可自组织分选为软骨与软组织",
+   "summary_zh": "胚胎发育中细胞需在正确时间地点决定命运：部分形成软骨（日后成骨），部分形成周围软组织。既有解释是自上而下的机制——细胞读取空间梯度化学信号、据此判断距信号源的距离并选择基因表达程序。该条目讨论细胞如何分选为软骨与软组织，候选材料未给出新研究的具体结论。",
+   "why_it_matters_zh": "若细胞分选存在不依赖外部梯度信号的自组织成分，则形态发生的解释框架需要补充；这对理解骨骼发育与体外组织构建都有直接关系。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "细胞分选",
+    "软骨",
+    "形态发生"
+   ],
+   "records": [
+    {
+     "ref": 22,
+     "channel": "news",
+     "title": "Chicken limb cells sort themselves into cartilage and soft tissue",
+     "url": "https://phys.org/news/2026-12-chicken-limb-cells-cartilage-soft.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T22:00:10+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
+   "headline_zh": "钛催化剂用醇解把瓶片与纺织废料中的聚酯转化为可复用化学品",
+   "summary_zh": "研究者开发了一种用醇对聚酯（含 PET）进行专属催化化学转化的高效方法，可应用于纺织与塑料混合废料的专属化学回收与升级利用，成果发表于 JACS Au。",
+   "why_it_matters_zh": "混合纺织废料难以分选是回收的瓶颈；若该钛催化体系能直接处理混合料并保持选择性，就为聚酯闭环回收提供了不依赖贵金属的路线。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "PET",
+    "化学回收",
+    "钛催化",
+    "JACS Au"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "news",
+     "title": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
+     "url": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T00:20:05+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+   "headline_zh": "混入两种元素可激活二维催化剂原本惰性的基面",
+   "summary_zh": "过渡金属二硫化物可长成仅数原子厚的薄片，但其催化活性几乎全部集中在边缘，宽阔的基面基本闲置。该工作通过混合两种元素来激活基面，针对的是析氢反应中氢离子结合成氢气的关键步骤。候选材料未给出具体元素组合与活性数据。",
+   "why_it_matters_zh": "把惰性基面变成活性位点，等于在不增加材料用量的前提下扩大有效催化面积，对以廉价材料替代铂基析氢催化剂有直接意义。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "过渡金属二硫化物",
+    "析氢",
+    "基面活化"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "news",
+     "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+     "url": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T00:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
+   "headline_zh": "玻璃毛细管作微型实验室，无需专用设备即可检测低浓度生物标志物",
+   "summary_zh": "慕尼黑工业大学（TUM）团队开发了一种无需专用设备的生物标志物检测平台：在一根细玻璃毛细管内形成微小反应腔，并在其中可靠检出低浓度的炎症与心力衰竭标志物，成果发表于 Lab on a Chip。",
+   "why_it_matters_zh": "把检测从专用仪器转移到毛细管这类廉价耗材上，降低了在资源有限场景做低浓度标志物检测的门槛。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "毛细管",
+    "生物标志物",
+    "Lab on a Chip"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "news",
+     "title": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
+     "url": "https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T00:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "The anatomy of color: Researchers decode the responses of individual retinal cells",
+   "headline_zh": "半秒红光脉冲即可区分人视网膜三类视锥细胞，无需自适应光学硬件",
+   "summary_zh": "ICTER 的研究者首次依据视锥细胞的光视网膜图（optoretinographic）响应区分出三类视锥细胞，且不使用自适应光学硬件；观测只需半秒的红光脉冲。",
+   "why_it_matters_zh": "去掉自适应光学硬件意味着单细胞水平的视锥功能评估可能走出大型专用设备，向更易普及的临床与科研场景扩展。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "视锥细胞",
+    "视网膜",
+    "optoretinography"
+   ],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "news",
+     "title": "The anatomy of color: Researchers decode the responses of individual retinal cells",
+     "url": "https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T23:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "New insights into why the smallest plastic particles can be most harmful to health",
+   "headline_zh": "更接近真实形态的塑料碎片显示：粒径降到纳米级后反应性与毒性上升",
+   "summary_zh": "麦吉尔大学 Macdonald 校区团队用新方法制备更接近真实环境的塑料碎片，发现当粒径减小到纳米尺度时塑料反应性增强，毒性也随之增大，研究发表于 Microplastics and Nanoplastics。",
+   "why_it_matters_zh": "以往毒理研究常用与真实环境差异较大的颗粒；更真实的碎片制备方法让「粒径越小危害越大」这一判断有了更贴近实际的证据基础。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "纳米塑料",
+    "毒性",
+    "微塑料"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "news",
+     "title": "New insights into why the smallest plastic particles can be most harmful to health",
+     "url": "https://phys.org/news/2026-12-insights-smallest-plastic-particles-health.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T22:20:05+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    23
+   ],
+   "title_en": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
+   "headline_zh": "雪晶的精细花纹部分源自光滑表面之下的隐藏结构",
+   "summary_zh": "北海道大学团队在 Communications Engineering 报告，雪晶的图案由可见表面特征与晶体内部及对侧表面的隐藏结构共同决定。该发现借助一种结合光学与电子显微的新显微镜获得。",
+   "why_it_matters_zh": "把雪晶形态的解释从「只看表面」扩展到内部与对侧结构，同时提供了一种跨尺度关联光学与电子显微信息的观测手段。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "雪晶",
+    "显微成像",
+    "Communications Engineering"
+   ],
+   "records": [
+    {
+     "ref": 23,
+     "channel": "news",
+     "title": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
+     "url": "https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T22:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
+   "headline_zh": "实验室测试中，生物炭在抑制湿地甲烷排放上意外胜出",
+   "summary_zh": "2025 年夏季，康奈尔大学研究者测试向湿地土壤添加物质能否减少甲烷排放，先试了与土壤微生物组成相符的硝酸盐、铁、硫酸盐，又加入一个「意外选项」生物炭，结果生物炭表现突出。",
+   "why_it_matters_zh": "湿地是重要的甲烷源；若生物炭在田间条件下同样有效，它可能成为一种成本较低、可规模化施用的减排手段。目前结果限于实验室。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "生物炭",
+    "甲烷",
+    "湿地"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
+     "url": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T21:10:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
+   "headline_zh": "用运行前 100 小时的数据训练 AI，预测电解槽长期磨损",
+   "summary_zh": "该工作利用电解槽运行最初 100 小时的数据，让 AI 预测其长期磨损情况。候选材料未给出模型形式、数据集规模或预测精度。",
+   "why_it_matters_zh": "电解槽寿命评估通常需要长时间运行测试；若早期数据即可外推长期衰减，可缩短材料与系统的筛选周期。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "电解槽",
+    "寿命预测",
+    "AI"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "news",
+     "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
+     "url": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T21:30:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    33
+   ],
+   "title_en": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
+   "headline_zh": "新方法把轨道间省燃料转移路径的计算时间缩短近一半",
+   "summary_zh": "博士生 Koya Yamamoto 的研究针对航天器在轨道之间转移所需的大量前期计算，提出一种新方法，将省燃料路径的计算时间减少近一半。候选材料未说明算法细节。",
+   "why_it_matters_zh": "轨道转移优化计算量大，缩短近一半时间意味着在任务规划阶段可以搜索更多方案或更快迭代。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "轨道转移",
+    "燃料优化",
+    "计算加速"
+   ],
+   "records": [
+    {
+     "ref": 33,
+     "channel": "news",
+     "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
+     "url": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T20:50:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    36
+   ],
+   "title_en": "James Webb’s mysterious Little Red Dots may not be what we thought",
+   "headline_zh": "韦布望远镜的「小红点」可能是正在形成的古老球状星团",
+   "summary_zh": "天文学家提出，韦布探测到的神秘「小红点」可能是正在形成的古老球状星团，由质量异常巨大的恒星驱动。这一解释同时关联到这些天体的「消失」以及部分最古老恒星的奇特化学组成。",
+   "why_it_matters_zh": "把一类高红移谜题天体与球状星团起源、早期恒星化学联系起来，为两个原本分开的观测难题提供了统一解释框架。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "JWST",
+    "小红点",
+    "球状星团"
+   ],
+   "records": [
+    {
+     "ref": 36,
+     "channel": "news",
+     "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T11:10:21+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    38
+   ],
+   "title_en": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "headline_zh": "补上花粉中缺失的营养素，蜂群培育的幼虫量最高提升 15 倍",
+   "summary_zh": "研究者发现补充花粉中缺失的营养素后，蜜蜂蜂群能培育出多达 15 倍的发育个体至蛹期；后续相关饲料的田间试验使冬季蜂群损失几乎减半。",
+   "why_it_matters_zh": "把蜂群衰退问题部分归因于可识别的营养缺口，并给出可操作的饲料干预，这对授粉依赖型农业有直接价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "蜜蜂",
+    "营养",
+    "蜂群损失"
+   ],
+   "records": [
+    {
+     "ref": 38,
+     "channel": "news",
+     "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T08:45:11+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    37
+   ],
+   "title_en": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "headline_zh": "南极臭氧洞扩大至近 50 年来最大之一，但长期恢复趋势未变",
+   "summary_zh": "受异常强劲且持久的极涡驱动，南极臭氧洞扩大到近半个世纪以来的最大规模之一；卫星观测显示臭氧层的长期恢复仍在轨道上。",
+   "why_it_matters_zh": "区分年际波动与长期趋势，是评估臭氧层恢复进程的关键；该观测说明单年极端值不应被误读为恢复失败。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "臭氧洞",
+    "极涡",
+    "卫星观测"
+   ],
+   "records": [
+    {
+     "ref": 37,
+     "channel": "news",
+     "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T10:18:40+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    35
+   ],
+   "title_en": "Scientists discover a better way to make materials glow in the dark",
+   "headline_zh": "不依赖稀土元素，有机长余辉材料效率与持久性提升",
+   "summary_zh": "研究者揭示了制备更高效、更持久的有机夜光材料的分子机制，且不依赖稀土元素，可用于安全、安防与传感等场景。候选材料未给出具体分子体系与性能数据。",
+   "why_it_matters_zh": "摆脱稀土依赖意味着发光材料在成本和供应链上更可控，同时有机体系便于定制化设计。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "长余辉",
+    "有机材料",
+    "稀土替代"
+   ],
+   "records": [
+    {
+     "ref": 35,
+     "channel": "news",
+     "title": "Scientists discover a better way to make materials glow in the dark",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-21T04:01:18+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[2] 需尽快核对原始论文或预印本：候选材料未给出被推翻假设的具体表述与证明细节，该结果的实际影响范围有待确认。",
+  "[16] PUNCH 预报能力目前为 arXiv 预印本（投稿 Space Weather），尚未经同行评审；需关注正式发表后的性能评估与业务化接入情况。",
+  "[25] 约 61% 基因组程序性删除的物种身份与分子机制在候选材料中缺失，值得追踪后续论文。",
+  "[31] 生物炭抑制湿地甲烷排放目前仅为实验室结果，田间有效性与长期效应待验证。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 208,
+   "dup_in_run": 0,
+   "already_seen": 161,
+   "dropped_by_penalty": 4,
+   "dropped_by_window": 42,
+   "unique": 1,
+   "candidates": 1
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 170,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 133,
+   "unique": 37,
+   "candidates": 37
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 5,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 2,
+   "kept": 2,
+   "elapsed_s": 0.68,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.09,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.1,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.37,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.19,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 5.38,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 11.52,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 12.54,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 11.34,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 11.34,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.85,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.91,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 5,
+   "elapsed_s": 0.99,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.16,
+   "error": ""
+  }
+ ]
+}
