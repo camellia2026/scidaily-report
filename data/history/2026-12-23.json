@@ -1,0 +1,767 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23 09:31 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以 Phys.org 与 ScienceDaily 的报道为主，顶刊通道多为评论、患者教育页与政策新闻，缺少可报告的一手研究。值得关注的方向集中在三处：一是基础物理与量子材料的实验/理论进展（芯片上多个时间晶体的同步、钍-229 核结构参数的新测定方案、引力波初始数据的新构造法）；二是生命科学与医学交叉（肿瘤线粒体内原位组装纳米颗粒诱导焦亡、淡水微生物群落中病毒—宿主配对图谱、细菌活体计算）；三是地球与气候（龙卷风中世纪增幅模拟、破纪录高温的可预测性、石炭纪巨型节肢动物的新解释）。另有若干方法学与 AI 评估类报道（蛋白质碎片 AI 基准、AI 人格用于共情训练），但材料给出的细节有限。",
+ "items": [
+  {
+   "refs": [
+    27
+   ],
+   "title_en": "Three time crystals on a chip lock into a shared rhythm",
+   "headline_zh": "芯片上三个时间晶体相互锁定，进入同一节律",
+   "summary_zh": "同一团队在 2024 年于半导体芯片上做出单个时间晶体后，这次把多个时间晶体放在彼此靠近的位置，观察它们相遇时的行为：它们能相互感知并被拉入共同的振荡节律，而激光功率决定了它们旋转取向的对齐方式。",
+   "why_it_matters_zh": "单个时间晶体此前已被实现，关键问题是多个时间晶体之间能否建立可控的耦合。若能通过激光功率调节同步与取向，时间晶体就从「单器件演示」变成可编排的耦合系统，为基于非平衡态的相干器件提供实验平台。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "时间晶体",
+    "半导体芯片",
+    "同步",
+    "激光调控"
+   ],
+   "records": [
+    {
+     "ref": 27,
+     "channel": "news",
+     "title": "Three time crystals on a chip lock into a shared rhythm",
+     "url": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T23:20:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
+   "headline_zh": "提出联合精密光谱方案，同时定出钍-229 五个核结构参数",
+   "summary_zh": "中科院精密测量院团队提出一个理论方案：对两种高电荷态钍离子做联合精密光谱测量，从而同时确定五个关键核结构参数。成果发表于 Physical Review Letters。",
+   "why_it_matters_zh": "钍-229 的光学时钟跃迁依赖核结构参数，而这些参数此前难以独立约束。一次测量同时锁定五个参数，可减少对核模型假设的依赖，直接影响钍钟的频率不确定度预算与可复现性。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "钍-229",
+    "光学时钟",
+    "高电荷态离子",
+    "核结构"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
+     "url": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T23:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Gravitational wave simulations can now start with chosen energy and angular momentum",
+   "headline_zh": "引力波数值模拟可按指定能量与角动量直接生成初始数据",
+   "summary_zh": "匈牙利 HUN-REN Wigner 研究中心团队提出一种无需迭代的方法，直接构造具有指定渐近能量与角动量的初始数据，用于求解爱因斯坦方程中的约束方程。成果发表于 Physical Review Letters。",
+   "why_it_matters_zh": "双黑洞数值相对论模拟必须先解非线性约束方程得到初始数据，迭代求解既耗时又难以精确命中目标参数。免迭代且参数可指定，意味着可以按需扫描能量—角动量空间，简化参数估计与波形模板库的构建流程。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "初始数据",
+    "约束方程",
+    "双黑洞",
+    "数值相对论"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "Gravitational wave simulations can now start with chosen energy and angular momentum",
+     "url": "https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T23:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+   "headline_zh": "在肿瘤细胞线粒体内原位组装纳米颗粒，诱导焦亡并激活抗肿瘤免疫",
+   "summary_zh": "中科院合肥物质科学研究院韩伟团队与中科大袁月团队合作，在肿瘤细胞线粒体内部直接构建功能性纳米颗粒，触发细胞焦亡并激活持久的抗肿瘤免疫。研究于 12 月 2 日发表于 Nature Nanotechnology。",
+   "why_it_matters_zh": "把纳米颗粒的组装位置从细胞外或胞质移到线粒体内，等于把细胞器本身当作反应容器。焦亡是一种免疫原性细胞死亡方式，若能稳定触发，可把免疫「冷」肿瘤转为可被免疫系统识别的靶标，为纳米免疫治疗提供新的定位策略。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "线粒体",
+    "原位组装",
+    "焦亡",
+    "抗肿瘤免疫"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "news",
+     "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+     "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T00:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    38
+   ],
+   "title_en": "Catching viruses in the act: New method maps who infects whom in freshwater microbial communities",
+   "headline_zh": "新方法在淡水微生物群落中把 100 多种病毒对应到其细菌宿主",
+   "summary_zh": "西班牙—瑞典联合团队给出了一份湖泊中「谁感染谁」的快照，将 100 多种病毒与其细菌宿主建立对应关系。成果发表于 Nature Communications。",
+   "why_it_matters_zh": "病毒—宿主配对长期是微生物生态学的黑箱，多数病毒无法培养、宿主未知。把百余个配对关系落到具体类群上，使湖泊碳循环与群落演替模型可以把病毒裂解作为显式变量，而不是笼统的「病毒致死」项。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "噬菌体",
+    "宿主配对",
+    "淡水湖泊",
+    "微生物群落"
+   ],
+   "records": [
+    {
+     "ref": 38,
+     "channel": "news",
+     "title": "Catching viruses in the act: New method maps who infects whom in freshwater microbial communities",
+     "url": "https://phys.org/news/2026-12-viruses-method-infects-freshwater-microbial.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T22:10:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    45
+   ],
+   "title_en": "This bacteria-powered computer gets more powerful as it grows",
+   "headline_zh": "用快速增殖的细菌做「活体计算机」，规模随生长而扩大",
+   "summary_zh": "研究者构建了一种活体计算机，利用快速分裂的细菌同时探索大量数学可能性，所需资源远少于常规计算机。报道称其可望用于人工智能、加密与分子生物学中的超复杂问题。",
+   "why_it_matters_zh": "把计算载体从硅换成增殖中的细胞群体，算力随生物量增长而增长，这与固定硬件完全不同。若可编程性成立，它提供了一条用极低能耗做大规模并行搜索的路径；但材料未给出可验证的规模与精度数据，需查原文。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "活体计算",
+    "细菌",
+    "并行搜索",
+    "合成生物学"
+   ],
+   "records": [
+    {
+     "ref": 45,
+     "channel": "news",
+     "title": "This bacteria-powered computer gets more powerful as it grows",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T03:47:23+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
+   "headline_zh": "高排放情景下，美国龙卷风中世纪平均增多约 30%，重心向东南偏移",
+   "summary_zh": "伊利诺伊大学厄巴纳-香槟分校 Songning Wang 与 Robert Trapp 领导的气候模拟研究显示，2040–2059 年龙卷风发生频率平均增加约 30%，且更多风暴出现在美国东南部，偏离传统「龙卷风走廊」核心区。发表于 npj Natural Hazards。",
+   "why_it_matters_zh": "风险重心从大平原向东南部人口更密集、住房与预警体系不同的地区转移，意味着按历史气候设定的建筑规范、保险定价与预警资源配置需要重新评估。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "龙卷风",
+    "气候模拟",
+    "高排放情景",
+    "风险转移"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "news",
+     "title": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
+     "url": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T00:20:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
+   "headline_zh": "破纪录高温事件可提前一年预测",
+   "summary_zh": "一项新研究显示，超出历史纪录的极端高温事件具备长达一年的可预测性。报道指出，这类事件因超出人类与自然系统既往经历而影响尤为严重，全球变暖正提高其发生概率。",
+   "why_it_matters_zh": "破纪录高温的破坏力来自「没有先例」，而提前一年给出概率信号，可让农业、电网与公共卫生部门在季节尺度上做预备，而不是只在热浪来临前数日响应。材料未给出预测技巧评分，需查原文。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "极端高温",
+    "可预测性",
+    "季节尺度",
+    "气候适应"
+   ],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "news",
+     "title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
+     "url": "https://phys.org/news/2026-12-events-year-advance.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T21:40:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    30
+   ],
+   "title_en": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
+   "headline_zh": "石炭纪巨型节肢动物的成因或非富氧，而是缺少捕食者",
+   "summary_zh": "发表于 Earth-Science Reviews 的研究重新审视 3.6 亿至 3 亿年前体长超过鳄鱼的节胸属马陆与翼展如海鸥的巨脉蜻蜓，认为它们并非源于富氧大气，而更可能因为当时缺乏能捕食它们的动物。",
+   "why_it_matters_zh": "「富氧导致巨型化」是教科书级解释，长期被用来把古生物体型与地球化学指标直接挂钩。若主因是捕食压力缺失，则体型演化的解释需要更多依赖生态结构而非大气含氧量，也会影响用节肢动物体型反推古大气的做法。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "石炭纪",
+    "巨型节肢动物",
+    "捕食压力",
+    "古大气"
+   ],
+   "records": [
+    {
+     "ref": 30,
+     "channel": "news",
+     "title": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
+     "url": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T23:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "Even the most accurate AI model misses nearly half of protein fragments in benchmark study",
+   "headline_zh": "基准测试显示：最准确的 AI 模型仍漏掉近一半蛋白质碎片",
+   "summary_zh": "蛋白质经酶解为肽段后，质谱仪进一步碎裂并产生碎裂谱图。一项基准研究评估 AI 模型从谱图识别肽段的能力，发现即使表现最好的模型也漏检近一半的蛋白质碎片。",
+   "why_it_matters_zh": "蛋白质组学的覆盖度直接受限于肽段鉴定率。近一半漏检意味着大量低丰度或修饰肽段在现有流程中被系统性忽略，提示当前 AI 模型的训练数据与评价方式可能存在盲区，而非仅需更大模型。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "质谱",
+    "肽段鉴定",
+    "AI 基准",
+    "漏检"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "news",
+     "title": "Even the most accurate AI model misses nearly half of protein fragments in benchmark study",
+     "url": "https://phys.org/news/2026-12-accurate-ai-protein-fragments-benchmark.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T21:30:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "New method patterns water-loving and water-repelling zones on 3D objects",
+   "headline_zh": "在三维打印物体上精确图案化亲水与疏水区域",
+   "summary_zh": "研究者开发出一种在 3D 打印物体表面精确构建亲水与疏水图案的方法，所得表面耐久，并显著提升了集水效果。",
+   "why_it_matters_zh": "雾水收集依赖表面对液滴运动路径的精确控制，而复杂三维结构上的图案化此前难以实现。该方法把亲疏水图案从平面扩展到任意三维形貌，为集水、微流控与液体定向输运提供了可制造的表面设计手段。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "润湿性图案",
+    "3D 打印",
+    "雾水收集",
+    "表面工程"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "news",
+     "title": "New method patterns water-loving and water-repelling zones on 3D objects",
+     "url": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T01:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    34
+   ],
+   "title_en": "A metal-free organic phosphor's blue glow fades on a microsecond scale",
+   "headline_zh": "无金属有机蓝光磷光体实现微秒级衰减",
+   "summary_zh": "密歇根大学工程学院与亚洲大学联合团队发现一条简单的分子设计规则，据此得到一种蓝色、无金属的有机磷光材料，其发光可在微秒尺度内衰减。",
+   "why_it_matters_zh": "有机室温磷光通常寿命过长、难以用于需要快速响应的场景，且蓝光无金属体系尤为稀缺。微秒级衰减把有机磷光体推向时间分辨成像、防伪与光通信等对响应速度有要求的应用，同时避开重金属的毒性问题。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "有机磷光",
+    "无金属",
+    "蓝光",
+    "微秒寿命"
+   ],
+   "records": [
+    {
+     "ref": 34,
+     "channel": "news",
+     "title": "A metal-free organic phosphor's blue glow fades on a microsecond scale",
+     "url": "https://phys.org/news/2026-12-metal-free-phosphor-blue-microsecond.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T22:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    48
+   ],
+   "title_en": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+   "headline_zh": "分析近十万个类星体，发现超大质量黑洞可能被踢出星系中心",
+   "summary_zh": "天文学家分析近 10 万个类星体，发现证据表明超大质量黑洞在剧烈并合后可被不对称辐射的引力波以每小时数百万公里的速度弹出星系中心，并可能像钟摆一样在星系内穿行。",
+   "why_it_matters_zh": "黑洞并合的反冲是广义相对论的预言，此前只有个别候选。若在近十万类星体样本中统计性地看到偏移，就能把反冲从「罕见事件」变成可约束并合动力学与引力波辐射不对称性的观测量。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "超大质量黑洞",
+    "引力波反冲",
+    "类星体",
+    "星系并合"
+   ],
+   "records": [
+    {
+     "ref": 48,
+     "channel": "news",
+     "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T13:00:35+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+   "headline_zh": "射电图像提示：巨星系可能像爆米花一样阵发式生长",
+   "summary_zh": "莱顿天文台 George Miley 领导的国际团队在发表于 Astronomy & Astrophysics 的论文中报告，大型星系的生长是阵发式的，并把这种增长比作爆米花爆开。",
+   "why_it_matters_zh": "星系增长常被建模为平滑吸积。若射电观测支持阵发式增长，则星系质量组装历史、活动星系核反馈的占空比以及由此推导的恒星形成史都需要按「爆发—静默」交替来重写。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "巨星系",
+    "射电观测",
+    "阵发增长",
+    "星系演化"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "news",
+     "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+     "url": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T23:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    47
+   ],
+   "title_en": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+   "headline_zh": "1972 年封存的阿波罗 17 月岩显示地球未见过的硫同位素特征",
+   "summary_zh": "科学家分析阿波罗 17 号样品，发现一种地球上未见的异常硫同位素特征，可能记录月球古代大气，或保存了形成月球的那次行星碰撞的化学痕迹。",
+   "why_it_matters_zh": "封存半个世纪的样品仍能给出新信号，说明阿波罗样品的分析潜力远未耗尽。若该硫特征确与大碰撞或古月球大气有关，它可作为约束月球起源模型与早期挥发分演化的独立地球化学示踪物。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "阿波罗 17",
+    "硫同位素",
+    "月球起源",
+    "样品分析"
+   ],
+   "records": [
+    {
+     "ref": 47,
+     "channel": "news",
+     "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T13:59:40+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    49
+   ],
+   "title_en": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+   "headline_zh": "被海水淹没的古代森林成为鱼类多样性堪比珊瑚礁的「泥炭礁」",
+   "summary_zh": "数千年前被上升海面淹没的古代森林，如今形成了鱼类生物多样性可与珊瑚礁相比的水下生态系统；这些隐蔽的泥炭礁还可能储存大量古老碳，并在珊瑚礁衰退时充当海洋生物庇护所。",
+   "why_it_matters_zh": "这类生态系统此前未被纳入近岸栖息地清单与保护规划。若其碳储量与生物多样性确实可观，海岸带管理、蓝碳核算与珊瑚礁退化后的替代栖息地评估都需要把它计入。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "泥炭礁",
+    "海平面上升",
+    "鱼类多样性",
+    "蓝碳"
+   ],
+   "records": [
+    {
+     "ref": 49,
+     "channel": "news",
+     "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T11:51:55+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "Viruses that switch off CRISPR trigger a hidden defense in bacteria",
+   "headline_zh": "关闭细菌 CRISPR 的噬菌体，反而触发细菌的隐藏防御",
+   "summary_zh": "报道以铜绿假单胞菌为对象——该菌可致烧伤患者、囊性纤维化患者及免疫低下者严重感染且常耐药，噬菌体疗法被视为对抗耐药感染的潜在手段。研究发现，能关闭 CRISPR 的病毒会触发细菌体内一种此前隐藏的防御机制。",
+   "why_it_matters_zh": "噬菌体疗法的一个现实障碍是细菌防御系统会清除治疗性噬菌体。识别出「抗 CRISPR 蛋白反而激活另一层防御」这一反制关系，有助于挑选或改造噬菌体以规避细菌的多层免疫。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "CRISPR",
+    "抗 CRISPR 蛋白",
+    "铜绿假单胞菌",
+    "噬菌体疗法"
+   ],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "news",
+     "title": "Viruses that switch off CRISPR trigger a hidden defense in bacteria",
+     "url": "https://phys.org/news/2026-12-viruses-crispr-trigger-hidden-defense.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-22T21:50:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "Prior Authorization Denial or Delay Reported by Adults With Insurance",
+   "headline_zh": "JAMA 研究估计参保成年人遭遇事前授权拒绝或延迟的比例",
+   "summary_zh": "这项 JAMA 研究估计了公共与商业保险参保成年人中事前授权被拒绝或延迟的普遍程度，并分析其与放弃或推迟就医、经济牺牲及行政耗时之间的关联。",
+   "why_it_matters_zh": "事前授权是医保控费工具，其代价此前多以个案或机构数据呈现。以全国性参保人群为样本量化拒绝/延迟率及其与就医行为的关联，可为政策评估提供可比的基线数字。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "事前授权",
+    "医保",
+    "就医延迟",
+    "行政负担"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "Prior Authorization Denial or Delay Reported by Adults With Insurance",
+     "url": "https://doi.org/10.1001/jama.2026.25953",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.25953",
+     "published": "2026-12-21T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[42] Galileo Project 公布 IM1 陨石样品分析结果，称其可能来自星际天体。该结论涉及样品来源与污染控制，需等同行评审与独立复现后再评估。",
+  "[13] Nature 报道中国儿童基因编辑死亡事件暴露伦理治理薄弱环节，属政策与治理议题，后续监管回应值得跟踪。",
+  "[35] 「凝结尾迹预测器」被报道可减少航空致全球变暖，但材料未给出预测精度与减排量估计，需查原文。",
+  "[33] AI 生成人格用于咨询师共情训练的探索性试点，样本与设计均有限，仅报告了自我评估分数变化，暂不足以支撑推广结论。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 203,
+   "dup_in_run": 0,
+   "already_seen": 162,
+   "dropped_by_penalty": 4,
+   "dropped_by_window": 23,
+   "unique": 14,
+   "candidates": 14
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 58,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 115,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 80,
+   "unique": 35,
+   "candidates": 35
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 5,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 17,
+   "kept": 17,
+   "elapsed_s": 0.86,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "parse_error",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.13,
+   "error": "拿到 3038 字节但解析出 0 条，响应可能被截断"
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.25,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 0.66,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.4,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 3.44,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 6.08,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 16.87,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 14.94,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 5.32,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 15.11,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.54,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 5,
+   "elapsed_s": 0.97,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.1,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.38,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.32,
+   "error": ""
+  }
+ ]
+}
