@@ -1,0 +1,866 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24 09:38 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以 Nature 集中上线的论文为主，覆盖量子计算架构、甲烷生成酶结构、听觉记忆神经时钟、细胞外蛋白稳态、新冠病毒成熟机制等方向；其中中性原子容错量子计算架构（被引 516）与 AI 幻觉引用对科学记录的扭曲两项最值得关注。科学媒体侧，AI 辅助数学证明（含 Yang–Mills 质量间隙的条件性证明预印本）与量子网络接口进展值得追踪。整体看，量子信息、AI 对科研生态的影响、以及蛋白质/代谢机制类工作构成今日主线。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+   "headline_zh": "448 个中性原子阵列上演示通用容错量子计算的关键要素",
+   "summary_zh": "作者用最多 448 个可重构中性原子阵列，系统演示了通用容错量子处理架构的关键环节：以表面码研究重复量子纠错对错误的抑制，借助原子丢失探测与机器学习解码，在四轮表征电路中达到低于阈值 2.14(13) 倍的表现；用横向门与晶格手术研究逻辑纠缠，并通过三维 [[15,1,3]] 码的横向隐形传态扩展到通用逻辑，实现多对数开销的任意角度合成；还开发了电路中量子比特复用，将实验周期速率提高两个数量级，在 [[7,1,3]] 与高速率 [[16,6,4]] 码下支持数十个逻辑比特、数百次逻辑隐形传态的深电路协议，同时保持内部熵恒定。",
+   "why_it_matters_zh": "把纠错、逻辑纠缠、通用逻辑合成与熵管理放在同一套可重构原子阵列上验证，说明中性原子路线不只是做单点演示，而是可以按架构思路组合成可扩展的容错计算流程；其中电路中途复用把周期速率提升两个数量级，直接针对深电路协议的实际吞吐瓶颈。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "中性原子",
+    "量子纠错",
+    "表面码",
+    "容错量子计算",
+    "逻辑量子比特"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "hot",
+     "title": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+     "url": "https://doi.org/10.1038/s41586-025-09848-5",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-025-09848-5",
+     "published": "2025-11-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Large language model use distorts the scientific record with hallucinated citations",
+   "headline_zh": "550 万篇论文分析：AI 幻觉引用正在扭曲科学记录",
+   "summary_zh": "对 550 万篇科学论文的分析显示，AI 生成的幻觉引用急剧上升；这些引用不成比例地来自较小团队和经验较少的作者，更倾向于引用知名学者和男性学者，并且尽管出版环节已有防护措施，仍常常留存下来。",
+   "why_it_matters_zh": "把「AI 写论文」从个案讨论变成可量化的文献计量问题：幻觉引用不是随机噪声，而是有系统性偏向（团队规模、作者资历、被引者性别与知名度），且现有出版审查未能拦住。这为期刊、基金与评价机构设计核查机制提供了直接依据。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "大语言模型",
+    "幻觉引用",
+    "科研诚信",
+    "文献计量",
+    "出版审查"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "paper",
+     "title": "Large language model use distorts the scientific record with hallucinated citations",
+     "url": "https://www.nature.com/articles/s41586-026-11457-9",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11457-9",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+   "headline_zh": "活性甲基辅酶 M 还原酶结构揭示产甲烷的分子机制",
+   "summary_zh": "对 Ni(I) 态甲基辅酶 M 还原酶的结构研究揭示，水介导的辅因子重排触发蛋白整体构象变化，并伴随 C–H 键的形成与断裂，为产甲烷作用的分子机制提供结构层面的解释。",
+   "why_it_matters_zh": "甲基辅酶 M 还原酶是地球甲烷生成的主酶，其活性态 Ni(I) 结构长期难以捕获；该工作把水介导的辅因子重排与 C–H 键活化联系起来，为理解这一全球碳循环关键反应、以及可能的甲烷代谢调控与抑制提供结构基础。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "产甲烷",
+    "甲基辅酶M还原酶",
+    "Ni(I)",
+    "酶结构",
+    "C–H活化"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "paper",
+     "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+     "url": "https://www.nature.com/articles/s41586-026-11442-2",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11442-2",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3,
+    37
+   ],
+   "title_en": "A neural clock underlying an auditory memory",
+   "headline_zh": "鸣禽前运动核 HVC 的神经时钟统一解释听觉模板的存储、提取与发声",
+   "summary_zh": "提出并检验了一个框架，用以统一解释鸣禽前运动核 HVC 在听觉模板存储、提取与鸣唱生成中的作用；相关报道指出，斑胸草雀用同一套脑内时钟既记住歌曲又唱出歌曲。",
+   "why_it_matters_zh": "把「记忆模板」与「运动输出」放在同一神经时钟框架下，为研究感觉记忆如何被时间编码、又如何被读出来生成序列行为提供了一个可检验的统一模型，对序列学习与发声学习研究有直接参考价值。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "鸣禽",
+    "HVC",
+    "听觉记忆",
+    "神经时钟",
+    "序列生成"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "A neural clock underlying an auditory memory",
+     "url": "https://www.nature.com/articles/s41586-026-11469-5",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11469-5",
+     "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "ref": 37,
+     "channel": "news",
+     "title": "Zebra finches use the same brain clock to remember songs and sing them",
+     "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T21:20:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+   "headline_zh": "ZIP-3 把内体回收与 ATFS-1 驱动的细胞外蛋白稳态连接起来",
+   "summary_zh": "研究发现，细胞外蛋白聚集引起的内体运输缺陷会激活一条保守的线粒体应激响应通路，进而增强内体回收与细胞外蛋白稳态，促进毒性聚集体的降解并提升机体韧性；ZIP-3 是连接内体回收与 ATFS-1 驱动细胞外蛋白稳态的关键环节。",
+   "why_it_matters_zh": "把细胞外蛋白聚集、内体运输与线粒体应激通路串成一条可调控的轴，说明细胞外蛋白稳态并非只靠分泌/降解系统独立维持，而受细胞内运输与线粒体信号共同调节，为蛋白聚集相关疾病提供新的干预节点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "内体回收",
+    "ATFS-1",
+    "蛋白稳态",
+    "线粒体应激",
+    "蛋白聚集"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "paper",
+     "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+     "url": "https://www.nature.com/articles/s41586-026-11451-1",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11451-1",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+   "headline_zh": "核衣壳–RNA 凝聚体的力学活性驱动 SARS-CoV-2 病毒粒子成熟",
+   "summary_zh": "研究表明，由核衣壳蛋白与 RNA 形成的凝聚体具有力学活性，塑造病毒内部蛋白核心，使其能够高效地使膜变形并被包装进新的病毒粒子，从而驱动 SARS-CoV-2 的成熟。",
+   "why_it_matters_zh": "把病毒组装从「静态结构」改写为「凝聚体的力学行为」，指出核衣壳–RNA 凝聚体是膜变形与包装的主动因素；这为理解冠状病毒颗粒形态发生提供新机制，也提示凝聚体状态可能成为抗病毒干预的靶点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "SARS-CoV-2",
+    "核衣壳",
+    "RNA凝聚体",
+    "病毒成熟",
+    "膜变形"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+     "url": "https://www.nature.com/articles/s41586-026-11420-8",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11420-8",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8,
+    10
+   ],
+   "title_en": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+   "headline_zh": "树突平台电位驱动新皮层快速可塑性与学习",
+   "summary_zh": "小鼠 V1 第 5 层锥体神经元的树突平台电位可驱动感觉表征的单次改变，并参与刺激–奖赏关联的学习；相关报道进一步显示，树突平台电位能快速重塑小鼠高级视觉皮层的神经元反应，提示一种支持行为时间尺度快速学习的突触可塑性机制。",
+   "why_it_matters_zh": "把学习的时间尺度从「反复训练后的缓慢突触改变」推进到「单次试验即可发生」，并定位到特定树突事件；这为理解新皮层如何在行为时间尺度上快速更新表征提供了机制候选，也提示树突电位可作为调控学习速率的切入点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "树突平台电位",
+    "突触可塑性",
+    "新皮层",
+    "快速学习",
+    "V1"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "paper",
+     "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+     "url": "https://www.nature.com/articles/s41586-026-11435-1",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11435-1",
+     "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+     "ref": 10,
+     "channel": "paper",
+     "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+     "url": "https://www.nature.com/articles/s41586-026-11327-4",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11327-4",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Versatile photonic integration of modulation-free stabilized lasers",
+   "headline_zh": "无调制稳频激光器与参考腔单片光子集成",
+   "summary_zh": "将可调谐超稳激光器及其参考腔与无调制稳频架构集成到单一芯片上，使紧凑、便携的精密激光器走向实际应用成为可能。",
+   "why_it_matters_zh": "超稳激光长期依赖体积庞大的参考腔与调制稳频光路；把激光器、参考腔与无调制稳频架构放到同一芯片，意味着精密激光可以从实验室设备变成可部署器件，对便携光学时钟、传感与现场计量有直接意义。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "光子集成",
+    "超稳激光",
+    "无调制稳频",
+    "参考腔",
+    "芯片级激光"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "Versatile photonic integration of modulation-free stabilized lasers",
+     "url": "https://www.nature.com/articles/s41586-026-11487-3",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11487-3",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+   "headline_zh": "Bottromycin 通过把 EF-Tu–Gly-tRNA 困在核糖体上抑制翻译",
+   "summary_zh": "研究发现艰难梭菌对 bottromycin A2 高度敏感；该化合物把延伸因子 Tu（EF-Tu）与 Gly-tRNA 的复合物困在核糖体上，导致翻译在甘氨酸密码子处停滞。",
+   "why_it_matters_zh": "给出了一种不同于常见抗生素的翻译抑制机制——不是阻断肽键形成或进位，而是把 EF-Tu–Gly-tRNA 复合物卡在核糖体上；这为针对艰难梭菌等耐药菌的翻译靶向抗生素设计提供了明确的结构与机制依据。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "bottromycin",
+    "EF-Tu",
+    "核糖体",
+    "翻译抑制",
+    "艰难梭菌"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "paper",
+     "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+     "url": "https://www.nature.com/articles/s41586-026-11429-z",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11429-z",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    13
+   ],
+   "title_en": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+   "headline_zh": "T 细胞免疫响应可区分会进展为癌症的口腔异型增生",
+   "summary_zh": "研究发现，T 细胞介导的免疫响应在浸润性癌症出现前数年就已在口腔癌前异型增生中产生，并能区分会进展与不会进展的病变；干扰素-γ 驱动的免疫特征可在早期被检测到。",
+   "why_it_matters_zh": "把癌前病变的进展风险从形态学判断推进到可检测的免疫特征，且时间窗口在癌变前数年；这为口腔癌前病变的风险分层与早期干预提供了候选生物标志物方向。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "口腔异型增生",
+    "T细胞",
+    "干扰素-γ",
+    "癌前病变",
+    "免疫监测"
+   ],
+   "records": [
+    {
+     "ref": 13,
+     "channel": "paper",
+     "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+     "url": "https://www.nature.com/articles/s41586-026-11460-0",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11460-0",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    14
+   ],
+   "title_en": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+   "headline_zh": "光镊阵列中的极性分子实现自旋压缩态",
+   "summary_zh": "在光镊阵列中囚禁的极性 CaF 分子上实现了自旋压缩态，并展示了对光镊囚禁分子的良好相干控制。",
+   "why_it_matters_zh": "自旋压缩是突破标准量子极限的计量资源；此前多在原子体系实现，此次在分子体系实现并伴随良好相干控制，意味着分子可作为精密测量与量子信息的新平台，尤其对寻找电子电偶极矩等分子敏感测量有潜在价值。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "自旋压缩",
+    "光镊",
+    "CaF分子",
+    "量子计量",
+    "相干控制"
+   ],
+   "records": [
+    {
+     "ref": 14,
+     "channel": "paper",
+     "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+     "url": "https://www.nature.com/articles/s41586-026-11481-9",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11481-9",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    15
+   ],
+   "title_en": "On-chip training and planning with cognitive maps on a memristive chip",
+   "headline_zh": "忆阻芯片上实现认知地图的片上训练与规划",
+   "summary_zh": "在忆阻芯片上构建了认知地图学习系统，实现完全在片上完成的训练与规划，为可穿戴设备、无人机和机器人等边缘设备提供硬件高效的框架。",
+   "why_it_matters_zh": "把「学习」与「规划」都放到同一忆阻芯片上完成，减少了对云端或外部计算的依赖；对算力与功耗受限的边缘设备而言，这是一条硬件层面的可行路径，而非仅算法仿真。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "忆阻器",
+    "认知地图",
+    "片上训练",
+    "规划",
+    "边缘计算"
+   ],
+   "records": [
+    {
+     "ref": 15,
+     "channel": "paper",
+     "title": "On-chip training and planning with cognitive maps on a memristive chip",
+     "url": "https://www.nature.com/articles/s41586-026-11456-w",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-026-11456-w",
+     "published": "2026-12-23T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "How AI and Lean helped us develop a conditional proof of the Yang–Mills mass gap",
+   "headline_zh": "AI 与 Lean 辅助给出 Yang–Mills 质量间隙的条件性证明（预印本）",
+   "summary_zh": "作者称已获得 Yang–Mills 质量间隙这一 Clay 千禧年难题的条件性证明，研究《Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory》以预印本形式发布在 arXiv，所有编号结果均由 Lean 机器验证（Release v1.0.0 完整 Lean 4 证明存档）。该工作尚未经过同行评审。",
+   "why_it_matters_zh": "值得关注的不只是「条件性证明」本身，而是「AI 辅助 + Lean 机器验证」这一工作流：它把证明的正确性检查交给可复现的形式化存档，若该模式成立，将改变数学与理论物理中长证明的审稿与信任方式。需注意这是预印本且为条件性结果，结论强度有待同行评审确认。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "Yang–Mills质量间隙",
+    "Lean",
+    "形式化验证",
+    "AI辅助证明",
+    "预印本"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "news",
+     "title": "How AI and Lean helped us develop a conditional proof of the Yang–Mills mass gap",
+     "url": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T17:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    27
+   ],
+   "title_en": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+   "headline_zh": "量子接口把 100 多个可单独寻址的原子耦合到一根光纤",
+   "summary_zh": "日本研究团队开发了一种量子接口，将 100 多个可单独寻址的铯原子耦合到一根光学纳米光纤；聚焦激光可激发选定原子，其发射光子耦合进纳米光纤并沿光纤传播。",
+   "why_it_matters_zh": "可扩展量子网络需要「单原子可控」与「光子接口」同时成立；该工作在保持每个原子可单独寻址的同时把 100 多个原子接到同一根光纤，为分布式量子计算与可扩展量子网络提供了接口层面的基础。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "量子接口",
+    "光学纳米光纤",
+    "铯原子",
+    "量子网络",
+    "可寻址"
+   ],
+   "records": [
+    {
+     "ref": 27,
+     "channel": "news",
+     "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+     "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T19:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "Physicists use light to 'see' an atom, without actually illuminating it",
+   "headline_zh": "物理学家用光「看见」原子，却未真正照亮它",
+   "summary_zh": "MIT 物理学家在量子尺度上实现了一种效应：如同用手电筒照进全黑房间，却能「看见」完全在光束之外、仍处于黑暗中的物体。",
+   "why_it_matters_zh": "把「探测」与「照明」解耦，意味着可以在不直接照射目标的情况下获取其信息；对量子测量、低扰动成像与光敏样品探测而言，这是一条值得追踪的新思路。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "量子成像",
+    "非照明探测",
+    "原子",
+    "MIT"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "news",
+     "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+     "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T21:40:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+   "headline_zh": "堆叠石墨烯表面出现非常规磁性与超导态",
+   "summary_zh": "报道指出，多层石墨烯的堆叠与对齐方式可显著改变其电子性质，堆叠石墨烯在其表面承载了不寻常的磁性与超导态。",
+   "why_it_matters_zh": "堆叠角度与层序作为调控自由度，使石墨烯从「单层半金属」变成可承载关联电子态的体系；表面出现非常规磁性与超导，为在可加工碳材料中研究强关联与超导机制提供了新平台。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "堆叠石墨烯",
+    "超导",
+    "磁性",
+    "关联电子",
+    "表面态"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+     "url": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T20:20:05+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Uncovering how routine sonication preferentially fragments disordered proteins in proteomics",
+   "headline_zh": "蛋白组学常规超声处理会优先打断富含无序区的蛋白",
+   "summary_zh": "京都大学 CiRA 团队发现，蛋白组学样品制备中的常规超声处理会优先打断高分子量、富含内在无序区（IDR）的蛋白；该研究发表于 Molecular & Cellular Proteomics，揭示了一种此前被忽视的「结构偏倚」，可能悄然扭曲对转录因子、信号分子等关键调控蛋白的定量比较。",
+   "why_it_matters_zh": "超声是几乎所有蛋白组学流程的标准步骤；如果它系统性地偏好打断无序蛋白，那么大量调控蛋白的定量结果可能存在未被察觉的偏差。这提示需要对常规前处理做方法学复核，而非只关注质谱端。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "超声处理",
+    "内在无序区",
+    "蛋白组学",
+    "结构偏倚",
+    "样品制备"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "Uncovering how routine sonication preferentially fragments disordered proteins in proteomics",
+     "url": "https://phys.org/news/2026-12-uncovering-routine-sonication-preferentially-fragments.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T18:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    44
+   ],
+   "title_en": "Cooling locks CO₂ already captured by amines into ice-like crystals",
+   "headline_zh": "冷却即可把胺已捕获的 CO₂ 锁进类冰笼形晶体",
+   "summary_zh": "日本研究者发现，只需加入四氢呋喃（THF）并冷却溶液，胺已捕获的 CO₂ 就能被保留在笼形水合物这类类冰晶体中；所得水合物同时纳入胺及其结合 CO₂ 的化学物种（如氨基甲酸盐），部分晶体呈现明显的蓝色。",
+   "why_it_matters_zh": "碳捕集的高能耗环节之一在于解吸与再生；若捕获产物可在温和冷却下直接固化封存，可能降低碳捕集的能量成本，并提供一种「捕集—固化」耦合的工艺思路。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "CO2捕集",
+    "笼形水合物",
+    "胺",
+    "THF",
+    "冷却固化"
+   ],
+   "records": [
+    {
+     "ref": 44,
+     "channel": "news",
+     "title": "Cooling locks CO₂ already captured by amines into ice-like crystals",
+     "url": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T20:00:10+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    53
+   ],
+   "title_en": "A dual-atom electrode enables stable hydrogen production at high current densities",
+   "headline_zh": "铂–钴双原子电极实现高电流密度下的稳定产氢",
+   "summary_zh": "新开发的铂–钴双原子电极在超低铂载量下，实现了高电流密度下高效且稳定的产氢。",
+   "why_it_matters_zh": "电解水制氢的瓶颈之一是贵金属铂用量与高电流密度下的稳定性难以兼得；双原子位点设计在超低铂载量下同时给出高电流密度与稳定性，对降低电解槽成本有直接意义。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "双原子电极",
+    "析氢",
+    "铂钴",
+    "高电流密度",
+    "低铂载量"
+   ],
+   "records": [
+    {
+     "ref": 53,
+     "channel": "news",
+     "title": "A dual-atom electrode enables stable hydrogen production at high current densities",
+     "url": "https://phys.org/news/2026-12-dual-atom-electrode-enables-stable.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T17:20:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    50
+   ],
+   "title_en": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
+   "headline_zh": "仿盲鳗黏液的高韧自愈水凝胶，可用于防洪减灾",
+   "summary_zh": "NTU Singapore 团队以盲鳗防御机制为灵感，用常见工业化学品合成出模拟盲鳗黏液的水凝胶聚合物；该水凝胶在海水中数小时内溶胀，且高度可拉伸，可达原长的近 20 倍。",
+   "why_it_matters_zh": "把生物防御机制转成可规模化合成的材料，且原料为常见工业化学品；其海水响应溶胀与高拉伸性指向防洪封堵等工程场景，而非仅停留在仿生演示。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "盲鳗黏液",
+    "水凝胶",
+    "自愈",
+    "海水响应",
+    "防洪"
+   ],
+   "records": [
+    {
+     "ref": 50,
+     "channel": "news",
+     "title": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
+     "url": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-23T18:20:08+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "Yang–Mills 质量间隙的条件性证明预印本（ref 29）附 Lean 机器验证存档，需等待同行评审确认；建议追踪其 Lean 存档的可复现性与后续正式发表。",
+  "AI 幻觉引用（550 万篇论文分析，ref 11）与「数百篇论文含随机生成数据」（ref 42）指向同一问题：出版环节的自动化核查是否跟得上生成式工具的普及。",
+  "Quanta 年度回顾（ref 24）称 AI 辅助证明的涌现让数学突破节奏明显加快，可与 ref 29 的形式化验证路线对照观察。",
+  "BepiColombo 未能抛掉遮阳罩（ref 36），报道称对科学回报的影响可能有限；后续需看任务团队如何调整观测计划。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 236,
+   "dup_in_run": 0,
+   "already_seen": 161,
+   "dropped_by_penalty": 3,
+   "dropped_by_window": 50,
+   "unique": 22,
+   "candidates": 22
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 1,
+   "candidates": 1
+  },
+  "news": {
+   "fetched": 169,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 132,
+   "unique": 37,
+   "candidates": 37
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 5,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 33,
+   "kept": 31,
+   "elapsed_s": 0.67,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.21,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 22,
+   "kept": 22,
+   "elapsed_s": 0.26,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.11,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 0.72,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 0.68,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 8.17,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 11.94,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 6.21,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 40.19,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 4.89,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.85,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.04,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 5,
+   "elapsed_s": 0.63,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.15,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.19,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.12,
+   "error": ""
+  }
+ ]
+}
