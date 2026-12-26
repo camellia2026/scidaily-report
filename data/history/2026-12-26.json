@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26 09:26 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以天文与生命科学为主。最值得关注的是 Gaia DR4 天体测量双星处理流程的预印本，它把未分辨双星的轨道解数量提升到 360 万以上，并给出暗伴星候选的探测前景。另有早期宇宙两颗强恒星形成星系、哈勃发现内区反向旋转的星系，以及小鼠脑连接图谱等结果。其余多为媒体短讯，信息量有限，仅择要收录。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Gaia DR4: Astrometric Binary Processing",
+   "headline_zh": "Gaia DR4 双星处理流程：360 万条天体测量轨道解",
+   "summary_zh": "该预印本（尚未经同行评审）描述了 Gaia DR4 中未分辨非单星候选体的系统识别与参数求解流程：从历元天体测量数据出发，针对光度恒定与光度变化（VIM）源分别建立理论模型，给出输入数据选择、处理管线、剔除离群值的过滤策略以及星表验证。输入样本的选择以尽量保证完备性为目标，以便对未分辨双星系统的物理性质做无偏统计分析。结果给出超过 360 万条轨道解、50 万条待进一步分析的轨道候选解，以及 330 万条加速度或加加速度解，天体测量双星数量较 DR3 大幅增加。",
+   "why_it_matters_zh": "对亮伴星，这批轨道解可细化双星轨道参数与物理参数分布，从而对双星形成与演化施加更紧的约束；对暗伴星，数据集预计可探测数千个次恒星伴星和数十个黑洞或中子星候选体——后者正是目前极难获得的样本。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "Gaia",
+    "双星",
+    "天体测量",
+    "黑洞候选",
+    "预印本"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "preprint",
+     "title": "Gaia DR4: Astrometric Binary Processing",
+     "url": "https://arxiv.org/abs/2612.04623",
+     "journal": "arXiv",
+     "tier": "T2",
+     "doi": "10.48550/arxiv.2612.04623",
+     "published": "2026-12-02T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+   "headline_zh": "宇宙最初十亿年内确认两颗强恒星形成星系",
+   "summary_zh": "由 Institut d'Astrophysique Spatiale—Université Paris-Saclay 的 Shuowen Jin 领衔的研究确认了两个宇宙年龄不足十亿年时的高光度、尘埃遮蔽星系 AzTECC63 与 S2COS-84，其恒星形成率分别约为每年 1000 和 2300 个太阳质量。论文于 11 月 22 日发布在 arXiv 预印本服务器上（尚未经同行评审）。",
+   "why_it_matters_zh": "在宇宙极早期确认如此高恒星形成率且被尘埃严重遮蔽的星系，为检验早期星系的质量组装与尘埃产生模型提供了直接观测锚点。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "高红移星系",
+    "恒星形成",
+    "尘埃遮蔽",
+    "预印本"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "news",
+     "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+     "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T14:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+   "headline_zh": "哈勃发现内区反向旋转的星系",
+   "summary_zh": "哈勃拍摄的一个看似普通的旋涡星系，其内部恒星与气体的旋转方向与星系其余部分垂直。研究者怀疑这一构型源于一次古老的星系并合。",
+   "why_it_matters_zh": "内区与外围旋转轴正交的构型是星系并合历史的直接运动学证据，可用于约束并合事件的发生方式与后续演化。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "哈勃",
+    "星系并合",
+    "运动学"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "news",
+     "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T13:46:57+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    4
+   ],
+   "title_en": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+   "headline_zh": "新小鼠脑图谱更清晰地呈现哺乳动物脑连接",
+   "summary_zh": "一个包含 George Mason University 研究者并担任主导角色的国际团队发布了新的小鼠脑图谱工作，报道称这是理解数十亿相互连接的脑细胞如何产生运动、记忆、思维与行为这一长期目标的重要一步。候选摘要未给出图谱的具体技术路线与数据规模。",
+   "why_it_matters_zh": "哺乳动物脑连接图谱是跨脑区回路研究的公共参照，新图谱若在覆盖度或分辨率上有所提升，将直接影响后续回路功能研究的定位与解释。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "小鼠",
+    "脑图谱",
+    "连接组"
+   ],
+   "records": [
+    {
+     "ref": 4,
+     "channel": "news",
+     "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+     "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T16:00:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "Which molecular properties allow us to detect smells? It depends on the smell",
+   "headline_zh": "气味可检测性依赖哪些分子性质？答案因气味类别而异",
+   "summary_zh": "发表于 Physical Review E 的研究指出，不同类别的气味依赖不同的分子性质被检测到，部分气味类别依赖一组特定的性质组合。这为长期争论的“哪些分子性质转化为嗅觉信号”问题给出了分类别的答案。",
+   "why_it_matters_zh": "若气味可检测性不能由单一分子描述符预测，则嗅觉编码与气味分子设计需要按气味类别分别建模，而非依赖统一的物化参数。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "嗅觉",
+    "分子描述符",
+    "Physical Review E"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "news",
+     "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+     "url": "https://phys.org/news/2026-12-molecular-properties.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T12:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+   "headline_zh": "古骨证据提示尼安德特人未必如想象中常食同类",
+   "summary_zh": "发表于 Science Advances 的新研究对尼安德特人“偶发同类相食”的既有看法提出重新审视；报道指出他们或许在某些情形下确实如此，但整体印象可能需要修正。候选摘要未提供骨骼样本的具体证据细节。",
+   "why_it_matters_zh": "对同类相食证据的重新评估，会改变对尼安德特人行为谱与遗址埋藏过程解释的判断。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "尼安德特人",
+    "埋藏学",
+    "Science Advances"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "news",
+     "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+     "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T17:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+   "headline_zh": "约 1.6 万头鲸在北极找到意外的觅食地",
+   "summary_zh": "海洋升温与海冰消退使格陵兰东部成为数千头须鲸的觅食地，这些大型“新来者”受益于鱼类丰度的变化，但其到来可能显著重塑北极食物网。",
+   "why_it_matters_zh": "顶级捕食者的大规模迁入意味着北极食物网的能量流动路径正在改变，这是评估气候变暖生态后果需要纳入的新变量。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "须鲸",
+    "北极",
+    "气候变暖",
+    "食物网"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "news",
+     "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T15:33:18+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+   "headline_zh": "化石揭示数百万年前印度的小型有蹄类哺乳动物",
+   "summary_zh": "报道介绍，鹿、猪、牛等有蹄动物属于偶蹄类，现生偶蹄类多为中大型动物，而其部分已灭绝的近亲体型异常小；新化石来自印度。候选摘要未给出物种名称、年代与体型数据。",
+   "why_it_matters_zh": "小型化偶蹄类化石有助于理解该类的体型演化谱系与地理分布，但本条信息有限，具体意义需查阅原文。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "偶蹄类",
+    "化石",
+    "印度"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "news",
+     "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+     "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-25T20:20:01+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "Gaia DR4 双星星表为预印本（ref 1），正式发布与星表验证结果值得跟踪；暗伴星（黑洞/中子星候选）名单是后续观测的优先目标。",
+  "两颗高红移强恒星形成星系目前仅有预印本（ref 5），等待同行评审与后续光谱/尘埃观测确认。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 250,
+   "dup_in_run": 0,
+   "already_seen": 204,
+   "dropped_by_penalty": 8,
+   "dropped_by_window": 38,
+   "unique": 0,
+   "candidates": 0
+  },
+  "hot": {
+   "fetched": 59,
+   "dup_in_run": 0,
+   "already_seen": 59,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 115,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 105,
+   "unique": 10,
+   "candidates": 10
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 6,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 1,
+   "candidates": 1
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 51,
+   "kept": 50,
+   "elapsed_s": 0.57,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "parse_error",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.05,
+   "error": "Server error '503 Backend is unhealthy' for url 'https://www.nature.com/nature.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.12,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.71,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 1,
+   "kept": 0,
+   "elapsed_s": 0.48,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "ok",
+   "fetched": 43,
+   "kept": 43,
+   "elapsed_s": 5.84,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 11.18,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 5.34,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 5.45,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 10.87,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 5.39,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.17,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 6,
+   "elapsed_s": 0.47,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.06,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.03,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.1,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.24,
+   "error": ""
+  }
+ ]
+}
