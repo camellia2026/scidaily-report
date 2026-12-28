@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28 09:25 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以医学人文与临床观察为主，顶刊条目多为观点与病例，方法学增量有限；科学媒体通道中，PNAS 的跨物种「愉悦表达」比较研究、月壤中宇宙尘记录的数学建模、以及基于人体皮肤启发的阻燃疏水涂层，是少数具备明确方法新意与可检验结论的工作。另有若干公共卫生与考古类报道，信息量偏薄，仅作观察。",
+ "items": [
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Kea parrots and dolphins may use play calls to express joy beyond play",
+   "headline_zh": "啄羊鹦鹉与海豚的「玩耍叫声」可能表达超出玩耍本身的愉悦",
+   "summary_zh": "「Joyful by Nature」项目比较了三种亲缘关系较远但社会结构复杂的物种的愉悦表达，成果发表于 PNAS，由 UC Santa Barbara、南阿拉巴马大学、坎特伯雷大学、印第安纳大学伯明顿分校、圣安德鲁斯大学与巴塞罗那自治大学等机构合作完成。报道指出，啄羊鹦鹉与海豚的玩耍叫声可能承载超出玩耍情境本身的愉悦信号。",
+   "why_it_matters_zh": "把「愉悦」这一主观状态放到跨物种、远缘比较的框架下检验，为动物情绪信号的同源性或趋同演化提供了可比较的实证入口；若叫声确实独立于玩耍情境，则情绪表达的研究不能再默认信号只服务于当下的行为场景。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "动物情绪",
+    "跨物种比较",
+    "PNAS",
+    "发声信号"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "news",
+     "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+     "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T22:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "The Moon may be hiding 100 million years of exploding stars",
+   "headline_zh": "月壤可能封存了长达一亿年的超新星遗迹记录",
+   "summary_zh": "夏威夷大学的研究者建立了一个数学模型，刻画数十亿次陨石撞击如何混合并掩埋由遥远超新星沉积的放射性星尘。该模型用 NASA 阿波罗任务采集的月壤样品做了检验，能够预测古老恒星爆炸残留物在月表之下的分布。",
+   "why_it_matters_zh": "月球没有大气与板块活动，本应是超新星尘埃的长期档案库，但撞击翻耕一直被视为难以解读的噪声。把撞击混合过程显式建模，使「读月壤」从定性猜测变成可反演的定量问题，为利用现有阿波罗样品乃至未来采样追溯太阳系附近的超新星历史提供了方法路径。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "月球样品",
+    "超新星",
+    "撞击混合",
+    "数值模型",
+    "阿波罗"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "news",
+     "title": "The Moon may be hiding 100 million years of exploding stars",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T15:12:28+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    7
+   ],
+   "title_en": "Human skin inspires an ingenious new coating that fights fire and repels water",
+   "headline_zh": "仿人体皮肤的可喷涂涂层同时实现阻燃与疏水",
+   "summary_zh": "研究者受人体皮肤启发，制备出一种可喷涂的防水阻燃涂层，报道称其能显著降低热释放并延缓火焰蔓延，且耐久性较好。目标应用涵盖织物、纸板到柔性器件等多种基材。",
+   "why_it_matters_zh": "阻燃与疏水通常需要不同的化学策略，二者兼顾往往牺牲耐久性或可施工性。若该喷涂方案在多种基材上都能保持性能，则柔性电子、包装与纺织品的防火处理可能不再依赖浸渍或复合层压工艺。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "仿生材料",
+    "阻燃涂层",
+    "疏水",
+    "可喷涂"
+   ],
+   "records": [
+    {
+     "ref": 7,
+     "channel": "news",
+     "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T11:04:16+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "Sex change could protect anemonefish populations against extinction risk, study finds",
+   "headline_zh": "性转变或可降低海葵鱼种群的灭绝风险",
+   "summary_zh": "海葵鱼（小丑鱼）栖息于印度-太平洋珊瑚礁，群体内等级严格，仅地位最高的两个个体参与繁殖。该研究考察性转变对这一社会结构下种群存续的作用，认为其可能缓冲灭绝风险。",
+   "why_it_matters_zh": "在仅少数个体繁殖的等级制群体中，繁殖个体的损失通常是种群崩溃的触发点；性转变能力相当于一套内建的「替补机制」。把这一生活史特征与灭绝风险评估挂钩，提示珊瑚礁鱼类的保护评估不能只看种群数量，还需纳入社会结构与性别可塑性。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "海葵鱼",
+    "性转变",
+    "社会等级",
+    "灭绝风险",
+    "珊瑚礁"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "news",
+     "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+     "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T20:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "headline_zh": "低钠盐替代品在美国成人中的使用率到 2020 年降至 2.5%",
+   "summary_zh": "研究者报告，用低钠盐替代普通食盐是控制血压的简单手段，但美国成人中替代盐的使用率到 2020 年已降至仅 2.5%，尽管其具有潜在心血管获益。",
+   "why_it_matters_zh": "这是一个「有效但几乎未被采用」的干预：问题不在证据缺口，而在采纳环节。该数据把讨论焦点从「是否有效」转向「为何低采用」，对以人群为目标的减钠政策和基层干预设计有直接参考价值。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "低钠盐",
+    "血压",
+    "人群干预",
+    "实施科学"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "news",
+     "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T16:03:59+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+   "headline_zh": "河狸的消失可能与乌拉尔语系祖先语言的扩散有关",
+   "summary_zh": "约 4200 年前的 4.2 ka 气候事件重塑了欧亚大陆的景观与文化。该报道提出，这一事件也可能有助于解释乌拉尔语系祖先语言的早期扩散——该语系后来演化出芬兰语、匈牙利语等数十种语言。",
+   "why_it_matters_zh": "把语言扩散与气候事件、动物种群变动放在同一因果链上讨论，是语言史与古环境研究交叉的一个具体假说；若成立，则语系扩张的解释需要纳入生态与生计变化，而非仅依赖人口迁徙或农业传播模型。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "乌拉尔语系",
+    "4.2 ka 事件",
+    "河狸",
+    "气候与语言"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "news",
+     "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+     "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T15:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    11
+   ],
+   "title_en": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+   "headline_zh": "西班牙南部大型公共墓葬的使用时间远超此前认识",
+   "summary_zh": "在西班牙南部发现的古代墓葬显示，大型公共墓葬建筑的使用时间远长于此前理解，研究者怀疑这些结构可能建于青铜时代，或需改写伊比利亚半岛史前史的部分叙述。",
+   "why_it_matters_zh": "公共墓葬的「使用时长」直接关系到对社群组织与纪念行为的判断：长期反复使用意味着稳定的土地主张与跨代际的社会记忆，而非一次性事件。若年代确为青铜时代，伊比利亚史前社会复杂度的时序需要重新校准。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "伊比利亚",
+    "青铜时代",
+    "公共墓葬",
+    "年代学"
+   ],
+   "records": [
+    {
+     "ref": 11,
+     "channel": "news",
+     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T15:36:54+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    10
+   ],
+   "title_en": "The mummy’s curse may be real, but it’s not supernatural",
+   "headline_zh": "网上交易的木乃伊遗骸可能携带真菌孢子与有毒防腐化学物",
+   "summary_zh": "科学家警告，网上出售的木乃伊遗骸可能带有危险的真菌孢子与有毒防腐化学物质；防护措施不足与国际运输监管的普遍缺失，可能使不知情的公众暴露于这些隐患。",
+   "why_it_matters_zh": "把「木乃伊诅咒」从超自然叙事转为职业与公众健康风险问题，指向一个具体缺口：文物与人体遗骸的跨境流通缺乏统一的生物安全与化学品暴露规范。对博物馆、收藏者与物流环节而言，这是可操作的防护与监管议题。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "生物安全",
+    "真菌孢子",
+    "防腐化学物",
+    "文物贸易"
+   ],
+   "records": [
+    {
+     "ref": 10,
+     "channel": "news",
+     "title": "The mummy’s curse may be real, but it’s not supernatural",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-27T15:58:36+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "[1] NEJM 观点文章，讨论代孕合同中约定堕胎条款与代孕者身体自主权的冲突，属法律—伦理议题，无实证数据；如后续有判例或政策变动可再跟进。",
+  "[4] NEJM 观点文章，指出国际医学毕业生进入美国医疗队伍的培训与执业通道存在政策脆弱性；关注后续签证与住院医师匹配政策的具体调整。",
+  "[3] NEJM 临床影像病例（胆囊积水），为单例教学性报告，方法学增量有限，仅作临床参考。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 198,
+   "dup_in_run": 0,
+   "already_seen": 161,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 31,
+   "unique": 4,
+   "candidates": 4
+  },
+  "hot": {
+   "fetched": 59,
+   "dup_in_run": 0,
+   "already_seen": 59,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 115,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 107,
+   "unique": 8,
+   "candidates": 8
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 6,
+   "dup_in_run": 0,
+   "already_seen": 5,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 4,
+   "kept": 4,
+   "elapsed_s": 0.65,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "parse_error",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.13,
+   "error": "Server error '503 Backend is unhealthy' for url 'https://www.nature.com/nature.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.09,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.15,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.34,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.39,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 7.46,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 5.44,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 3.91,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 5.49,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 7.2,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 7.01,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.59,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 6,
+   "elapsed_s": 1.17,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.19,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.05,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.31,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.17,
+   "error": ""
+  }
+ ]
+}
