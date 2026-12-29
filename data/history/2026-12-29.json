@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29 11:48 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以材料与器件、量子物性、生命机制三类为主。值得关注的有：镍基普鲁士蓝类似物首次实现全镍金属位点的三维骨架，质子传导优于既有同类材料；莫尔量子材料中轨道磁化率符号可被集体电子重排反转，挑战了长期理论假设；单钙离子荧光传感用于无液氦超导磁体的磁场稳定性表征。生命科学方面，KLF17 被鉴定为人类早期胚胎基因网络激活的关键开关，RNA 聚合酶 III 停滞后的恢复过程首次被高分辨重建，肠道细菌 DNA 记录技术实现了仅凭粪便回溯肠道事件。另有南极冰芯气泡显示过去升温中温度峰值领先 CO₂ 峰值约 500 年，以及有序金纳米颗粒单层超晶格实现大面积均匀等离激元场增强。",
+ "items": [
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+   "headline_zh": "全镍位点普鲁士蓝类似物首次合成，质子传导优于既有同类材料",
+   "summary_zh": "九州大学团队合成了首个三维骨架中所有金属位点均为镍离子的普鲁士蓝类似物（PBA），这种结构此前被认为不可能存在。含钠样品在实验室测试中让质子通过的能力超过此前报道的任何 PBA。",
+   "why_it_matters_zh": "PBA 是燃料电池等能源技术中固态电解质的候选材料，长期受限于金属位点组合的可行性假设。全镍骨架把一类被排除的结构纳入可选范围，并给出了目前最高的质子传导表现，为电解质筛选提供了新的结构起点。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "普鲁士蓝类似物",
+    "质子传导",
+    "固态电解质",
+    "镍"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "news",
+     "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+     "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T19:30:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    2
+   ],
+   "title_en": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+   "headline_zh": "集体电子重排可反转莫尔量子材料的轨道磁化率符号",
+   "summary_zh": "香港城市大学李潇团队发现，对原子级厚度的莫尔量子材料施加弱磁场时，其磁响应方向可与常规简化理论的预言完全相反；机制是特定条件下集体电子重排使轨道磁化率变号。",
+   "why_it_matters_zh": "该结果推翻了领域内一项长期理论假设，并为解读未来纳米尺度磁成像实验提供了框架——此前按简化理论判读的磁响应符号可能需要重新解释。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "莫尔材料",
+    "轨道磁化率",
+    "电子关联",
+    "磁成像"
+   ],
+   "records": [
+    {
+     "ref": 2,
+     "channel": "news",
+     "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+     "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T19:10:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+   "headline_zh": "单钙离子荧光用作传感器，表征无液氦 7 特斯拉超导磁体的磁场稳定性",
+   "summary_zh": "格拉纳达大学团队将单个钙离子囚禁在 Penning 阱中，用激光冷却并收集其发射的光子，通过荧光测量离子的运动频率，进而追踪 7 特斯拉无液氦超导磁体的磁场变化。",
+   "why_it_matters_zh": "无液氦磁体正在替代传统低温磁体，但其磁场稳定性缺少便捷的表征手段。单离子传感把原子级精度的磁场探测带到实际磁体现场，为这类磁体的性能评估提供了可操作方案。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "离子阱",
+    "Penning 阱",
+    "超导磁体",
+    "磁场传感"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "news",
+     "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+     "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T19:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Researchers identify protein switch in early human embryonic development",
+   "headline_zh": "KLF17 被鉴定为人类胚胎早期发育的基因网络开关",
+   "summary_zh": "中科院动物所郭帆团队与安徽医科大学附属第一医院梁丹、曹云霞团队合作发现，KLF17 帮助人类胚胎激活早期发育所需的基因网络。降低 KLF17 水平后，最初几次细胞分裂正常进行，但很少有胚胎能发育到八细胞期之后。研究发表于 Developmental Cell。",
+   "why_it_matters_zh": "人类胚胎八细胞期前后的发育阻滞是辅助生殖中的关键失败节点。该工作把 KLF17 定位为这一阶段基因激活的必需因子，为理解胚胎发育停滞提供了具体分子候选。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "KLF17",
+    "人类胚胎",
+    "合子基因组激活",
+    "八细胞期"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "news",
+     "title": "Researchers identify protein switch in early human embryonic development",
+     "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T16:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
+   "headline_zh": "RNA 聚合酶 III 停滞后的恢复过程首次被高分辨逐步重建",
+   "summary_zh": "CIB-CSIC 团队首次以高分辨率逐步重建了 RNA 聚合酶 III 在转录 DNA 遗传信息过程中发生停滞后的恢复过程。研究发表于 Nature Communications。",
+   "why_it_matters_zh": "RNA 聚合酶 III 负责转录细胞功能必需的 RNA，其停滞与恢复此前缺少结构层面的过程描述。逐步重建使停滞—恢复的中间状态变得可见，为分析该酶在转录障碍下的行为提供了直接依据。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "RNA 聚合酶 III",
+    "转录停滞",
+    "高分辨重建"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "news",
+     "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
+     "url": "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T17:40:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "New technology enables gut bacteria to record environmental changes in their DNA",
+   "headline_zh": "肠道细菌 DNA 记录技术：仅凭粪便样本即可回溯肠道内事件",
+   "summary_zh": "KAIST 宋善任（Sung Sun Yim）团队与哥伦比亚大学 Harris H. Wang 团队合作，开发出让肠道细菌把对饮食成分和时间变化的响应直接写入 DNA 的技术。小鼠实验中，研究者仅用粪便样本就重建了肠道内过去发生的事件。研究发表于 Nature Chemical Biology。",
+   "why_it_matters_zh": "肠道菌群研究长期依赖终点采样，难以获得时间维度信息。该技术把细菌自身变成记录介质，使个性化营养研究和疾病早期信号的纵向追踪在仅需粪便样本的条件下成为可能。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "肠道细菌",
+    "DNA 记录",
+    "粪便采样",
+    "纵向追踪"
+   ],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "news",
+     "title": "New technology enables gut bacteria to record environmental changes in their DNA",
+     "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T17:00:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+   "headline_zh": "南极冰芯气泡显示：过去升温中温度峰值领先 CO₂ 峰值约 500 年",
+   "summary_zh": "CNRS 领导的研究利用南极冰芯气泡重建过去大冰消期的温度与 CO₂ 记录，发现南极温度峰值与大气 CO₂ 浓度峰值之间相隔约 500 年。研究者认为这表明自然碳库在初始升温后持续响应了数个世纪。两项研究同日在 Nature Communications 发表。",
+   "why_it_matters_zh": "该结果给出了自然碳库对升温的响应时间尺度，同时研究者明确指出这并不质疑 CO₂ 在当今人为升温中的作用——它补充的是碳循环反馈的滞后时间信息，而非归因结论。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "冰芯气泡",
+    "CO₂",
+    "冰消期",
+    "碳循环滞后"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "news",
+     "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+     "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T19:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+   "headline_zh": "超小金纳米颗粒组装成有序单层超晶格，实现大面积均匀等离激元场增强",
+   "summary_zh": "中科院合肥物质科学研究院杨良保团队将超小金纳米颗粒组装为有序单层超晶格，实现了大面积、空间均匀的表面等离激元场增强。研究发表于 Nano Letters。",
+   "why_it_matters_zh": "等离激元增强通常集中在孤立热点，空间不均匀限制了定量测量与大面积应用。有序超晶格把增强效应铺展到更大范围且更均匀，为需要一致信号的光学检测提供了材料方案。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "金纳米颗粒",
+    "超晶格",
+    "表面等离激元",
+    "场增强均匀性"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "news",
+     "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+     "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T23:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+   "headline_zh": "酵母线粒体 tRNA 修饰全景图揭示代谢物限制与热胁迫下的选择性变化",
+   "summary_zh": "东京大学 Xiao Yao 与铃木勉（Tsutomu Suzuki）团队绘制了出芽酵母线粒体转运 RNA（tRNA）化学修饰的完整图谱，发现这些修饰在代谢物供应受限和热胁迫下发生选择性改变。研究发表于 Nature Communications。",
+   "why_it_matters_zh": "线粒体 tRNA 修饰此前缺少完整清单，难以判断哪些修饰具有调控作用。全景图把修饰变化与具体胁迫条件对应起来，为研究线粒体翻译如何响应环境压力提供了参照集。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "tRNA 修饰",
+    "线粒体",
+    "酵母",
+    "胁迫响应"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "news",
+     "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+     "url": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T18:20:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    34
+   ],
+   "title_en": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+   "headline_zh": "细胞膜脂质加速 GABAA 受体响应，助力神经活动抑制",
+   "summary_zh": "大阪大学与爱媛大学、近畿大学、杜塞尔多夫海因里希·海涅大学合作发现，一种膜脂帮助某类 GABAA 受体更快响应抑制性递质 GABA。研究发表于 Nature Communications。",
+   "why_it_matters_zh": "GABA 能抑制是神经活动的刹车，受体响应速度直接影响抑制的时效性。该发现把膜脂组成与抑制性受体的动力学联系起来，提示脂质环境是调控神经抑制强度的一个此前未被充分注意的变量。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "GABAA 受体",
+    "膜脂",
+    "GABA",
+    "抑制性传递"
+   ],
+   "records": [
+    {
+     "ref": 34,
+     "channel": "news",
+     "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+     "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-28T16:20:04+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "refs [26]：JWST 首次在红外波段探测到一类此前未在太空识别的碳基分子，涉及恒星生命周期化学；候选材料未给出分子类别与具体观测结论，待原文确认后评估。",
+  "refs [35]：波状暗物质在遥远天体光线中留下引力透镜特征的模拟工作；候选材料仅有概述，缺少模拟尺度与可检验性细节。",
+  "refs [37]：中国西南洞穴发现首个丹尼索瓦人前臂骨及另外四件化石，兼具尼安德特人与现代人特征；候选材料未标明发表渠道。",
+  "refs [27]：小样本研究发现部分家用涂料在干燥过程中释放含氟空气污染物，涉及 PFAS；样本量小，结论外推需谨慎。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 198,
+   "dup_in_run": 0,
+   "already_seen": 161,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 35,
+   "unique": 0,
+   "candidates": 0
+  },
+  "hot": {
+   "fetched": 59,
+   "dup_in_run": 0,
+   "already_seen": 59,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 115,
+   "dup_in_run": 0,
+   "already_seen": 1,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 77,
+   "unique": 37,
+   "candidates": 37
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 6,
+   "dup_in_run": 0,
+   "already_seen": 5,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 4,
+   "kept": 4,
+   "elapsed_s": 0.68,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "parse_error",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.2,
+   "error": "Server error '503 Backend is unhealthy' for url 'https://www.nature.com/nature.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.36,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.49,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.27,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.33,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 9.59,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 10.8,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 41,
+   "kept": 41,
+   "elapsed_s": 5.91,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.99,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 7.01,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.69,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.44,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 6,
+   "elapsed_s": 0.92,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.18,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.09,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.38,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.15,
+   "error": ""
+  }
+ ]
+}
