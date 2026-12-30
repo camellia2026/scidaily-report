@@ -1,0 +1,711 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30 09:59 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以科学媒体来源为主，顶刊通道多为医学评论与指南摘要，原创性有限。值得关注的方向包括：AI 在岩石三维建模与玉米病虫害识别中的落地、光脉冲无磁场操控电子自旋、阿波罗月岩对地球水来源理论的挑战、缅甸地震首次拍到断层沿曲面滑动的影像，以及黑猩猩群落分裂为敌对群体这一罕见的社会行为事件。另有若干环境与材料类工作（航空排放的平流层硫足迹、土壤有机碳组成、纳米塑料 4D 偏振全息成像、海浪发电兼顾护滩）具备一定信息量。",
+ "items": [
+  {
+   "refs": [
+    8
+   ],
+   "title_en": "New AI method turns rock scans into 3D models with less manual work",
+   "headline_zh": "无监督学习把岩心扫描直接变成三维数字模型，渗透率估计误差降约四倍",
+   "summary_zh": "Skoltech 团队用无监督学习训练神经网络，为与井径尺度相当的岩段构建完整三维数字模型。此前必须依赖昂贵的人工标注，现在只在最后一步、且只需少量数据即可完成。与全监督方案相比，岩石渗透率估计误差降低约四倍。",
+   "why_it_matters_zh": "岩心数字化长期受制于专家标注成本，无监督路线把标注需求压到末端少量数据，使井场尺度的常规岩心扫描具备批量建模的可行性，并直接改善渗透率这一关键储层参数的估计精度。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "无监督学习",
+    "岩心数字化",
+    "渗透率",
+    "油气储层"
+   ],
+   "records": [
+    {
+     "ref": 8,
+     "channel": "news",
+     "title": "New AI method turns rock scans into 3D models with less manual work",
+     "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T23:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+   "headline_zh": "光脉冲在无磁场条件下翻转电子自旋取向，时间尺度达皮秒以下",
+   "summary_zh": "雷根斯堡大学 Rupert Huber 团队在一种本身非磁性的材料中，用光选择性开启和关闭磁学性质，实现了对电子自旋取向的操控，过程发生在万亿分之一秒的一小部分时间内。",
+   "why_it_matters_zh": "传统自旋操控依赖外加磁场，速度受限于磁动力学。若光脉冲可在非磁性材料中直接写入和擦除自旋取向，超快光控磁性器件的写入速度与材料选择范围都将被重新界定。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "自旋操控",
+    "超快光学",
+    "非磁性材料",
+    "光致磁性"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "news",
+     "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+     "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T16:00:10+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    39
+   ],
+   "title_en": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+   "headline_zh": "阿波罗月岩表明：过去 40 亿年的富水陨石不足以提供地球大部分水",
+   "summary_zh": "对阿波罗任务带回的月岩分析显示，过去 40 亿年间到达的富水陨石无法解释地球水的主体来源。这一结果对长期流行的地球海洋起源理论构成挑战，并为地球宜居性形成过程提供新线索。",
+   "why_it_matters_zh": "地球水的来源直接关系到宜居性何时、以何种方式建立。若富水陨石不是主供体，则需重新评估早期地球自身的水保留机制或更早期的含水物质输入路径，月岩这一“现成档案”的价值也被重新确认。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "阿波罗月岩",
+    "地球水起源",
+    "富水陨石",
+    "宜居性"
+   ],
+   "records": [
+    {
+     "ref": 39,
+     "channel": "news",
+     "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T15:52:13+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    44
+   ],
+   "title_en": "The Earth didn’t just crack, it curved. And it was caught on camera",
+   "headline_zh": "缅甸 2025 年地震影像首次拍到断层沿曲面滑动",
+   "summary_zh": "研究人员分析缅甸 2025 年地震的影像资料，获得了地震断层可沿弯曲路径滑动的首个视觉证据，证实了一项长期存在的地质学理论。",
+   "why_it_matters_zh": "断层几何形态是地震破裂模拟的关键输入。曲面滑动从理论推测变为直接观测，意味着现有基于平面断层的破裂模型与未来地震风险评估需要修正。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "断层滑动",
+    "地震破裂",
+    "缅甸地震",
+    "地震风险"
+   ],
+   "records": [
+    {
+     "ref": 44,
+     "channel": "news",
+     "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T12:31:37+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    45
+   ],
+   "title_en": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+   "headline_zh": "世界最大野生黑猩猩群落分裂为敌对群体，出现多年致命攻击",
+   "summary_zh": "已知最大的野生黑猩猩群落分裂成两个对立群体，随后数年中对昔日同伴发动致命攻击。这一极其罕见的事件为研究社会极化、集体暴力和人类战争的起源提供了新线索。",
+   "why_it_matters_zh": "群落内部分裂并演变为持续性致命冲突，在野生灵长类中极少被完整记录。该案例把“群体认同瓦解—暴力升级”的过程置于可观测的时间序列中，为人类社会极化与战争起源的演化假说提供了对照材料。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "黑猩猩",
+    "群体分裂",
+    "集体暴力",
+    "社会极化"
+   ],
+   "records": [
+    {
+     "ref": 45,
+     "channel": "news",
+     "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T06:46:46+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    17
+   ],
+   "title_en": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+   "headline_zh": "十年机载观测显示：航空排放的硫在下平流层累积，浓度达其他区域五倍以上",
+   "summary_zh": "一项基于十年机载测量数据的研究发现，标准喷气燃料燃烧产生的二氧化硫在北极下平流层累积，浓度超过平流层其他区域通常水平的五倍以上，正在改变下平流层化学。",
+   "why_it_matters_zh": "平流层硫与气溶胶直接参与臭氧化学和辐射平衡。商业航空的硫足迹被量化到具体浓度倍数，为评估航空对臭氧层与气候的影响提供了观测约束，也把航空燃料硫含量标准推入讨论范围。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "航空排放",
+    "平流层",
+    "二氧化硫",
+    "臭氧层"
+   ],
+   "records": [
+    {
+     "ref": 17,
+     "channel": "news",
+     "title": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+     "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T16:20:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    12
+   ],
+   "title_en": "Climate warming reshapes soil organic carbon composition, global study finds",
+   "headline_zh": "全球增温实验综合：土壤有机碳组成改变可先于总量变化出现",
+   "summary_zh": "一项发表于 PNAS 的全球野外增温实验综合研究发现，气候变暖会改变土壤有机碳的组成，即使总碳储量的变化相对较小。",
+   "why_it_matters_zh": "以总碳储量为核心的土壤碳监测可能掩盖早期的组成变化。若组成改变先于总量变化出现，则碳循环模型与土壤碳汇评估需要引入组分层面的指标，而非仅依赖储量。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "土壤有机碳",
+    "增温实验",
+    "碳循环",
+    "PNAS"
+   ],
+   "records": [
+    {
+     "ref": 12,
+     "channel": "news",
+     "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+     "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T21:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    16
+   ],
+   "title_en": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+   "headline_zh": "香港大学团队开发 4D 偏振全息成像显微镜，用于纳米塑料生态风险评估",
+   "summary_zh": "香港大学 Edmund Lam 团队开发了偏振全息成像显微镜（PHIM），这是一个四维成像平台，用于重新界定纳米塑料生态风险的评估方式。成果发表于 Advanced Science。",
+   "why_it_matters_zh": "纳米塑料的生态风险评价受限于难以在真实介质中对其做多维表征。4D 偏振全息把偏振维度纳入成像，为在复杂环境样品中识别与追踪纳米塑料提供了新的观测手段。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "偏振全息",
+    "纳米塑料",
+    "4D 成像",
+    "生态风险"
+   ],
+   "records": [
+    {
+     "ref": 16,
+     "channel": "news",
+     "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+     "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T17:00:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "AI model spots maize leaf diseases and pests from field photos",
+   "headline_zh": "单一 AI 模型 PlantDefender 同时识别玉米叶部病害与虫害",
+   "summary_zh": "卡西姆大学与两所巴基斯坦合作院校的研究者测试了名为 PlantDefender 的单一 AI 架构，同时处理玉米叶部病害与虫害识别两个问题。玉米叶片上的病斑条纹彼此相似，害虫在植株背景中也难以分辨。",
+   "why_it_matters_zh": "田间诊断通常需要分别建模病害与虫害。用单一架构同时覆盖两类目标，若能保持精度，可降低部署与维护成本，更适合资源有限的田间场景。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "玉米",
+    "病虫害识别",
+    "PlantDefender",
+    "田间图像"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "news",
+     "title": "AI model spots maize leaf diseases and pests from field photos",
+     "url": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T16:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+   "headline_zh": "用立方星 GNSS 数据反演热层对太阳极紫外与地磁暴的响应",
+   "summary_zh": "Science Tokyo 的研究者分析超小型立方星 NinjaSat 的 GNSS 测量数据，揭示了热层对太阳极紫外辐射和极端地磁暴的不同响应，提出用常规卫星导航数据监测高层大气以改进空间天气监测。",
+   "why_it_matters_zh": "热层密度变化直接决定低轨卫星阻力与轨道寿命。把现成 GNSS 数据转为热层监测源，可在不新增专用载荷的前提下加密空间天气观测。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "GNSS",
+    "热层",
+    "空间天气",
+    "立方星"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "news",
+     "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+     "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T15:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
+   "headline_zh": "离岸波浪发电装置或可兼顾发电与海滩保沙",
+   "summary_zh": "报道讨论离岸波浪能装置在发电之外对近岸泥沙输运的影响：海浪持续重塑澳大利亚海岸，侵蚀部分海滩、堆积其他海滩；在海平面上升背景下，到 2100 年全球可能失去一半沙滩。",
+   "why_it_matters_zh": "把波浪能装置从单纯的发电设施重新审视为其对近岸泥沙动力学的干预手段，若成立，则海岸防护与可再生能源可在同一工程中协同，改变两类项目的选址与评估逻辑。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "波浪能",
+    "海岸侵蚀",
+    "泥沙输运",
+    "海平面上升"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
+     "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T14:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    36
+   ],
+   "title_en": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+   "headline_zh": "实验室研究：赤藓糖醇或损伤血管功能并削弱溶栓能力",
+   "summary_zh": "新的实验室研究提示，广泛使用的代糖赤藓糖醇可能通过干扰血管功能和削弱机体自然溶解血栓的能力而增加卒中风险。研究者在人源细胞中观察到这些变化，暴露量相当于仅饮用一份无糖饮料。",
+   "why_it_matters_zh": "赤藓糖醇被广泛用于无糖食品。若相当于一份无糖饮料的暴露量即可在人源细胞中引起血管与纤溶相关改变，则代糖安全性评价需要纳入心血管终点，而不仅是代谢指标。需注意这是实验室研究，尚不能直接推及人群。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "赤藓糖醇",
+    "代糖",
+    "卒中风险",
+    "血管功能",
+    "实验室研究"
+   ],
+   "records": [
+    {
+     "ref": 36,
+     "channel": "news",
+     "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T16:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    43
+   ],
+   "title_en": "Velociraptor was hiding three new dinosaur species in plain sight",
+   "headline_zh": "新鉴定方法显示：原归为单一物种的伶盗龙化石实为四个物种",
+   "summary_zh": "一种新的化石物种鉴定方法显示，此前被归为单一伶盗龙物种的化石实际上代表四个不同物种，提示恐龙多样性可能被严重低估，其他物种可能同样“藏在明处”。",
+   "why_it_matters_zh": "物种划分直接决定多样性统计与古生态重建。若形态相近的化石长期被合并，则基于现有分类的恐龙多样性曲线与演化速率估计都需要重估。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "伶盗龙",
+    "物种鉴定",
+    "恐龙多样性",
+    "化石"
+   ],
+   "records": [
+    {
+     "ref": 43,
+     "channel": "news",
+     "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T15:02:37+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    14
+   ],
+   "title_en": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+   "headline_zh": "僵尸真菌能让死蚁在植物上附着至少 10 个月，形成“墓地”",
+   "summary_zh": "科学家发现，启发《最后生还者》的僵尸真菌可让死亡蚂蚁附着在植物上至少 10 个月。这些异常持久的尸体常形成“墓地”，可能使真菌暴发看起来比实际更广泛。",
+   "why_it_matters_zh": "野外调查通常以感染尸体数量估计真菌流行程度。若尸体可留存近一年，则基于尸体计数的流行率会被系统性高估，采样与监测设计需要相应调整。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "僵尸真菌",
+    "蚂蚁",
+    "流行率估计",
+    "行为操控"
+   ],
+   "records": [
+    {
+     "ref": 14,
+     "channel": "news",
+     "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T23:18:10+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    40
+   ],
+   "title_en": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
+   "headline_zh": "麻疯树 JcmiR156 调控株型与种子产量",
+   "summary_zh": "麻疯树是雌雄同株的木本多年生植物，具有能源作物潜力，但营养生长过旺、花序少、雌花比例低限制了种子产量。研究揭示了 microRNA 156（JcmiR156）在该物种株型与种子发育调控中的作用，此前其在麻疯树中的功能尚不清楚。",
+   "why_it_matters_zh": "麻疯树作为生物柴油原料的瓶颈在产量而非适应性。明确 miR156 这一年龄依赖调控因子的功能，为通过株型改良提高雌花比例与种子产量提供了具体靶点。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "麻疯树",
+    "miR156",
+    "株型",
+    "种子产量",
+    "生物柴油"
+   ],
+   "records": [
+    {
+     "ref": 40,
+     "channel": "news",
+     "title": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
+     "url": "https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-29T12:40:04+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    5
+   ],
+   "title_en": "Acute Pulmonary Embolism Evaluation and Treatment",
+   "headline_zh": "JAMA 临床指南摘要：2026 年 ACC/AHA 急性肺栓塞评估与管理指南",
+   "summary_zh": "该 JAMA Clinical Guidelines Synopsis 对 2026 年美国心脏病学会/美国心脏协会关于成人急性肺栓塞评估与管理的指南进行了摘要。",
+   "why_it_matters_zh": "为临床读者提供 2026 版 ACC/AHA 急性肺栓塞指南的浓缩要点，便于快速对照评估与治疗路径。本条为指南摘要而非原创研究。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "肺栓塞",
+    "临床指南",
+    "ACC/AHA",
+    "JAMA"
+   ],
+   "records": [
+    {
+     "ref": 5,
+     "channel": "paper",
+     "title": "Acute Pulmonary Embolism Evaluation and Treatment",
+     "url": "https://doi.org/10.1001/jama.2026.23660",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.23660",
+     "published": "2026-12-28T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "赤藓糖醇的血管与纤溶相关发现（ref 36）来自实验室人源细胞实验，暴露量相当于一份无糖饮料；需等待人群研究验证后方可形成膳食建议。",
+  "无监督岩心三维建模（ref 8）目前报道于与井径尺度相当的岩段，向全井段与不同岩性推广的效果尚不明确。",
+  "曲面断层滑动的证据（ref 44）来自单次地震的影像分析，其对破裂模拟与地震危险性评估的定量影响有待后续建模检验。",
+  "JAMA 关于持续性房颤肺静脉隔离加后壁隔离的评论与回复（refs 2、4、6、7）共出现多条重复条目，内容为学术讨论而非新研究，暂不单独报告。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 222,
+   "dup_in_run": 0,
+   "already_seen": 161,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 52,
+   "unique": 7,
+   "candidates": 7
+  },
+  "hot": {
+   "fetched": 59,
+   "dup_in_run": 0,
+   "already_seen": 59,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "news": {
+   "fetched": 169,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 131,
+   "unique": 38,
+   "candidates": 38
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 6,
+   "dup_in_run": 0,
+   "already_seen": 5,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 6,
+   "kept": 6,
+   "elapsed_s": 0.41,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.13,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.31,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.28,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.16,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.29,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 2,
+   "kept": 0,
+   "elapsed_s": 0.73,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.2,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 8.52,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 42,
+   "kept": 42,
+   "elapsed_s": 5.8,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 8.06,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 6.19,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 2.93,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.93,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 6,
+   "elapsed_s": 0.44,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.1,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.08,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.2,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.15,
+   "error": ""
+  }
+ ]
+}
