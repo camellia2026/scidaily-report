@@ -1,0 +1,797 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01 09:58 CST",
+ "backend": "deepseek",
+ "sent": true,
+ "window_hours": {
+  "news": 24.0,
+  "paper": 72.0
+ },
+ "overview_zh": "今日候选以医学顶刊条目为主，但多数为患者科普页、评论与病例报告，真正具备方法学或临床转化价值的原创研究有限；其中 ROS1 融合阳性非小细胞肺癌的新药 Zidesamtinib 结果最值得关注。基础科学方面，太阳中微子在氩上的吸收首次获得实验证据，以及冷冻合金中「无底」沟槽的新模型，是两项方法上有明确推进的工作。另有若干科学媒体报道涉及衰老细胞标志物、植物合成抗癌化合物与早期宇宙星系观测，但均缺少可核验的定量细节，需回溯原文。",
+ "items": [
+  {
+   "refs": [
+    1
+   ],
+   "title_en": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+   "headline_zh": "AlphaProof：用强化学习在 Lean 中自动搜索形式化证明，首次达到 IMO 奖牌水平",
+   "summary_zh": "作者提出 AlphaProof，一个受 AlphaZero 启发的智能体，在 Lean 形式化环境中通过强化学习训练寻找证明，训练数据是数百万道自动形式化的问题。针对最难题目，它在推理阶段使用 test-time RL，即现场生成并学习数百万个相关变体问题，以实现针对具体题目的深度适配。在 2024 年国际数学奥林匹克中，以 AlphaProof 为核心的系统解出了 5 道非几何题中的 3 道，包括全场最难的一题；与 AlphaGeometry 2 结合后，在耗费多日计算的情况下取得相当于银牌的成绩。作者称这是 AI 系统首次达到奖牌级表现。",
+   "why_it_matters_zh": "关键变化在于把「可验证的正确性」引入推理训练：Lean 提供形式化验证，RL 提供规模化学习信号，二者结合使系统不必依赖人类解题数据。test-time RL 这一在推理时针对单题生成变体并学习的做法，为「用算力换单题深度」提供了可复用的范式；多日计算换来的成绩也说明当前瓶颈在推理预算而非模型规模。",
+   "discipline": "综合",
+   "importance": 5,
+   "tags": [
+    "强化学习",
+    "形式化验证",
+    "Lean",
+    "数学推理",
+    "Nature"
+   ],
+   "records": [
+    {
+     "ref": 1,
+     "channel": "hot",
+     "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+     "url": "https://doi.org/10.1038/s41586-025-09833-y",
+     "journal": "Nature",
+     "tier": "T0",
+     "doi": "10.1038/s41586-025-09833-y",
+     "published": "2025-11-12T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    6
+   ],
+   "title_en": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+   "headline_zh": "Zidesamtinib 用于经治 ROS1 融合阳性非小细胞肺癌",
+   "summary_zh": "候选材料仅提供标题与期刊信息，未给出研究设计、样本量、缓解率或安全性数据，具体结果无法从现有材料判断。",
+   "why_it_matters_zh": "ROS1 融合阳性 NSCLC 在靶向治疗后出现耐药是临床难点，该文发表于 NEJM，属于该适应证的新药临床证据；但本条目材料不足以说明它相对现有疗法的具体增益，需查阅原文确认。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "ROS1",
+    "非小细胞肺癌",
+    "靶向治疗",
+    "NEJM"
+   ],
+   "records": [
+    {
+     "ref": 6,
+     "channel": "paper",
+     "title": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+     "url": "https://doi.org/10.1056/nejmoa2511031",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmoa2511031",
+     "published": "2026-12-30T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    26
+   ],
+   "title_en": "Experiment finds first evidence of solar neutrino absorption on argon",
+   "headline_zh": "实验首次给出太阳中微子在氩上被吸收的证据",
+   "summary_zh": "报道称，中微子不带电、与物质相互作用极弱，太阳聚变产生大量中微子但探测其相互作用需要高灵敏度装置；该实验报告了太阳中微子在氩上吸收的首个证据。材料未给出探测器名称、统计显著性或截面数值。",
+   "why_it_matters_zh": "此前太阳中微子探测主要依赖散射类过程，吸收道若被证实，意味着多了一条对中微子能谱与通量敏感的观测通道，对低能太阳中微子测量和探测器靶材选择都有直接影响。",
+   "discipline": "综合",
+   "importance": 4,
+   "tags": [
+    "中微子",
+    "氩",
+    "太阳中微子",
+    "实验物理"
+   ],
+   "records": [
+    {
+     "ref": 26,
+     "channel": "news",
+     "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+     "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T14:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    27
+   ],
+   "title_en": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+   "headline_zh": "新模型描述凝固合金中「看不到底」的沟槽如何形成",
+   "summary_zh": "熔融合金凝固时，固液界面会失稳分裂成成排的「指状」结构，指间夹着充满液体的窄沟槽；在透明合金实验中这些沟槽深到显微镜也无法分辨其末端，其形成机制长期未解。该工作提出新模型来追踪这类「无底」沟槽的演化。材料未给出模型的具体形式与验证结果。",
+   "why_it_matters_zh": "沟槽深度直接关系到凝固组织的偏析与缺陷预测，而实验手段已触及观测极限；若能由模型而非直接成像来确定沟槽行为，凝固过程的可预测区间将不再受显微观测能力限制。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "凝固",
+    "固液界面",
+    "合金",
+    "模型"
+   ],
+   "records": [
+    {
+     "ref": 27,
+     "channel": "news",
+     "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+     "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T13:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    30
+   ],
+   "title_en": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+   "headline_zh": "宇宙黎明期的大质量星系把近一半恒星形成放在外环上",
+   "summary_zh": "JWST 对 RUBIES-166691 的观测显示，这个处于宇宙约 15 亿年时、被尘埃遮蔽的大质量星系，质量主要集中在中心，但近一半的正在进行的恒星形成发生在延展的外围环状结构中。该论文于 12 月 18 日发布在 arXiv 预印本服务器，尚未经过同行评审。",
+   "why_it_matters_zh": "早期大质量星系通常被假定为核区主导的集中式增长，外环贡献近半恒星形成提示存在延展的、可能由并合或吸积驱动的增长模式，这对解释早期宇宙中大质量星系的快速组装提出了新的形态学约束。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "JWST",
+    "高红移星系",
+    "恒星形成",
+    "预印本"
+   ],
+   "records": [
+    {
+     "ref": 30,
+     "channel": "news",
+     "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+     "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T12:20:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    28
+   ],
+   "title_en": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+   "headline_zh": "稀有 DNA 分子被用于识别衰老相关的「僵尸细胞」",
+   "summary_zh": "报道称研究者发现了一类稀有 DNA 分子，能够标记与衰老及多种疾病相关的、难以捕捉的「僵尸细胞」；该突破在小鼠细胞中完成，作者认为可能为在人体中选择性清除这类细胞铺路。材料未说明分子类型、标记机制或清除实验的结果。",
+   "why_it_matters_zh": "衰老细胞清除疗法的核心障碍是缺少可靠的体内识别标志，若这类 DNA 分子能作为特异性标记，将直接影响清除药物的靶向性与脱靶评估方式。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "衰老细胞",
+    "DNA",
+    "小鼠",
+    "标志物"
+   ],
+   "records": [
+    {
+     "ref": 28,
+     "channel": "news",
+     "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T04:05:50+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    32
+   ],
+   "title_en": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+   "headline_zh": "植物合成稀有抗癌化合物 mitraphylline 的途径被解析",
+   "summary_zh": "研究者解析了植物如何生成 mitraphylline 这一稀有化合物，该化合物具有抗癌与抗炎活性。报道称这一发现可能使长期难以获取的天然产物实现可持续生产。材料未给出涉及的酶、基因或异源表达验证结果。",
+   "why_it_matters_zh": "稀有天然产物的供应瓶颈通常在于植物提取量低；通路解析是把这类分子从「只能提取」转为「可异源合成」的前提，也为后续结构改造提供酶学工具。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "生物合成",
+    "天然产物",
+    "抗癌",
+    "植物"
+   ],
+   "records": [
+    {
+     "ref": 32,
+     "channel": "news",
+     "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T10:27:35+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    34
+   ],
+   "title_en": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+   "headline_zh": "年轻恒星的紫外辐射驱动爆发性外流，或解释 JWST 发现的异常明亮早期星系",
+   "summary_zh": "报道提出，年轻恒星发出的强紫外辐射会产生爆发性星风，吹散遮挡气体与尘埃，从而露出原本被遮蔽的恒星，用以解释 JWST 在早期宇宙中发现大量异常明亮星系的现象。材料未给出模拟或观测证据的具体形式。",
+   "why_it_matters_zh": "若尘埃清除机制成立，则早期星系的亮度统计不能直接换算为恒星质量，需重新校正；这会影响对宇宙早期恒星形成率的推断。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "JWST",
+    "星风",
+    "尘埃",
+    "早期宇宙"
+   ],
+   "records": [
+    {
+     "ref": 34,
+     "channel": "news",
+     "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T07:19:32+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    29
+   ],
+   "title_en": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+   "headline_zh": "JWST 从超新星遗迹的化学指纹重建恒星爆炸前数小时的内部变化",
+   "summary_zh": "JWST 在超新星遗迹的散落物质中发现化学指纹，据此推断一颗大质量恒星在爆炸前数小时可能经历了剧烈的内部转变，从而在爆炸发生数百年后重建其最后时刻。材料未说明超新星编号与所测元素。",
+   "why_it_matters_zh": "超新星前身星最后阶段的内部结构通常无法直接观测，用遗迹元素丰度反推爆炸前状态，为核坍缩超新星的前身星模型提供了可检验的约束。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "JWST",
+    "超新星",
+    "核合成",
+    "前身星"
+   ],
+   "records": [
+    {
+     "ref": 29,
+     "channel": "news",
+     "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T15:38:52+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    24
+   ],
+   "title_en": "A cry of anger can sound like fear from one culture to another",
+   "headline_zh": "愤怒的喊声在跨文化听者耳中可能被误判为恐惧",
+   "summary_zh": "研究比较了恐惧与愤怒发声的识别：坦桑尼亚 Hadza 志愿者想象冲锋并发出愤怒喊声时，法国听者常把场景判断反了，有 62% 的情况下将其判为恐惧；而当法国志愿者扮演攻击者时，同一批听者犯同样错误的比例仅为 25%。",
+   "why_it_matters_zh": "结果说明情绪发声的跨文化识别并非对称——错误方向随发声者与听者的文化组合而变，这对「情绪韵律具有普遍识别性」的假设构成具体反例，也提示跨文化语音情绪识别系统的训练数据偏差风险。",
+   "discipline": "综合",
+   "importance": 3,
+   "tags": [
+    "情绪识别",
+    "跨文化",
+    "语音",
+    "Hadza"
+   ],
+   "records": [
+    {
+     "ref": 24,
+     "channel": "news",
+     "title": "A cry of anger can sound like fear from one culture to another",
+     "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T16:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    23
+   ],
+   "title_en": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+   "headline_zh": "半英寸厚的凝胶浸渍海绵使鸡蛋从四层楼高度坠落而不碎",
+   "summary_zh": "报道称，一种厚度不足半英寸的凝胶浸渍海绵在四层楼高度坠落的冲击下保护了鸡蛋。材料未给出材料组成、冲击测试条件或与现有缓冲材料的定量对比。",
+   "why_it_matters_zh": "若该厚度下的缓冲性能可复现，则对包装、运动护具与工装等对重量和体积敏感的防护场景有直接意义；但现有材料不足以判断其相对既有泡沫材料的优势幅度。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "缓冲材料",
+    "凝胶",
+    "冲击",
+    "包装"
+   ],
+   "records": [
+    {
+     "ref": 23,
+     "channel": "news",
+     "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+     "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T17:20:03+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    21
+   ],
+   "title_en": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+   "headline_zh": "分子图谱揭示西非甜味蛋白如何「劫持」甜味受体",
+   "summary_zh": "报道介绍 thaumatin 这种由西非果实产生的甜味蛋白，按分子计其甜度是蔗糖的 10 万倍以上；研究给出分子层面的图谱，说明它如何作用于甜味感知的生物学过程。材料未说明所用结构解析手段与关键残基。",
+   "why_it_matters_zh": "甜味蛋白的受体作用方式若被精确描述，可为低热量甜味剂设计与甜味受体调控分子提供结构依据，而不必依赖糖类骨架。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "甜味蛋白",
+    "thaumatin",
+    "受体",
+    "分子结构"
+   ],
+   "records": [
+    {
+     "ref": 21,
+     "channel": "news",
+     "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+     "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T16:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    20
+   ],
+   "title_en": "Turning plants into efficient biofactories",
+   "headline_zh": "叶绿体基因工程：一次导入多个合成基因，把植物变成生物工厂",
+   "summary_zh": "报道指出叶绿体基因工程的一个主要优势是可将多个合成基因作为单一片段 DNA 一次性导入叶绿体，从而为把植物用作生物材料、高价值蛋白与药物的生产平台提供可能。材料未给出具体导入效率或表达量数据。",
+   "why_it_matters_zh": "多基因单片段导入绕开了核基因组转化中逐个整合的步骤，使代谢通路整体移植到叶绿体成为可行路径，对高价值蛋白与药用分子的植物生产有直接价值。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "叶绿体",
+    "基因工程",
+    "生物工厂",
+    "合成生物学"
+   ],
+   "records": [
+    {
+     "ref": 20,
+     "channel": "news",
+     "title": "Turning plants into efficient biofactories",
+     "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+     "journal": "Phys.org",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T18:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    31
+   ],
+   "title_en": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+   "headline_zh": "巴西一种地下生活的蛇形两栖动物被确认为新物种，标本自 1902 年起被误分类",
+   "summary_zh": "报道称，一种大部分时间生活在地下的蛇形两栖动物在巴西被鉴定为新物种；早在 1902 年其标本就被误归入另一物种，因此该物种在超过一个世纪里未被识别。",
+   "why_it_matters_zh": "长期被误分类的隐存种说明地下生活类群的馆藏标本仍需系统复核，这类修订会改变对分布范围与物种多样性的估计。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "新物种",
+    "两栖动物",
+    "隐存种",
+    "巴西"
+   ],
+   "records": [
+    {
+     "ref": 31,
+     "channel": "news",
+     "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T14:48:01+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    25
+   ],
+   "title_en": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "headline_zh": "亚马逊「原住民面包」曾被当作真菌，实为人类制作并储存于土中的面包",
+   "summary_zh": "报道称，此前被鉴定为真菌的亚马逊「原住民面包」实际上是面包，且看来由人类制作并储存在土壤中。材料未说明鉴定手段与年代证据。",
+   "why_it_matters_zh": "对考古遗存中「真菌」类鉴定的纠正，会改变对相关遗址食物加工与储存行为的解读，也提示形态学鉴定在考古材料中的误判风险。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "考古",
+    "面包",
+    "亚马逊",
+    "误鉴定"
+   ],
+   "records": [
+    {
+     "ref": 25,
+     "channel": "news",
+     "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+     "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+     "journal": "Ars Technica Science",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T13:00:55+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    33
+   ],
+   "title_en": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+   "headline_zh": "澳大利亚曾由形态奇特的鳄类主导五千万年，人类或参与其最后成员的消失",
+   "summary_zh": "报道称，澳大拉西亚曾由一类形态奇特的鳄类主导，其中包括巨型水生捕食者、岛屿矮化种与陆生猎手；化石与考古证据提示人类可能在最后幸存者的消失中起了作用。材料未给出具体年代或遗址证据。",
+   "why_it_matters_zh": "把人类活动与一个长期占据多种生态位的类群衰退联系起来，为评估人类到达对岛屿与大陆动物群的系统性影响提供了又一个案例。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "鳄类",
+    "灭绝",
+    "澳大利亚",
+    "人类影响"
+   ],
+   "records": [
+    {
+     "ref": 33,
+     "channel": "news",
+     "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+     "journal": "ScienceDaily",
+     "tier": "",
+     "doi": "",
+     "published": "2026-12-31T09:07:41+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    19
+   ],
+   "title_en": "Who Decides? Courts, Parents, and Severe Congenital Anomalies",
+   "headline_zh": "法院、父母与严重先天畸形：谁有权决定治疗",
+   "summary_zh": "该观点文章讨论在一名患左心发育不良综合征的新生儿被法院裁定必须接受维持生命治疗后，父母对严重先天畸形治疗选项的决定权限问题。",
+   "why_it_matters_zh": "它把临床决策权、司法介入与家庭自主权的边界放在具体判例下讨论，对儿科重症与新生儿伦理的临床实践规范有参考价值。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "医学伦理",
+    "儿科",
+    "司法",
+    "JAMA"
+   ],
+   "records": [
+    {
+     "ref": 19,
+     "channel": "paper",
+     "title": "Who Decides? Courts, Parents, and Severe Congenital Anomalies",
+     "url": "https://doi.org/10.1001/jama.2026.27280",
+     "journal": "JAMA",
+     "tier": "T0",
+     "doi": "10.1001/jama.2026.27280",
+     "published": "2026-12-30T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    3
+   ],
+   "title_en": "Medicare and Multicancer Screening Tests — Coverage before Proof?",
+   "headline_zh": "Medicare 与多癌种筛查检测：在证据之前先覆盖？",
+   "summary_zh": "该文讨论 Medicare 对多癌种筛查检测的覆盖决策是否走在疗效证据之前。材料未给出具体政策条款或数据。",
+   "why_it_matters_zh": "多癌种早筛产品的证据标准与支付准入顺序，会直接影响此类检测的临床采用路径与后续验证研究的可行性。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "多癌种筛查",
+    "Medicare",
+    "医保覆盖",
+    "NEJM"
+   ],
+   "records": [
+    {
+     "ref": 3,
+     "channel": "paper",
+     "title": "Medicare and Multicancer Screening Tests — Coverage before Proof?",
+     "url": "https://doi.org/10.1056/nejmp2613930",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmp2613930",
+     "published": "2026-12-30T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "refs": [
+    9
+   ],
+   "title_en": "Copper Deficiency Mimicking Myelodysplastic Neoplasm",
+   "headline_zh": "铜缺乏可模拟骨髓增生异常肿瘤",
+   "summary_zh": "该病例报告描述铜缺乏的表现与骨髓增生异常肿瘤相似。材料未提供患者特征、实验室数值或补充铜后的转归。",
+   "why_it_matters_zh": "提示在诊断骨髓增生异常肿瘤前需排除可逆的营养性病因，避免把可治疗的铜缺乏误判为克隆性髓系疾病。",
+   "discipline": "综合",
+   "importance": 2,
+   "tags": [
+    "铜缺乏",
+    "骨髓增生异常",
+    "鉴别诊断",
+    "NEJM"
+   ],
+   "records": [
+    {
+     "ref": 9,
+     "channel": "paper",
+     "title": "Copper Deficiency Mimicking Myelodysplastic Neoplasm",
+     "url": "https://doi.org/10.1056/nejmicm2609831",
+     "journal": "New England Journal of Medicine",
+     "tier": "T0",
+     "doi": "10.1056/nejmicm2609831",
+     "published": "2026-12-30T00:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "watchlist": [
+  "JAMA 上「Autonomous AI vs AI-Supported Physicians」出现多封通信及作者回复（refs 4、7、8、10、12、13、14、15、16），说明该主题正在形成公开争论；建议追踪其原始研究设计与通信中的具体分歧点。",
+  "RUBIES-166691 的外环恒星形成结果目前仅为 arXiv 预印本（12 月 18 日发布，ref 30），未经同行评审，需关注后续正式发表版本是否维持定量结论。",
+  "太阳中微子氩吸收的首个实验证据（ref 26）尚缺统计显著性与截面数值，建议等待正式论文核对。",
+  "「僵尸细胞」DNA 标志物（ref 28）目前仅在小鼠细胞中完成，向人体选择性清除疗法的转化路径尚不明确。"
+ ],
+ "grounding": {
+  "ok": true,
+  "problems": [],
+  "out_of_range": [],
+  "url_leaks": []
+ },
+ "stats": {
+  "paper": {
+   "fetched": 240,
+   "dup_in_run": 0,
+   "already_seen": 163,
+   "dropped_by_penalty": 2,
+   "dropped_by_window": 57,
+   "unique": 18,
+   "candidates": 18
+  },
+  "hot": {
+   "fetched": 58,
+   "dup_in_run": 0,
+   "already_seen": 57,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 1,
+   "candidates": 1
+  },
+  "news": {
+   "fetched": 169,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 154,
+   "unique": 15,
+   "candidates": 15
+  },
+  "upgrade": {
+   "fetched": 0,
+   "dup_in_run": 0,
+   "already_seen": 0,
+   "dropped_by_penalty": 0,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  },
+  "preprint": {
+   "fetched": 5,
+   "dup_in_run": 0,
+   "already_seen": 4,
+   "dropped_by_penalty": 1,
+   "dropped_by_window": 0,
+   "unique": 0,
+   "candidates": 0
+  }
+ },
+ "sources": [
+  {
+   "id": "openalex_journals",
+   "name": "OpenAlex · 期刊",
+   "status": "ok",
+   "fetched": 33,
+   "kept": 33,
+   "elapsed_s": 1.0,
+   "error": ""
+  },
+  {
+   "id": "rss_nature",
+   "name": "Nature TOC",
+   "status": "ok",
+   "fetched": 75,
+   "kept": 75,
+   "elapsed_s": 0.1,
+   "error": ""
+  },
+  {
+   "id": "rss_cell",
+   "name": "Cell TOC",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.15,
+   "error": ""
+  },
+  {
+   "id": "rss_lancet",
+   "name": "The Lancet TOC",
+   "status": "ok",
+   "fetched": 29,
+   "kept": 29,
+   "elapsed_s": 0.14,
+   "error": ""
+  },
+  {
+   "id": "pubmed_nejm",
+   "name": "New England Journal of Medicine (PubMed)",
+   "status": "empty",
+   "fetched": 14,
+   "kept": 0,
+   "elapsed_s": 0.62,
+   "error": ""
+  },
+  {
+   "id": "pubmed_lancet",
+   "name": "The Lancet (PubMed)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 0.24,
+   "error": ""
+  },
+  {
+   "id": "pubmed_jama",
+   "name": "JAMA (PubMed)",
+   "status": "empty",
+   "fetched": 4,
+   "kept": 0,
+   "elapsed_s": 0.72,
+   "error": ""
+  },
+  {
+   "id": "crossref_science",
+   "name": "Science (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.0,
+   "error": ""
+  },
+  {
+   "id": "crossref_tpami",
+   "name": "IEEE TPAMI (Crossref)",
+   "status": "ok",
+   "fetched": 122,
+   "kept": 122,
+   "elapsed_s": 1.56,
+   "error": ""
+  },
+  {
+   "id": "crossref_ieee_tc",
+   "name": "IEEE Transactions on Computers (Crossref)",
+   "status": "ok",
+   "fetched": 42,
+   "kept": 42,
+   "elapsed_s": 1.19,
+   "error": ""
+  },
+  {
+   "id": "crossref_ijcv",
+   "name": "International Journal of Computer Vision (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.65,
+   "error": ""
+  },
+  {
+   "id": "crossref_sisc",
+   "name": "SIAM Journal on Scientific Computing (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.21,
+   "error": ""
+  },
+  {
+   "id": "crossref_acta_numerica",
+   "name": "Acta Numerica (Crossref)",
+   "status": "empty",
+   "fetched": 0,
+   "kept": 0,
+   "elapsed_s": 1.22,
+   "error": ""
+  },
+  {
+   "id": "openalex_hot",
+   "name": "OpenAlex · 热文候选",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 1.45,
+   "error": ""
+  },
+  {
+   "id": "openalex_preprints",
+   "name": "OpenAlex · arXiv 重点预印本",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 6,
+   "elapsed_s": 0.67,
+   "error": ""
+  },
+  {
+   "id": "phys_org",
+   "name": "Phys.org",
+   "status": "ok",
+   "fetched": 30,
+   "kept": 30,
+   "elapsed_s": 0.07,
+   "error": ""
+  },
+  {
+   "id": "quanta",
+   "name": "Quanta Magazine",
+   "status": "ok",
+   "fetched": 5,
+   "kept": 5,
+   "elapsed_s": 0.15,
+   "error": ""
+  },
+  {
+   "id": "ars_science",
+   "name": "Ars Technica Science",
+   "status": "ok",
+   "fetched": 20,
+   "kept": 20,
+   "elapsed_s": 0.43,
+   "error": ""
+  },
+  {
+   "id": "sciencedaily",
+   "name": "ScienceDaily",
+   "status": "ok",
+   "fetched": 60,
+   "kept": 60,
+   "elapsed_s": 0.3,
+   "error": ""
+  }
+ ]
+}
